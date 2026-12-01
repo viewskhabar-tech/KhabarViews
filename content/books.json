@@ -1,0 +1,402 @@
+{
+  "_how_to_add_links": "To link a book to its buying page, paste the link between the quotes after \"buy\" for that book, for example \"buy\": \"https://amzn.to/xxxx\". The book's title then becomes a clickable link. Leave it empty for no link. Set \"top\": true to show a book in Our Top Picks. Then push, and the site rebuilds.",
+  "disclosure": "Some buying links on this page may be affiliate links. If you buy through them, KhabarViews may earn a small commission at no extra cost to you.",
+  "shelves": [
+    {
+      "slug": "popular",
+      "name": "Most popular",
+      "desc": "The books almost everyone is reading, and why they deserve the hype.",
+      "books": [
+        {
+          "title": "Atomic Habits",
+          "author": "James Clear",
+          "why": "Tiny daily changes that add up to big results. The most practical habit book there is.",
+          "buy": "",
+          "top": true
+        },
+        {
+          "title": "The Psychology of Money",
+          "author": "Morgan Housel",
+          "why": "Why behaviour matters more than maths with money. Short chapters, no formulas.",
+          "buy": "",
+          "top": true
+        },
+        {
+          "title": "Ikigai",
+          "author": "Héctor García and Francesc Miralles",
+          "why": "The Japanese idea of a reason to get up every morning. A quick, calming read.",
+          "buy": "",
+          "top": true
+        },
+        {
+          "title": "The Alchemist",
+          "author": "Paulo Coelho",
+          "why": "A short fable about following your dream. Many people's first real book.",
+          "buy": "",
+          "top": true
+        },
+        {
+          "title": "Rich Dad Poor Dad",
+          "author": "Robert Kiyosaki",
+          "why": "Changes how you think about assets, salary and financial freedom.",
+          "buy": ""
+        },
+        {
+          "title": "Sapiens",
+          "author": "Yuval Noah Harari",
+          "why": "The whole history of humankind in one gripping book.",
+          "buy": "",
+          "top": true
+        }
+      ]
+    },
+    {
+      "slug": "young",
+      "name": "Young readers and students",
+      "desc": "Easy to start, hard to put down. Perfect first books for teenagers and college students.",
+      "books": [
+        {
+          "title": "Wings of Fire",
+          "author": "A.P.J. Abdul Kalam with Arun Tiwari",
+          "why": "Dr Kalam's journey from Rameswaram to India's missile programme. Pure inspiration.",
+          "buy": "",
+          "top": true
+        },
+        {
+          "title": "Five Point Someone",
+          "author": "Chetan Bhagat",
+          "why": "A funny, easy novel about engineering college life. The book behind 3 Idiots.",
+          "buy": ""
+        },
+        {
+          "title": "Harry Potter and the Philosopher's Stone",
+          "author": "J.K. Rowling",
+          "why": "The series that turned millions of kids into readers.",
+          "buy": ""
+        },
+        {
+          "title": "Wonder",
+          "author": "R.J. Palacio",
+          "why": "A boy with a facial difference starts school. A lesson in kindness.",
+          "buy": ""
+        },
+        {
+          "title": "The Diary of a Young Girl",
+          "author": "Anne Frank",
+          "why": "A teenager's diary written while hiding during the Second World War.",
+          "buy": ""
+        },
+        {
+          "title": "Malgudi Days",
+          "author": "R.K. Narayan",
+          "why": "Short, warm stories of small-town India. Great for building a reading habit.",
+          "buy": ""
+        }
+      ]
+    },
+    {
+      "slug": "growth",
+      "name": "Self-growth and habits",
+      "desc": "Books that help you focus, build discipline and become a better version of yourself.",
+      "books": [
+        {
+          "title": "Deep Work",
+          "author": "Cal Newport",
+          "why": "How to focus in a world full of notifications.",
+          "buy": ""
+        },
+        {
+          "title": "The 7 Habits of Highly Effective People",
+          "author": "Stephen R. Covey",
+          "why": "A classic on character, priorities and working with people.",
+          "buy": ""
+        },
+        {
+          "title": "Mindset",
+          "author": "Carol S. Dweck",
+          "why": "Believing you can improve changes how much you improve.",
+          "buy": ""
+        },
+        {
+          "title": "Can't Hurt Me",
+          "author": "David Goggins",
+          "why": "A tough, motivating life story about mental strength.",
+          "buy": ""
+        },
+        {
+          "title": "The Subtle Art of Not Giving a F*ck",
+          "author": "Mark Manson",
+          "why": "Blunt, funny advice on choosing what really matters to you.",
+          "buy": ""
+        },
+        {
+          "title": "Think Like a Monk",
+          "author": "Jay Shetty",
+          "why": "Lessons from monk life for calm and purpose in a busy world.",
+          "buy": ""
+        }
+      ]
+    },
+    {
+      "slug": "business",
+      "name": "Business and founders",
+      "desc": "For entrepreneurs, managers and anyone who wants to build something.",
+      "books": [
+        {
+          "title": "Zero to One",
+          "author": "Peter Thiel with Blake Masters",
+          "why": "How to build something new instead of copying what exists.",
+          "buy": "",
+          "top": true
+        },
+        {
+          "title": "Shoe Dog",
+          "author": "Phil Knight",
+          "why": "Nike's founder on the messy, gripping story of building the company.",
+          "buy": ""
+        },
+        {
+          "title": "The Lean Startup",
+          "author": "Eric Ries",
+          "why": "Test ideas cheaply before you bet everything on them.",
+          "buy": ""
+        },
+        {
+          "title": "Good to Great",
+          "author": "Jim Collins",
+          "why": "What separates great companies from merely good ones.",
+          "buy": ""
+        },
+        {
+          "title": "The Almanack of Naval Ravikant",
+          "author": "Eric Jorgenson",
+          "why": "Short lessons on building wealth and staying happy.",
+          "buy": ""
+        },
+        {
+          "title": "The Hard Thing About Hard Things",
+          "author": "Ben Horowitz",
+          "why": "Honest advice on the toughest parts of running a company.",
+          "buy": ""
+        }
+      ]
+    },
+    {
+      "slug": "finance",
+      "name": "Personal finance and investing",
+      "desc": "Learn to save, invest and stop worrying about money.",
+      "books": [
+        {
+          "title": "Let's Talk Money",
+          "author": "Monika Halan",
+          "why": "The best personal finance book written for Indian readers.",
+          "buy": "",
+          "top": true
+        },
+        {
+          "title": "Coffee Can Investing",
+          "author": "Saurabh Mukherjea, Rakshit Ranjan and Pranab Uniyal",
+          "why": "Simple long-term stock investing for India.",
+          "buy": ""
+        },
+        {
+          "title": "The Intelligent Investor",
+          "author": "Benjamin Graham",
+          "why": "Warren Buffett's favourite investing book. Read an edition with modern commentary.",
+          "buy": ""
+        },
+        {
+          "title": "The Little Book of Common Sense Investing",
+          "author": "John C. Bogle",
+          "why": "Why low-cost index funds beat most experts over time.",
+          "buy": ""
+        },
+        {
+          "title": "The Richest Man in Babylon",
+          "author": "George S. Clason",
+          "why": "Old parables with timeless money rules.",
+          "buy": ""
+        },
+        {
+          "title": "I Will Teach You to Be Rich",
+          "author": "Ramit Sethi",
+          "why": "Automate your savings and spend guilt-free on what you love.",
+          "buy": ""
+        }
+      ]
+    },
+    {
+      "slug": "healing",
+      "name": "Healing and peace of mind",
+      "desc": "For hard days, overthinking and finding calm.",
+      "books": [
+        {
+          "title": "Man's Search for Meaning",
+          "author": "Viktor E. Frankl",
+          "why": "A Holocaust survivor on finding meaning even in suffering.",
+          "buy": "",
+          "top": true
+        },
+        {
+          "title": "The Courage to Be Disliked",
+          "author": "Ichiro Kishimi and Fumitake Koga",
+          "why": "Freedom from living by other people's expectations.",
+          "buy": ""
+        },
+        {
+          "title": "The Power of Now",
+          "author": "Eckhart Tolle",
+          "why": "Living in the present instead of in worry.",
+          "buy": ""
+        },
+        {
+          "title": "Tuesdays with Morrie",
+          "author": "Mitch Albom",
+          "why": "A dying teacher's lessons on life. Short and moving.",
+          "buy": ""
+        },
+        {
+          "title": "The Monk Who Sold His Ferrari",
+          "author": "Robin Sharma",
+          "why": "A simple story about slowing down and living with purpose.",
+          "buy": ""
+        },
+        {
+          "title": "Don't Believe Everything You Think",
+          "author": "Joseph Nguyen",
+          "why": "A short book on why overthinking causes suffering.",
+          "buy": ""
+        }
+      ]
+    },
+    {
+      "slug": "indian-voices",
+      "name": "Indian voices",
+      "desc": "Great books by Indian writers, from classics to modern favourites.",
+      "books": [
+        {
+          "title": "The God of Small Things",
+          "author": "Arundhati Roy",
+          "why": "Booker Prize-winning story of twins in Kerala. Beautifully written.",
+          "buy": ""
+        },
+        {
+          "title": "The White Tiger",
+          "author": "Aravind Adiga",
+          "why": "A sharp, darkly funny novel about class in modern India. Won the Booker.",
+          "buy": ""
+        },
+        {
+          "title": "Train to Pakistan",
+          "author": "Khushwant Singh",
+          "why": "A powerful short novel about Partition in a Punjab village.",
+          "buy": ""
+        },
+        {
+          "title": "The Discovery of India",
+          "author": "Jawaharlal Nehru",
+          "why": "A sweeping history of India, written from prison.",
+          "buy": ""
+        },
+        {
+          "title": "Godaan",
+          "author": "Munshi Premchand",
+          "why": "The great Hindi novel of rural India and a farmer's life.",
+          "buy": ""
+        },
+        {
+          "title": "Wise and Otherwise",
+          "author": "Sudha Murty",
+          "why": "Short real-life stories from across India. Simple and full of heart.",
+          "buy": ""
+        }
+      ]
+    },
+    {
+      "slug": "big-ideas",
+      "name": "Big ideas",
+      "desc": "For curious minds who want to understand the world.",
+      "books": [
+        {
+          "title": "Thinking, Fast and Slow",
+          "author": "Daniel Kahneman",
+          "why": "How your brain makes decisions, and where it goes wrong.",
+          "buy": ""
+        },
+        {
+          "title": "A Brief History of Time",
+          "author": "Stephen Hawking",
+          "why": "The universe, explained for everyone.",
+          "buy": ""
+        },
+        {
+          "title": "Freakonomics",
+          "author": "Steven D. Levitt and Stephen J. Dubner",
+          "why": "Surprising stories hidden in everyday data.",
+          "buy": ""
+        },
+        {
+          "title": "Outliers",
+          "author": "Malcolm Gladwell",
+          "why": "What really makes people successful, beyond talent.",
+          "buy": ""
+        },
+        {
+          "title": "Guns, Germs, and Steel",
+          "author": "Jared Diamond",
+          "why": "Why some societies became powerful and others did not.",
+          "buy": ""
+        },
+        {
+          "title": "The Selfish Gene",
+          "author": "Richard Dawkins",
+          "why": "Evolution explained from the gene's point of view.",
+          "buy": ""
+        }
+      ]
+    },
+    {
+      "slug": "new",
+      "name": "New this month (December 2026)",
+      "desc": "Fresh releases worth watching. See our full December releases story for details.",
+      "books": [
+        {
+          "title": "In Every Future, It's Us",
+          "author": "Katie Naymon",
+          "why": "Romance: two best friends, one New Year's Eve game, and a hidden letter.",
+          "buy": ""
+        },
+        {
+          "title": "The Perfumer's Secret",
+          "author": "Fiona Schneider",
+          "why": "Historical fiction: a WWII story told through the art of perfume.",
+          "buy": ""
+        },
+        {
+          "title": "For the King",
+          "author": "Carissa Weiser",
+          "why": "Fantasy: a darker King Arthur retelling through Morgan and Merlin.",
+          "buy": ""
+        },
+        {
+          "title": "Warrior of the Shards",
+          "author": "Sarah Hawley",
+          "why": "Fantasy: book three of the Shards of Magic series.",
+          "buy": ""
+        },
+        {
+          "title": "Red, White & Royal Blue: The Private Correspondence",
+          "author": "Casey McQuiston",
+          "why": "A collector's edition of Alex and Henry's letters. A great gift.",
+          "buy": ""
+        },
+        {
+          "title": "My Unfamiliar",
+          "author": "Mara Rutherford",
+          "why": "Young adult fantasy about a grieving boy and a matchmaking familiar.",
+          "buy": ""
+        }
+      ]
+    }
+  ]
+}

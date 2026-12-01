@@ -1,0 +1,83 @@
+{
+  "name": "KhabarViews",
+  "tagline": "News that informs. Views that matter.",
+  "url": "https://viewskhabar-tech.github.io/KhabarViews",
+  "custom_domain": "",
+  "language": "en-IN",
+  "author": "KhabarViews Desk",
+  "email": "contact@khabarviews.com",
+  "adsense_client": "",
+  "ad_slots": {
+    "header": "",
+    "sidebar": "",
+    "sidebar2": "",
+    "infeed": "",
+    "in_article": "",
+    "after_article": ""
+  },
+  "google_analytics_id": "",
+  "contact_form_action": "",
+  "newsletter_action": "",
+  "categories": [
+    {
+      "slug": "india",
+      "name": "India",
+      "desc": "National news, politics and policy from across India.",
+      "color": "#e8590c"
+    },
+    {
+      "slug": "views",
+      "name": "Views",
+      "desc": "Opinion, analysis and columns on the stories that shape India.",
+      "color": "#c8102e"
+    },
+    {
+      "slug": "world",
+      "name": "World",
+      "desc": "Global news and what it means for India.",
+      "color": "#1f6feb"
+    },
+    {
+      "slug": "business",
+      "name": "Business",
+      "desc": "Economy, markets, startups and personal finance.",
+      "color": "#0f9d58"
+    },
+    {
+      "slug": "tech",
+      "name": "Tech",
+      "desc": "Gadgets, apps, AI and the internet.",
+      "color": "#7c3aed"
+    },
+    {
+      "slug": "sports",
+      "name": "Sports",
+      "desc": "Cricket, football and every other game that matters.",
+      "color": "#d63384"
+    },
+    {
+      "slug": "entertainment",
+      "name": "Entertainment",
+      "desc": "Films, OTT, music and celebrity news.",
+      "color": "#b7791f"
+    },
+    {
+      "slug": "comedy",
+      "name": "Comedy",
+      "desc": "Real news that made India laugh: odd, funny and viral stories.",
+      "color": "#f59f00"
+    },
+    {
+      "slug": "books",
+      "name": "Books",
+      "desc": "Must-read books by category, best recommendations and new releases.",
+      "color": "#5c7cfa"
+    },
+    {
+      "slug": "explainers",
+      "name": "Explainers",
+      "desc": "The big stories, explained simply.",
+      "color": "#0d9488"
+    }
+  ]
+}

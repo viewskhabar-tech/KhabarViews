@@ -1,0 +1,492 @@
+#!/usr/bin/env python3
+"""
+Static news-site generator. No libraries needed, only Python 3.8+.
+
+    python3 build.py          -> writes the finished website into ./public
+
+Edit site.json for your name, domain, AdSense ID and categories.
+Add an article by creating a file in content/articles/ (copy _TEMPLATE.html).
+"""
+import html, json, math, os, re, shutil
+from datetime import datetime, timezone
+from email.utils import format_datetime
+
+ROOT = os.path.dirname(os.path.abspath(__file__))
+OUT = os.path.join(ROOT, "public")
+SITE = json.load(open(os.path.join(ROOT, "site.json"), encoding="utf-8"))
+BASE = SITE["url"].rstrip("/")
+PREFIX = re.sub(r"^https?://[^/]+", "", BASE)   # e.g. "/khabarbrief" on GitHub Pages, "" on a custom domain
+CATS = {c["slug"]: c for c in SITE["categories"]}
+YEAR = datetime.now().year
+CAT_CSS = "".join(f'.k-{c["slug"]}{{color:{c.get("color", "#c8102e")}}}.ph-{c["slug"]}{{--pc:{c.get("color", "#334")}}}'
+                  for c in SITE["categories"])
+esc = html.escape
+
+
+# ---------------------------------------------------------------- content
+def load_articles():
+    arts = []
+    folder = os.path.join(ROOT, "content", "articles")
+    for fn in sorted(os.listdir(folder)):
+        if not fn.endswith(".html") or fn.startswith("_"):
+            continue
+        raw = open(os.path.join(folder, fn), encoding="utf-8").read()
+        head, _, body = raw.partition("\n---\n")
+        meta = {}
+        for line in head.strip().splitlines():
+            if ":" in line:
+                k, v = line.split(":", 1)
+                meta[k.strip().lower()] = v.strip()
+        if meta.get("draft", "no").lower() == "yes":
+            continue
+        slug = fn[:-5]
+        words = len(re.sub(r"<[^>]+>", " ", body).split())
+        cat = meta.get("category", SITE["categories"][0]["slug"])
+        if cat not in CATS:
+            raise SystemExit(f"{fn}: unknown category '{cat}'. Add it to site.json.")
+        arts.append({
+            "slug": slug,
+            "title": meta["title"],
+            "summary": meta.get("summary", ""),
+            "date": datetime.fromisoformat(meta.get("date", "2026-01-01")),
+            "updated": datetime.fromisoformat(meta["updated"]) if meta.get("updated") else None,
+            "category": cat,
+            "author": meta.get("author", SITE["author"]),
+            "image": meta.get("image", ""),
+            "image_alt": meta.get("image_alt", meta["title"]),
+            "image_credit": meta.get("image_credit", ""),
+            "image_source": meta.get("image_source", ""),
+            "tags": [t.strip() for t in meta.get("tags", "").split(",") if t.strip()],
+            "featured": meta.get("featured", "no").lower() == "yes",
+            "trending": meta.get("trending", "no").lower() == "yes",
+            "sample": meta.get("sample", "no").lower() == "yes",
+            "body": body.strip(),
+            "minutes": max(1, math.ceil(words / 220)),
+            "url": f"/articles/{slug}.html",
+        })
+    arts.sort(key=lambda a: a["date"], reverse=True)
+    return arts
+
+
+def fdate(d):
+    return d.strftime("%d %b %Y").lstrip("0")
+
+
+# ---------------------------------------------------------------- pieces
+def ad(slot_name, size_class="ad-box"):
+    """Ad container. No AdSense ID -> visible placeholder (for design).
+    AdSense ID + slot ID -> real ad unit. AdSense ID only -> hidden (Auto ads fills the page)."""
+    client = SITE.get("adsense_client", "").strip()
+    slot = SITE.get("ad_slots", {}).get(slot_name, "").strip()
+    if not client:
+        return f'<div class="ad {size_class}" aria-hidden="true"><span>Advertisement</span></div>'
+    if not slot:
+        return ""
+    return (f'<div class="ad {size_class} live"><ins class="adsbygoogle" style="display:block" '
+            f'data-ad-client="{esc(client)}" data-ad-slot="{esc(slot)}" data-ad-format="auto" '
+            f'data-full-width-responsive="true"></ins>'
+            f'<script>(adsbygoogle=window.adsbygoogle||[]).push({{}});</script></div>')
+
+
+def thumb(a, cls="thumb"):
+    if a["image"]:
+        return (f'<img class="{cls}" src="{esc(a["image"])}" alt="{esc(a["image_alt"])}" '
+                f'loading="lazy" width="800" height="450">')
+    return (f'<div class="{cls} ph ph-{a["category"]}" role="img" aria-label="{esc(a["title"])}">'
+            f'<span>{esc(CATS[a["category"]]["name"])}</span></div>')
+
+
+def card(a, size="md", show_summary=True):
+    c = CATS[a["category"]]
+    s = f'<p class="sum">{esc(a["summary"])}</p>' if show_summary and a["summary"] else ""
+    return f'''<article class="card card-{size}">
+  <a class="tlink" href="{a["url"]}" tabindex="-1" aria-hidden="true">{thumb(a)}</a>
+  <div class="cbody">
+    <a class="kicker k-{c["slug"]}" href="/category/{c["slug"]}.html">{esc(c["name"])}</a>
+    <h3><a href="{a["url"]}">{esc(a["title"])}</a></h3>
+    {s}
+    <p class="meta"><time datetime="{a["date"].date()}">{fdate(a["date"])}</time> · {a["minutes"]} min read</p>
+  </div>
+</article>'''
+
+
+def nav(active=""):
+    items = [f'<li><a href="/"{" class=on" if active == "home" else ""}>Home</a></li>']
+    for c in SITE["categories"]:
+        on = " class=on" if active == c["slug"] else ""
+        items.append(f'<li><a href="/category/{c["slug"]}.html"{on}>{esc(c["name"])}</a></li>')
+    return "\n".join(items)
+
+
+def sidebar(arts, exclude=None):
+    pool = [a for a in arts if a["slug"] != exclude]
+    trend = [a for a in pool if a["trending"]] or pool
+    li = "".join(
+        f'<li><span class="n">{i}</span><a href="{a["url"]}">{esc(a["title"])}</a></li>'
+        for i, a in enumerate(trend[:5], 1))
+    cats = "".join(
+        f'<li><a href="/category/{c["slug"]}.html">{esc(c["name"])}</a>'
+        f'<span>{sum(1 for a in arts if a["category"] == c["slug"])}</span></li>'
+        for c in SITE["categories"])
+    return f'''<aside class="sidebar">
+  {ad("sidebar", "ad-rect")}
+  <section class="widget"><h2 class="wt">Trending</h2><ol class="trend">{li}</ol></section>
+  <section class="widget news-letter">
+    <h2 class="wt">Get the weekly brief</h2>
+    <p>The week's biggest stories and sharpest views, in one email.</p>
+    <form action="{esc(SITE.get("newsletter_action", "") or "/contact.html")}" method="post" class="nl">
+      <label class="sr" for="nl-email">Email address</label>
+      <input id="nl-email" type="email" name="email" placeholder="you@example.com" required>
+      <button type="submit">Subscribe</button>
+    </form>
+  </section>
+  <section class="widget"><h2 class="wt">Sections</h2><ul class="catlist">{cats}</ul></section>
+  {ad("sidebar2", "ad-tall")}
+</aside>'''
+
+
+def page(title, body, desc="", path="/", active="", og_type="website", image="", extra_head="",
+         noindex=False, ticker=None):
+    full_title = f"{title} | {SITE['name']}" if title != SITE["name"] else f"{SITE['name']}: {SITE['tagline']}"
+    desc = desc or SITE["tagline"]
+    canon = BASE + ("/" if path in ("/", "/index.html") else path)
+    client = SITE.get("adsense_client", "").strip()
+    ads_js = (f'<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={esc(client)}" '
+              f'crossorigin="anonymous"></script>') if client else ""
+    ga = SITE.get("google_analytics_id", "").strip()
+    ga_js = (f'<script async src="https://www.googletagmanager.com/gtag/js?id={esc(ga)}"></script>'
+             f'<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments)}}'
+             f'gtag("js",new Date());gtag("config","{esc(ga)}");</script>') if ga else ""
+    img = image or "/static/og-default.png"
+    img = img if img.startswith("http") else BASE + img
+    tick = ""
+    if ticker:
+        items = "".join(f'<a href="{a["url"]}">{esc(a["title"])}</a>' for a in ticker[:6])
+        tick = f'<div class="ticker"><div class="wrap"><b>Latest</b><div class="tk"><div class="tk-in">{items}{items}</div></div></div></div>'
+    today = datetime.now().strftime("%A, %d %B %Y")
+    return f'''<!DOCTYPE html>
+<html lang="{SITE["language"]}" data-base="{PREFIX}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{esc(full_title)}</title>
+<meta name="description" content="{esc(desc)}">
+<link rel="canonical" href="{canon}">
+{'<meta name="robots" content="noindex">' if noindex else '<meta name="robots" content="index, follow, max-image-preview:large">'}
+<meta property="og:site_name" content="{esc(SITE["name"])}">
+<meta property="og:title" content="{esc(title)}">
+<meta property="og:description" content="{esc(desc)}">
+<meta property="og:type" content="{og_type}">
+<meta property="og:url" content="{canon}">
+<meta property="og:image" content="{img}">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="application/rss+xml" title="{esc(SITE["name"])}" href="/rss.xml">
+<link rel="icon" href="/static/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/static/apple-touch-icon.png"><meta name="theme-color" content="#c8102e">
+<link rel="stylesheet" href="/static/style.css">
+<script>try{{if(localStorage.theme==="dark"||(!localStorage.theme&&matchMedia("(prefers-color-scheme: dark)").matches))document.documentElement.classList.add("dark")}}catch(e){{}}</script>
+<style>{CAT_CSS}</style>
+{ads_js}{ga_js}{extra_head}
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="topbar"><div class="wrap"><span class="today">{today}</span>
+  <span class="tb-links"><a href="/about.html">About</a><a href="/contact.html">Contact</a><a href="/rss.xml">RSS</a>
+  <button class="theme" type="button" aria-label="Toggle dark mode">◐</button></span></div></div>
+<header class="masthead"><div class="wrap">
+  <a class="logo" href="/" aria-label="{esc(SITE["name"])} home"><img class="lg-light" src="/static/logo/logo-light.svg" alt="{esc(SITE["name"])}" width="200" height="44"><img class="lg-dark" src="/static/logo/logo-dark.svg" alt="" width="200" height="44"></a>
+  <p class="tagline">{esc(SITE["tagline"])}</p>
+  <form class="search" action="/search.html" role="search"><label class="sr" for="q">Search</label>
+    <input id="q" name="q" type="search" placeholder="Search stories"><button aria-label="Search">⌕</button></form>
+</div></header>
+<nav class="mainnav" aria-label="Sections"><div class="wrap">
+  <button class="menu" type="button" aria-expanded="false" aria-controls="navlist">☰ Sections</button>
+  <ul id="navlist">{nav(active)}</ul></div></nav>
+{tick}
+<main id="main" class="wrap">
+{body}
+</main>
+<footer class="footer"><div class="wrap">
+  <div class="fcol"><a class="logo" href="/"><img src="/static/logo/logo-dark.svg" alt="{esc(SITE["name"])}" width="180" height="40"></a>
+    <p>{esc(SITE["tagline"])}. Independent reporting and explainers for engineers, students and the curious.</p></div>
+  <div class="fcol"><h3>Sections</h3><ul>{"".join(f'<li><a href="/category/{c["slug"]}.html">{esc(c["name"])}</a></li>' for c in SITE["categories"])}</ul></div>
+  <div class="fcol"><h3>Company</h3><ul>
+    <li><a href="/about.html">About us</a></li><li><a href="/editorial-policy.html">Editorial policy</a></li>
+    <li><a href="/contact.html">Contact</a></li><li><a href="/privacy-policy.html">Privacy policy</a></li>
+    <li><a href="/terms.html">Terms of use</a></li><li><a href="/disclaimer.html">Disclaimer</a></li></ul></div>
+</div><div class="wrap copy">© {YEAR} {esc(SITE["name"])}. All rights reserved.</div></footer>
+<script src="/static/main.js" defer></script>
+</body>
+</html>'''
+
+
+# ---------------------------------------------------------------- pages
+def build_home(arts):
+    feat = [a for a in arts if a["featured"]] or arts
+    lead = feat[0]
+    side = [a for a in arts if a is not lead][:3]
+    used = {lead["slug"], *[a["slug"] for a in side]}
+    latest = [a for a in arts if a["slug"] not in used][:8]
+    rows = ""
+    for c in SITE["categories"]:
+        ca = [a for a in arts if a["category"] == c["slug"]][:3]
+        if not ca:
+            continue
+        rows += f'''<section class="catrow">
+  <div class="sh"><h2><a href="/category/{c["slug"]}.html">{esc(c["name"])}</a></h2><a class="more" href="/category/{c["slug"]}.html">More →</a></div>
+  <div class="grid3">{"".join(card(a, "sm", False) for a in ca)}</div></section>'''
+    sideh = "".join(card(a, "row", False) for a in side)
+    body = f'''<h1 class="sr">{esc(SITE["name"])}: {esc(SITE["tagline"])}</h1>
+<section class="hero">
+  <div class="lead">{card(lead, "lg")}</div>
+  <div class="hside">{sideh}</div>
+</section>
+{ad("header", "ad-leader")}
+<div class="cols">
+  <div class="maincol">
+    <div class="sh"><h2>Latest</h2></div>
+    <div class="list">{"".join(card(a, "list") for a in latest)}</div>
+    {ad("infeed", "ad-leader")}
+    {rows}
+  </div>
+  {sidebar(arts)}
+</div>'''
+    ld = {"@context": "https://schema.org", "@type": "WebSite", "name": SITE["name"], "url": BASE + "/",
+          "potentialAction": {"@type": "SearchAction", "target": BASE + "/search.html?q={q}", "query-input": "required name=q"}}
+    org = {"@context": "https://schema.org", "@type": "NewsMediaOrganization", "name": SITE["name"], "url": BASE + "/",
+           "logo": BASE + "/static/logo.png", "publishingPrinciples": BASE + "/editorial-policy.html"}
+    head = f'<script type="application/ld+json">{json.dumps(ld)}</script><script type="application/ld+json">{json.dumps(org)}</script>'
+    return page(SITE["name"], body, path="/", active="home", extra_head=head, ticker=arts)
+
+
+def books_hub():
+    path = os.path.join(ROOT, "content", "books.json")
+    if not os.path.exists(path):
+        return ""
+    data = json.load(open(path, encoding="utf-8"))
+    label = data.get("button_label", "Buy now")
+    palette = ["#c8102e", "#1f6feb", "#0f9d58", "#7c3aed", "#b7791f", "#0d9488", "#d63384", "#e8590c", "#5c7cfa"]
+    any_link = False
+
+    def bcard(b, i):
+        nonlocal any_link
+        buy = b.get("buy", "").strip()
+        btn = ""
+        title = esc(b["title"])
+        if buy:
+            any_link = True
+            title = f'<a href="{esc(buy)}" target="_blank" rel="sponsored noopener">{title}</a>'
+        initials = "".join(w[0] for w in re.findall(r"[A-Za-z]+", b["title"])[:2]).upper()
+        return (f'<div class="book"><div class="cover" style="--bc:{palette[i % len(palette)]}"><span>{esc(initials)}</span></div>'
+                f'<div class="binfo"><h3>{title}</h3><p class="bauthor">{esc(b["author"])}</p>'
+                f'<p class="bwhy">{esc(b["why"])}</p>{btn}</div></div>')
+
+    shelves = data.get("shelves", [])
+    top = [b for sh in shelves for b in sh["books"] if b.get("top")]
+    chips = "".join(f'<a href="#shelf-{esc(sh["slug"])}">{esc(sh["name"])}</a>' for sh in shelves)
+    html_out = f'<nav class="shelfnav" aria-label="Book shelves"><a href="#shelf-top">Our top picks</a>{chips}</nav>'
+    if top:
+        html_out += (f'<section class="shelf" id="shelf-top"><div class="sh"><h2>Our top picks</h2></div>'
+                     f'<p class="sdesc">If you read only ten books this year, start here.</p>'
+                     f'<div class="books">{"".join(bcard(b, i) for i, b in enumerate(top))}</div></section>')
+    for n, sh in enumerate(shelves):
+        html_out += (f'<section class="shelf" id="shelf-{esc(sh["slug"])}"><div class="sh"><h2>{esc(sh["name"])}</h2></div>'
+                     f'<p class="sdesc">{esc(sh.get("desc", ""))}</p>'
+                     f'<div class="books">{"".join(bcard(b, i + n) for i, b in enumerate(sh["books"]))}</div></section>')
+    if any_link and data.get("disclosure"):
+        html_out += f'<p class="disclosure">{esc(data["disclosure"])}</p>'
+    return html_out
+
+
+def build_category(c, arts):
+    ca = [a for a in arts if a["category"] == c["slug"]]
+    inner = "".join(card(a, "list") for a in ca) or '<p class="empty">No stories here yet.</p>'
+    if c["slug"] == "books":
+        inner = books_hub() + '<div class="sh"><h2>Book stories and Authors Speak</h2></div>' + inner
+    body = f'''<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › <span>{esc(c["name"])}</span></nav>
+<header class="cathead"><h1>{esc(c["name"])}</h1><p>{esc(c["desc"])}</p></header>
+{ad("header", "ad-leader")}
+<div class="cols"><div class="maincol"><div class="list">{inner}</div></div>{sidebar(arts)}</div>'''
+    return page(c["name"], body, desc=c["desc"], path=f"/category/{c['slug']}.html", active=c["slug"])
+
+
+def build_article(a, arts):
+    c = CATS[a["category"]]
+    url = BASE + a["url"]
+    related = [x for x in arts if x["category"] == a["category"] and x["slug"] != a["slug"]]
+    related += [x for x in arts if x["category"] != a["category"] and x["slug"] != a["slug"]]
+    rel = "".join(card(x, "sm", False) for x in related[:3])
+    # put an ad after the 3rd paragraph
+    parts = re.split(r"(?<=</p>)", a["body"])
+    if len(parts) > 4:
+        parts.insert(3, ad("in_article", "ad-inline"))
+    body_html = "".join(parts)
+    tags = "".join(f'<li>{esc(t)}</li>' for t in a["tags"])
+    upd = (f' · Updated <time datetime="{a["updated"].date()}">{fdate(a["updated"])}</time>' if a["updated"] else "")
+    sample = ('<div class="notice"><b>Sample article.</b> This story shows the layout. Check every fact, '
+              'rewrite it in your own words, or delete it before you publish the site.</div>') if a["sample"] else ""
+    share_u = esc(url)
+    share_t = esc(a["title"])
+    credit = ""
+    if a["image"] and a["image_credit"]:
+        cr = esc(a["image_credit"])
+        if a["image_source"]:
+            cr = f'<a href="{esc(a["image_source"])}" target="_blank" rel="noopener">{cr}</a>'
+        credit = f'<figcaption class="credit">{cr}</figcaption>'
+    hero = (f'<figure class="ahero">{thumb(a, "ahero-img")}{credit}</figure>')
+    body = f'''<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/category/{c["slug"]}.html">{esc(c["name"])}</a></nav>
+<div class="cols">
+<article class="maincol story">
+  <header>
+    <a class="kicker k-{c["slug"]}" href="/category/{c["slug"]}.html">{esc(c["name"])}</a>
+    <h1>{esc(a["title"])}</h1>
+    <p class="dek">{esc(a["summary"])}</p>
+    <div class="byline"><span class="avatar">{esc(a["author"][0])}</span>
+      <div><b>By <a href="/about.html">{esc(a["author"])}</a></b><br>
+      <time datetime="{a["date"].date()}">{fdate(a["date"])}</time>{upd} · {a["minutes"]} min read</div>
+      <div class="share">
+        <a href="https://wa.me/?text={share_t}%20{share_u}" target="_blank" rel="noopener" aria-label="Share on WhatsApp">WhatsApp</a>
+        <a href="https://twitter.com/intent/tweet?url={share_u}&text={share_t}" target="_blank" rel="noopener" aria-label="Share on X">X</a>
+        <a href="https://www.linkedin.com/sharing/share-offsite/?url={share_u}" target="_blank" rel="noopener" aria-label="Share on LinkedIn">LinkedIn</a>
+        <button type="button" class="copy" data-url="{share_u}">Copy link</button>
+      </div>
+    </div>
+  </header>
+  {hero}
+  {sample}
+  <div class="prose">{body_html}</div>
+  {f'<ul class="tags">{tags}</ul>' if tags else ""}
+  <div class="authorbox"><span class="avatar lg">{esc(a["author"][0])}</span><div><b>{esc(a["author"])}</b>
+    <p>Writes for {esc(SITE["name"])}. Spotted an error? <a href="/contact.html">Tell us</a> and we will correct it.</p></div></div>
+  {ad("after_article", "ad-leader")}
+  <section class="related"><div class="sh"><h2>Read next</h2></div><div class="grid3">{rel}</div></section>
+</article>
+{sidebar(arts, a["slug"])}
+</div>'''
+    ld = {"@context": "https://schema.org", "@type": "NewsArticle", "headline": a["title"],
+          "description": a["summary"], "datePublished": a["date"].isoformat(),
+          "dateModified": (a["updated"] or a["date"]).isoformat(), "mainEntityOfPage": url,
+          "author": {"@type": "Organization", "name": a["author"], "url": BASE + "/about.html"},
+          "publisher": {"@type": "Organization", "name": SITE["name"],
+                        "logo": {"@type": "ImageObject", "url": BASE + "/static/logo.png"}},
+          "articleSection": c["name"], "keywords": ", ".join(a["tags"])}
+    if a["image"]:
+        ld["image"] = [a["image"] if a["image"].startswith("http") else BASE + a["image"]]
+    crumbs = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": BASE + "/"},
+        {"@type": "ListItem", "position": 2, "name": c["name"], "item": f"{BASE}/category/{c['slug']}.html"},
+        {"@type": "ListItem", "position": 3, "name": a["title"], "item": url}]}
+    head = (f'<meta property="article:published_time" content="{a["date"].isoformat()}">'
+            f'<script type="application/ld+json">{json.dumps(ld)}</script>'
+            f'<script type="application/ld+json">{json.dumps(crumbs)}</script>')
+    return page(a["title"], body, desc=a["summary"], path=a["url"], active=a["category"],
+                og_type="article", image=a["image"], extra_head=head)
+
+
+def build_static_pages(arts):
+    folder = os.path.join(ROOT, "content", "pages")
+    out = {}
+    for fn in sorted(os.listdir(folder)):
+        if not fn.endswith(".html"):
+            continue
+        raw = open(os.path.join(folder, fn), encoding="utf-8").read()
+        head, _, body = raw.partition("\n---\n")
+        meta = dict((k.strip(), v.strip()) for k, v in
+                    (l.split(":", 1) for l in head.strip().splitlines() if ":" in l))
+        for key, val in (("{{name}}", SITE["name"]), ("{{email}}", SITE["email"]), ("{{url}}", BASE),
+                         ("{{author}}", SITE["author"]), ("{{year}}", str(YEAR)),
+                         ("{{updated}}", datetime.now().strftime("%d %B %Y")),
+                         ("{{form_action}}", SITE.get("contact_form_action", "") or f"mailto:{SITE['email']}")):
+            body = body.replace(key, esc(val))
+        wide = meta.get("layout") == "wide"
+        inner = f'<article class="story static"><h1>{esc(meta["title"])}</h1><div class="prose">{body}</div></article>'
+        if wide:
+            html_body = inner
+        else:
+            html_body = f'<div class="cols"><div class="maincol">{inner}</div>{sidebar(arts)}</div>'
+        out[fn] = page(meta["title"], html_body, desc=meta.get("description", ""), path="/" + fn,
+                       noindex=meta.get("noindex") == "yes")
+    return out
+
+
+# ---------------------------------------------------------------- feeds
+def build_sitemap(arts):
+    urls = [(BASE + "/", datetime.now(), "hourly", "1.0")]
+    urls += [(f"{BASE}/category/{c['slug']}.html", datetime.now(), "daily", "0.8") for c in SITE["categories"]]
+    urls += [(BASE + a["url"], a["updated"] or a["date"], "weekly", "0.7") for a in arts]
+    for p in ("about", "contact", "editorial-policy", "privacy-policy", "terms", "disclaimer"):
+        urls.append((f"{BASE}/{p}.html", datetime.now(), "yearly", "0.3"))
+    body = "".join(f"<url><loc>{esc(u)}</loc><lastmod>{d.date()}</lastmod><changefreq>{f}</changefreq>"
+                   f"<priority>{p}</priority></url>\n" for u, d, f, p in urls)
+    return ('<?xml version="1.0" encoding="UTF-8"?>\n'
+            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + body + "</urlset>\n")
+
+
+def build_news_sitemap(arts):
+    """Google News sitemap: only articles from the last 2 days are allowed."""
+    now = datetime.now()
+    recent = [a for a in arts if (now - a["date"]).days <= 2]
+    body = "".join(
+        f'<url><loc>{esc(BASE + a["url"])}</loc><news:news><news:publication><news:name>{esc(SITE["name"])}</news:name>'
+        f'<news:language>en</news:language></news:publication><news:publication_date>{a["date"].date()}</news:publication_date>'
+        f'<news:title>{esc(a["title"])}</news:title></news:news></url>\n' for a in recent)
+    return ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
+            'xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">\n' + body + "</urlset>\n")
+
+
+def build_rss(arts):
+    items = "".join(
+        f"<item><title>{esc(a['title'])}</title><link>{BASE + a['url']}</link><guid>{BASE + a['url']}</guid>"
+        f"<pubDate>{format_datetime(a['date'].replace(tzinfo=timezone.utc))}</pubDate>"
+        f"<category>{esc(CATS[a['category']]['name'])}</category><description>{esc(a['summary'])}</description></item>\n"
+        for a in arts[:30])
+    return (f'<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>{esc(SITE["name"])}</title>'
+            f'<link>{BASE}/</link><description>{esc(SITE["tagline"])}</description><language>{SITE["language"]}</language>\n'
+            f'{items}</channel></rss>\n')
+
+
+# ---------------------------------------------------------------- main
+def fix_links(text):
+    if not PREFIX:
+        return text
+    return re.sub(r'((?:href|src|action)=")/(?!/)', r"\1" + PREFIX + "/", text)
+
+
+def write(rel, text):
+    if rel.endswith(".html"):
+        text = fix_links(text)
+    path = os.path.join(OUT, rel)
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    open(path, "w", encoding="utf-8").write(text)
+
+
+def main():
+    arts = load_articles()
+    if os.path.isdir(OUT):
+        shutil.rmtree(OUT)
+    shutil.copytree(os.path.join(ROOT, "static"), os.path.join(OUT, "static"))
+    write("index.html", build_home(arts))
+    for c in SITE["categories"]:
+        write(f"category/{c['slug']}.html", build_category(c, arts))
+    for a in arts:
+        write(f"articles/{a['slug']}.html", build_article(a, arts))
+    for fn, text in build_static_pages(arts).items():
+        write(fn, text)
+    write("sitemap.xml", build_sitemap(arts))
+    write("news-sitemap.xml", build_news_sitemap(arts))
+    write("rss.xml", build_rss(arts))
+    write("robots.txt", f"User-agent: *\nAllow: /\nDisallow: /search.html\n\nSitemap: {BASE}/sitemap.xml\nSitemap: {BASE}/news-sitemap.xml\n")
+    client = SITE.get("adsense_client", "").strip()
+    pub = client.replace("ca-", "")
+    write("ads.txt", f"google.com, {pub}, DIRECT, f08c47fec0942fa0\n" if pub else
+          "# Add your AdSense publisher ID in site.json, then rebuild.\n")
+    index = [{"t": a["title"], "s": a["summary"], "u": PREFIX + a["url"], "c": CATS[a["category"]]["name"],
+              "d": fdate(a["date"]), "k": " ".join(a["tags"])} for a in arts]
+    write("search-index.json", json.dumps(index, ensure_ascii=False))
+    write(".nojekyll", "")
+    if SITE.get("custom_domain"):
+        write("CNAME", SITE["custom_domain"] + "\n")
+    print(f"Built {len(arts)} articles, {len(SITE['categories'])} categories -> {OUT}")
+
+
+if __name__ == "__main__":
+    main()

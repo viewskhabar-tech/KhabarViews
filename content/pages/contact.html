@@ -1,0 +1,13 @@
+title: Contact us
+description: Send {{name}} a news tip, correction or business enquiry.
+---
+<p>We read every message. For news tips, corrections, partnerships or advertising, write to <a href="mailto:{{email}}">{{email}}</a> or use the form below.</p>
+<form class="form" action="{{form_action}}" method="post">
+  <label for="cn">Your name</label><input id="cn" name="name" required>
+  <label for="ce">Email</label><input id="ce" name="email" type="email" required>
+  <label for="cs">Topic</label>
+  <select id="cs" name="topic"><option>News tip</option><option>Correction</option><option>Advertising / partnership</option><option>Other</option></select>
+  <label for="cm">Message</label><textarea id="cm" name="message" rows="6" required></textarea>
+  <button type="submit">Send message</button>
+</form>
+<p style="margin-top:24px">We usually reply within two working days. Corrections are reviewed first.</p>

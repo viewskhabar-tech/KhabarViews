@@ -1,0 +1,58 @@
+# KhabarViews
+
+**News that informs. Views that matter.**
+
+A fast, ad-ready news and opinion website. No WordPress or database, and free to host on GitHub Pages.
+
+## What's inside
+- `site.json`: the site name, address, email, AdSense ID and sections. **Edit this first.**
+- `content/articles/`: one file per story. Copy `_TEMPLATE.html` to start a new one.
+- `content/pages/`: About, Contact, Privacy policy, Terms, Disclaimer and Editorial policy.
+- `static/`: the design (CSS and JS) and `static/logo/`, the full logo kit.
+- `build.py`: turns all of the above into the finished site in `public/`.
+- `.github/workflows/pages.yml`: rebuilds and publishes the site on GitHub Pages every time you push.
+
+Sections: India, Views, World, Business, Tech, Sports, Entertainment and Explainers.
+
+## Publish on GitHub Pages (one time)
+1. On GitHub, create a new **public** repository named `KhabarViews`. Leave it empty: don't add a README.
+2. Upload the contents of this folder. You can let Claude push it for you, or run:
+   ```
+   git init && git add . && git commit -m "KhabarViews site"
+   git branch -M main
+   git remote add origin https://github.com/viewskhabar-tech/KhabarViews.git
+   git push -u origin main
+   ```
+3. In the repo, go to **Settings → Pages → Build and deployment → Source** and choose **GitHub Actions**.
+4. Open the **Actions** tab. After the "Publish site" run turns green (about 1 minute), the site is live at
+   **https://viewskhabar-tech.github.io/KhabarViews/**
+
+After that, every push publishes automatically.
+
+## Write a story
+1. Copy `content/articles/_TEMPLATE.html` to `content/articles/your-story-slug.html`. The file name becomes the web address.
+2. Fill in the top lines: `title`, `summary`, `date`, `category` (india, views, world, business, tech, sports, entertainment or explainers) and `tags`. Set `draft: no`.
+   - `featured: yes` puts the story in the big homepage slot. `trending: yes` adds it to the Trending list.
+   - For opinion pieces, use `category: views` and start with "Opinion:" in the title.
+   - Images: put the file in `static/img/` and write `image: /static/img/photo.jpg`. Use only photos you took, or ones with a free licence such as Pexels, Unsplash or Wikimedia Commons, and credit them.
+3. Write the story below the `---` line in simple HTML: `<p>`, `<h2>`, `<ul>`, `<a>`.
+4. Commit and push. You can do it in the GitHub website editor too, and the site rebuilds itself.
+
+To preview on your computer, run `python3 build.py`, then `cd public && python3 -m http.server`.
+The local preview works at the domain root, so for a local test set `url` in `site.json` to `http://localhost:8000`.
+
+**Before you go live:** the 8 starter stories are marked `sample: yes` and show a yellow notice. Rewrite them in your own words with your own sources, then remove the `sample: yes` line, or delete them. Replace the bracketed placeholder on the About page with your real bio.
+
+## Custom domain (khabarviews.com) later
+1. Buy `khabarviews.com` (and `.in` if you like) from any registrar.
+2. In `site.json`, set `"url": "https://www.khabarviews.com"` and `"custom_domain": "www.khabarviews.com"`, then push.
+3. In the repo go to **Settings → Pages → Custom domain**, enter `www.khabarviews.com`, and add the DNS records GitHub shows you at your registrar: a CNAME from `www` to `viewskhabar-tech.github.io`, plus the four A records for the bare domain. Then tick **Enforce HTTPS**.
+
+## Google Search, AdSense and earning
+- **Search Console:** add the site, then submit `sitemap.xml` and `news-sitemap.xml`.
+- **AdSense:** apply once you have about 25 or more original stories and a custom domain. AdSense can't be used on a github.io address. Put your `ca-pub-...` ID in `site.json` → `adsense_client` and push. Turn on **Auto ads**, or paste ad slot IDs into `ad_slots` to fill the 6 placeholder spots. `ads.txt` is created for you.
+- **Contact form and newsletter:** create free forms (Formspree for contact, Buttondown or Mailchimp for the newsletter) and put their URLs in `contact_form_action` and `newsletter_action`.
+- **What earns on news sites:** original reporting, explainers and clearly labelled opinion. Google demotes rewritten or AI-spun copies of other outlets' stories, and AdSense rejects "low-value content". Publish regularly, link your sources and correct mistakes openly.
+
+## Logo kit (`static/logo/`)
+`logo-light.svg` / `logo-dark.svg` (wordmark), `logo-tagline-*.svg/png`, `logo-icon*.svg`, `favicon.svg`, `icon-180/512.png`, `og-image.png` (social share card, 1200×630), and `logo-trademark.jpg` / `logo-trademark-bw.jpg` (high-res, for a trademark filing).
