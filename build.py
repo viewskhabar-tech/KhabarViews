@@ -23,6 +23,64 @@ CAT_CSS = "".join(f'.k-{c["slug"]}{{color:{c.get("color", "#c8102e")}}}.ph-{c["s
 esc = html.escape
 
 
+# ---------------------------------------------------------------- book covers
+# content/book_covers.json maps a book title to an Open Library cover ID (or a full image URL).
+# Covers are served by the free Open Library Covers API: https://openlibrary.org/dev/docs/api/covers
+_COVERS_PATH = os.path.join(ROOT, "content", "book_covers.json")
+COVERS = json.load(open(_COVERS_PATH, encoding="utf-8")) if os.path.exists(_COVERS_PATH) else {}
+COVERS = {k: v for k, v in COVERS.items() if not k.startswith("_")}
+BOOK_PALETTE = ["#c8102e", "#1f6feb", "#0f9d58", "#7c3aed", "#b7791f", "#0d9488", "#d63384", "#e8590c", "#5c7cfa"]
+
+
+def _norm_title(t):
+    return re.sub(r"[^a-z0-9]+", " ", html.unescape(t).lower().replace("&", " and ")).strip()
+
+
+_COVER_KEYS = {_norm_title(k): v for k, v in COVERS.items()}
+
+
+def cover_url(title, override="", size="M"):
+    v = str(override or _COVER_KEYS.get(_norm_title(title), "")).strip()
+    if not v:
+        return ""
+    if v.startswith("http"):
+        return v
+    return f"https://covers.openlibrary.org/b/id/{v}-{size}.jpg"
+
+
+def book_cover(title, i=0, override="", cls="cover"):
+    """A real cover when we have one; the coloured initials spine shows if it is missing or fails to load."""
+    initials = "".join(w[0] for w in re.findall(r"[A-Za-z]+", html.unescape(title))[:2]).upper()
+    src = cover_url(title, override)
+    img = (f'<img src="{esc(src)}" alt="Cover of {esc(html.unescape(title))}" loading="lazy" decoding="async" '
+           f'referrerpolicy="no-referrer" onerror="this.remove()">') if src else ""
+    return (f'<span class="{cls}" style="--bc:{BOOK_PALETTE[i % len(BOOK_PALETTE)]}">'
+            f'<span>{esc(initials)}</span>{img}</span>')
+
+
+def add_article_covers(body):
+    """In book stories, put a small cover beside each paragraph or list item that opens with a known book title."""
+    if not _COVER_KEYS:
+        return body
+    n = 0
+
+    def repl(m):
+        nonlocal n
+        tag, attrs, bold, rest = m.group(1), m.group(2), m.group(3), m.group(4)
+        text = re.sub(r"^\s*\d+\.\s*", "", re.sub(r"<[^>]+>", "", bold))
+        nt = _norm_title(text)
+        hit = next((k for k in sorted(_COVER_KEYS, key=len, reverse=True)
+                    if nt == k or nt.startswith(k + " by ")), None)
+        if not hit:
+            return m.group(0)
+        n += 1
+        title = next(t for t in COVERS if _norm_title(t) == hit)
+        cov = book_cover(title, n, cls="cover bcov")
+        return f'<{tag}{attrs} class="bookline">{cov}<span class="btext"><b>{bold}</b>{rest}</span></{tag}>'
+
+    return re.sub(r"<(p|li)((?:\s(?!class=)[^>]*)?)>\s*<b>(.*?)</b>(.*?)</\1>", repl, body, flags=re.S)
+
+
 # ---------------------------------------------------------------- content
 def load_articles():
     arts = []
@@ -264,7 +322,6 @@ def books_hub():
         return ""
     data = json.load(open(path, encoding="utf-8"))
     label = data.get("button_label", "Buy now")
-    palette = ["#c8102e", "#1f6feb", "#0f9d58", "#7c3aed", "#b7791f", "#0d9488", "#d63384", "#e8590c", "#5c7cfa"]
     any_link = False
 
     def bcard(b, i):
@@ -275,8 +332,7 @@ def books_hub():
         if buy:
             any_link = True
             title = f'<a href="{esc(buy)}" target="_blank" rel="sponsored noopener">{title}</a>'
-        initials = "".join(w[0] for w in re.findall(r"[A-Za-z]+", b["title"])[:2]).upper()
-        return (f'<div class="book"><div class="cover" style="--bc:{palette[i % len(palette)]}"><span>{esc(initials)}</span></div>'
+        return (f'<div class="book">{book_cover(b["title"], i, b.get("cover", ""))}'
                 f'<div class="binfo"><h3>{title}</h3><p class="bauthor">{esc(b["author"])}</p>'
                 f'<p class="bwhy">{esc(b["why"])}</p>{btn}</div></div>')
 
@@ -316,7 +372,8 @@ def build_article(a, arts):
     related += [x for x in arts if x["category"] != a["category"] and x["slug"] != a["slug"]]
     rel = "".join(card(x, "sm", False) for x in related[:3])
     # put an ad after the 3rd paragraph
-    parts = re.split(r"(?<=</p>)", a["body"])
+    abody = add_article_covers(a["body"]) if a["category"] == "books" else a["body"]
+    parts = re.split(r"(?<=</p>)", abody)
     if len(parts) > 4:
         parts.insert(3, ad("in_article", "ad-inline"))
     body_html = "".join(parts)
