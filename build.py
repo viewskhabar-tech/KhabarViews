@@ -356,14 +356,37 @@ def books_hub():
                 f'<div class="binfo"><h3>{title}</h3><p class="bauthor">{esc(b["author"])}</p>'
                 f'<p class="bwhy">{esc(b["why"])}</p>{btn}</div></div>')
 
+    def gcard(b, i):
+        """A book a famous person recommended, with a link to where they said it."""
+        src = ""
+        if b.get("url"):
+            src = (f'<p class="bsrc">Source: <a href="{esc(b["url"])}" target="_blank" rel="noopener">'
+                   f'{esc(b.get("source", "link"))}</a></p>')
+        return (f'<div class="book">{book_cover(b["title"], i, b.get("cover", ""))}'
+                f'<div class="binfo"><h3>{esc(b["title"])}</h3><p class="bauthor">{esc(b["author"])}</p>'
+                f'<p class="bwhy">{esc(b["why"])}</p>{src}</div></div>')
+
     shelves = data.get("shelves", [])
+    great = data.get("great_people") or {}
     top = [b for sh in shelves for b in sh["books"] if b.get("top")]
     chips = "".join(f'<a href="#shelf-{esc(sh["slug"])}">{esc(sh["name"])}</a>' for sh in shelves)
-    html_out = f'<nav class="shelfnav" aria-label="Book shelves"><a href="#shelf-top">Our top picks</a>{chips}</nav>'
+    gchip = f'<a href="#shelf-great">{esc(great.get("name", "Recommended by great people"))}</a>' if great.get("people") else ""
+    html_out = f'<nav class="shelfnav" aria-label="Book shelves"><a href="#shelf-top">Our top picks</a>{gchip}{chips}</nav>'
     if top:
         html_out += (f'<section class="shelf" id="shelf-top"><div class="sh"><h2>Our top picks</h2></div>'
                      f'<p class="sdesc">If you read only ten books this year, start here.</p>'
                      f'<div class="books">{"".join(bcard(b, i) for i, b in enumerate(top))}</div></section>')
+    if great.get("people"):
+        people = great["people"]
+        pnav = "".join(f'<a href="#great-{esc(p["slug"])}">{esc(p["name"])}</a>' for p in people)
+        html_out += (f'<section class="shelf great" id="shelf-great"><div class="sh"><h2>{esc(great.get("name", "Recommended by great people"))}</h2></div>'
+                     f'<p class="sdesc">{esc(great.get("desc", ""))}</p><nav class="pnav" aria-label="People">{pnav}</nav>')
+        for n, p in enumerate(people):
+            html_out += (f'<div class="person" id="great-{esc(p["slug"])}"><h3 class="pname">{esc(p["name"])}'
+                         f' <span class="prole">{esc(p.get("role", ""))}</span></h3>'
+                         f'<p class="pintro">{esc(p.get("intro", ""))}</p>'
+                         f'<div class="books">{"".join(gcard(b, i + n) for i, b in enumerate(p["books"]))}</div></div>')
+        html_out += '</section>'
     for n, sh in enumerate(shelves):
         html_out += (f'<section class="shelf" id="shelf-{esc(sh["slug"])}"><div class="sh"><h2>{esc(sh["name"])}</h2></div>'
                      f'<p class="sdesc">{esc(sh.get("desc", ""))}</p>'
