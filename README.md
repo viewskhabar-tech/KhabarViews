@@ -34,7 +34,7 @@ After that, every push publishes automatically.
 2. Fill in the top lines: `title`, `summary`, `date`, `category` (india, views, world, business, tech, sports, entertainment or explainers) and `tags`. Set `draft: no`.
    - `featured: yes` puts the story in the big homepage slot. `trending: yes` adds it to the Trending list.
    - For opinion pieces, use `category: views` and start with "Opinion:" in the title.
-   - Images: put the file in `static/img/` and write `image: /static/img/photo.jpg`. Use only photos you took, or ones with a free licence such as Pexels, Unsplash or Wikimedia Commons, and credit them.
+   - Thumbnail (required): every story needs `image`, `image_alt` and `image_credit`. See **Thumbnails** below.
 3. Write the story below the `---` line in simple HTML: `<p>`, `<h2>`, `<ul>`, `<a>`.
 4. Commit and push. You can do it in the GitHub website editor too, and the site rebuilds itself.
 
@@ -42,6 +42,13 @@ To preview on your computer, run `python3 build.py`, then `cd public && python3 
 The local preview works at the domain root, so for a local test set `url` in `site.json` to `http://localhost:8000`.
 
 **Before you go live:** the 8 starter stories are marked `sample: yes` and show a yellow notice. Rewrite them in your own words with your own sources, then remove the `sample: yes` line, or delete them. Replace the bracketed placeholder on the About page with your real bio.
+
+## Thumbnails (every story must have one)
+`build.py` stops with an error if a published story has no `image:`, no `image_alt:` or no `image_credit:`, or if a local image file is missing. That keeps homepage cards, section pages and social share previews (`og:image`) from ever showing a blank box.
+- **Your own photo or illustration:** put it in `static/img/` (16:9, about 1600×900, PNG or JPG) and write `image: /static/img/name.png` and `image_credit: Photo: KhabarViews`.
+- **Free-licence photo:** Wikimedia Commons, Pexels or Unsplash. Write the full `https://` URL, then `image_credit: Photo: Author / Wikimedia Commons, CC BY-SA 4.0` and `image_source:` with the file page.
+- **Humour and satire:** use an original cartoon (see `static/img/illustrations/`), never a real person's photo in a joke.
+- Don't use photos copied from news sites, film posters or Google Images.
 
 ## Custom domain (khabarviews.com) later
 1. Buy `khabarviews.com` (and `.in` if you like) from any registrar.
