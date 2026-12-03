@@ -357,7 +357,8 @@ def build_category(c, arts):
     ca = [a for a in arts if a["category"] == c["slug"]]
     inner = "".join(card(a, "list") for a in ca) or '<p class="empty">No stories here yet.</p>'
     if c["slug"] == "books":
-        inner = books_hub() + '<div class="sh"><h2>Book stories and Authors Speak</h2></div>' + inner
+        # Stories go first so new posts are visible without scrolling past every shelf
+        inner = '<div class="sh"><h2>Latest book stories and Authors Speak</h2></div>' + inner + books_hub()
     body = f'''<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › <span>{esc(c["name"])}</span></nav>
 <header class="cathead"><h1>{esc(c["name"])}</h1><p>{esc(c["desc"])}</p></header>
 {ad("header", "ad-leader")}
