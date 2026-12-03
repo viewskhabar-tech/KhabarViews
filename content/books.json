@@ -1,6 +1,264 @@
 {
   "_how_to_add_links": "To link a book to its buying page, paste the link between the quotes after \"buy\" for that book, for example \"buy\": \"https://amzn.to/xxxx\". The book's title then becomes a clickable link. Leave it empty for no link. Set \"top\": true to show a book in Our Top Picks. Then push, and the site rebuilds.",
   "disclosure": "Some buying links on this page may be affiliate links. If you buy through them, KhabarViews may earn a small commission at no extra cost to you.",
+  "great_people": {
+    "name": "Recommended by great people",
+    "desc": "Books that leaders, founders and thinkers have themselves said shaped them. Each pick links to where they said it.",
+    "people": [
+      {
+        "slug": "gandhi",
+        "name": "Mahatma Gandhi",
+        "role": "Leader of India's freedom movement",
+        "intro": "Gandhi wrote openly about the books that changed him. In his autobiography he names the ones that shaped satyagraha, simple living and his idea of service.",
+        "books": [
+          {
+            "title": "Unto This Last",
+            "author": "John Ruskin",
+            "why": "A friend gave it to him for a train journey in 1904. Gandhi wrote that it was impossible to put down, and he decided to change his life by its ideals.",
+            "source": "Gandhi's autobiography, Part IV, ch. 18, \"The Magic Spell of a Book\"",
+            "url": "https://www.mkgandhi.org/storyofmylife/34magic_spell_of_book.php"
+          },
+          {
+            "title": "The Kingdom of God Is Within You",
+            "author": "Leo Tolstoy",
+            "why": "Gandhi wrote that this book \"overwhelmed me\" and left an abiding impression. It shaped his belief in non-violence.",
+            "source": "Gandhi's autobiography, Part II, ch. 15, \"Religious Ferment\"",
+            "url": "https://standardebooks.org/ebooks/mahatma-gandhi/the-story-of-my-experiments-with-truth/mahadev-desai/text/chapter-2-15"
+          },
+          {
+            "title": "Bhagavad Gita",
+            "author": "Ved Vyasa (Gandhi first read Edwin Arnold's translation)",
+            "why": "He first read it with two friends as a student in London, and it became the book he turned to all his life.",
+            "source": "Gandhi's autobiography, Part I, ch. 20, \"Acquaintance with Religions\"",
+            "url": "https://standardebooks.org/ebooks/mahatma-gandhi/the-story-of-my-experiments-with-truth/mahadev-desai/text/chapter-1-20"
+          }
+        ]
+      },
+      {
+        "slug": "kalam",
+        "name": "Dr A.P.J. Abdul Kalam",
+        "role": "Former President of India and scientist",
+        "intro": "In his book My Journey, Dr Kalam named three books he kept close for most of his life. He found the first one in a second-hand bookshop in Madras in 1953.",
+        "books": [
+          {
+            "title": "Light from Many Lamps",
+            "author": "Edited by Lillian Eichler Watson",
+            "why": "A collection of inspiring stories and quotations. Kalam called it his companion and kept going back to it.",
+            "source": "A.P.J. Abdul Kalam, My Journey (Rupa, 2013), excerpt",
+            "url": "https://brijeshmamgain.blogspot.com/2015/08/three-books-that-influenced-apj-abdul_9.html"
+          },
+          {
+            "title": "Thirukkural",
+            "author": "Thiruvalluvar",
+            "why": "The ancient Tamil book of couplets on virtue, wealth and love. Kalam said it gave him a code of conduct for his life.",
+            "source": "A.P.J. Abdul Kalam, My Journey (Rupa, 2013), excerpt",
+            "url": "https://brijeshmamgain.blogspot.com/2015/08/three-books-that-influenced-apj-abdul_9.html"
+          },
+          {
+            "title": "Man the Unknown",
+            "author": "Alexis Carrel",
+            "why": "A Nobel-winning surgeon on how the body and mind work together. Kalam said he thought everyone should read it.",
+            "source": "A.P.J. Abdul Kalam, My Journey (Rupa, 2013), excerpt",
+            "url": "https://brijeshmamgain.blogspot.com/2015/08/three-books-that-influenced-apj-abdul_9.html"
+          }
+        ]
+      },
+      {
+        "slug": "gates",
+        "name": "Bill Gates",
+        "role": "Microsoft co-founder",
+        "intro": "Gates reviews books on his blog, Gates Notes, and shares reading lists every year. These are the ones he has called his favourites or most important.",
+        "books": [
+          {
+            "title": "Enlightenment Now",
+            "author": "Steven Pinker",
+            "why": "In 2018 Gates called it his new favourite book of all time: the data on how life keeps getting better.",
+            "source": "Gates Notes (2018), via World Economic Forum",
+            "url": "https://www.weforum.org/stories/2018/04/bill-gates-has-a-new-favourite-book-of-all-time/"
+          },
+          {
+            "title": "The Better Angels of Our Nature",
+            "author": "Steven Pinker",
+            "why": "Why violence has fallen over history. Gates wrote in 2012 that it was one of the most important books he had ever read.",
+            "source": "Gates Notes (2012), via Inc.",
+            "url": "https://www.inc.com/jessica-stillman/bill-gates-all-time-best-books.html"
+          },
+          {
+            "title": "Business Adventures",
+            "author": "John Brooks",
+            "why": "Warren Buffett lent Gates his copy in 1991. Gates later called it the best business book he has ever read.",
+            "source": "Christian Science Monitor (2014)",
+            "url": "https://csmonitor.com/Books/2014/0714/What-s-Bill-Gates-s-favorite-business-book"
+          },
+          {
+            "title": "Factfulness",
+            "author": "Hans Rosling",
+            "why": "How to see the world as it really is, using facts. Gates gave it free to every US college graduate in 2018.",
+            "source": "World Economic Forum (2018)",
+            "url": "https://weforum.org/stories/2018/06/bill-gates-is-gifting-this-to-every-college-graduate"
+          },
+          {
+            "title": "Sapiens",
+            "author": "Yuval Noah Harari",
+            "why": "Gates recommends it to anyone interested in the history and future of our species.",
+            "source": "Gates Notes, via World Economic Forum",
+            "url": "https://www.weforum.org/stories/2018/02/13-books-on-science-bill-gates-thinks-everyone-should-read/"
+          }
+        ]
+      },
+      {
+        "slug": "buffett",
+        "name": "Warren Buffett",
+        "role": "Investor, Berkshire Hathaway",
+        "intro": "The world's most famous investor recommends books in his yearly letters to Berkshire shareholders. Start here if you want to learn investing from the source.",
+        "books": [
+          {
+            "title": "The Intelligent Investor",
+            "author": "Benjamin Graham",
+            "why": "Buffett read it at 19. In his preface to the book he calls it by far the best book about investing ever written.",
+            "source": "Buffett's preface; Motley Fool interview (2013), via WEF",
+            "url": "https://www.weforum.org/stories/business/18-books-warren-buffett-thinks-everyone-should-read/"
+          },
+          {
+            "title": "Common Stocks and Uncommon Profits",
+            "author": "Philip Fisher",
+            "why": "Fisher taught Buffett to look at the quality of a business, not just its price. \"I recommend him to you,\" Buffett said.",
+            "source": "Motley Fool interview (2013), via WEF",
+            "url": "https://www.weforum.org/stories/business/18-books-warren-buffett-thinks-everyone-should-read/"
+          },
+          {
+            "title": "The Little Book of Common Sense Investing",
+            "author": "John C. Bogle",
+            "why": "Buffett tells most people to buy low-cost index funds, and points them to Jack Bogle's book rather than to costly advisers.",
+            "source": "Berkshire Hathaway shareholder letter, via WEF",
+            "url": "https://www.weforum.org/stories/business/18-books-warren-buffett-thinks-everyone-should-read/"
+          },
+          {
+            "title": "Where Are the Customers' Yachts?",
+            "author": "Fred Schwed Jr.",
+            "why": "A 1940 book that pokes fun at Wall Street. Buffett called it the funniest book ever written about investing.",
+            "source": "Berkshire Hathaway shareholder letter (2006), via WEF",
+            "url": "https://www.weforum.org/stories/business/18-books-warren-buffett-thinks-everyone-should-read/"
+          }
+        ]
+      },
+      {
+        "slug": "obama",
+        "name": "Barack Obama",
+        "role": "Former US President",
+        "intro": "Obama says books helped him get through eight years in the White House, and he still shares reading lists every year. These are some he has named as favourites.",
+        "books": [
+          {
+            "title": "Song of Solomon",
+            "author": "Toni Morrison",
+            "why": "One of the novels Obama lists among his all-time favourites.",
+            "source": "Obama's favourites list, compiled by Entertainment Weekly (2017), via TIME",
+            "url": "https://time.com/4638127/barack-obama-book-list/"
+          },
+          {
+            "title": "Gilead",
+            "author": "Marilynne Robinson",
+            "why": "A quiet novel of letters from an old pastor to his young son. Also on Obama's all-time favourites list.",
+            "source": "Obama's favourites list, compiled by Entertainment Weekly (2017), via TIME",
+            "url": "https://time.com/4638127/barack-obama-book-list/"
+          },
+          {
+            "title": "The Three-Body Problem",
+            "author": "Liu Cixin",
+            "why": "The Chinese science-fiction hit he read as President. He said \"the scope of it was immense\".",
+            "source": "New York Times interview (January 2017), via TIME",
+            "url": "https://time.com/4638127/barack-obama-book-list/"
+          },
+          {
+            "title": "One Hundred Years of Solitude",
+            "author": "Gabriel García Márquez",
+            "why": "One of the books he gave his daughter Malia to read.",
+            "source": "New York Times interview (January 2017), via TIME",
+            "url": "https://time.com/4638127/barack-obama-book-list/"
+          }
+        ]
+      },
+      {
+        "slug": "jobs",
+        "name": "Steve Jobs",
+        "role": "Apple co-founder",
+        "intro": "Jobs's reading came from India and Zen as much as from business. His biographer Walter Isaacson describes the books that shaped him.",
+        "books": [
+          {
+            "title": "Autobiography of a Yogi",
+            "author": "Paramahansa Yogananda",
+            "why": "Jobs first read it as a teenager, read it again in India, and then once a year after that. Guests at his memorial were each given a copy.",
+            "source": "Walter Isaacson, Steve Jobs (2011), via TIME and YSS",
+            "url": "https://yssofindia.org/blog/autobiography-of-a-yogi-last-gift-of-steve-jobs"
+          },
+          {
+            "title": "Be Here Now",
+            "author": "Ram Dass",
+            "why": "A guide to meditation and mindfulness. \"It transformed me and many of my friends,\" Jobs said.",
+            "source": "Walter Isaacson, Steve Jobs (2011), via TIME",
+            "url": "https://time.com/4125709/books-inspired-steve-jobs/"
+          },
+          {
+            "title": "Zen Mind, Beginner's Mind",
+            "author": "Shunryu Suzuki",
+            "why": "Short talks on Zen practice. Jobs said Zen had been a deep influence on his life ever since.",
+            "source": "Walter Isaacson, Steve Jobs (2011), via TIME",
+            "url": "https://time.com/4125709/books-inspired-steve-jobs/"
+          },
+          {
+            "title": "The Innovator's Dilemma",
+            "author": "Clayton M. Christensen",
+            "why": "Why great companies lose to small new rivals. Isaacson writes that it deeply influenced how Jobs ran Apple.",
+            "source": "Walter Isaacson, Steve Jobs (2011), via TIME",
+            "url": "https://time.com/4125709/books-inspired-steve-jobs/"
+          }
+        ]
+      },
+      {
+        "slug": "musk",
+        "name": "Elon Musk",
+        "role": "Founder of SpaceX and Tesla",
+        "intro": "Musk is a heavy reader who often says he taught himself rocket science from books. These are the ones he has named in interviews.",
+        "books": [
+          {
+            "title": "The Hitchhiker's Guide to the Galaxy",
+            "author": "Douglas Adams",
+            "why": "He read it at 14 during what he calls an existential crisis. It taught him that asking the right question is the hard part.",
+            "source": "Musk interviews, via CNBC (2017)",
+            "url": "https://www.cnbc.com/2017/06/06/elon-musk-says-this-science-fiction-classic-changed-his-life.html"
+          },
+          {
+            "title": "Foundation",
+            "author": "Isaac Asimov",
+            "why": "The science-fiction series about saving civilisation from a dark age. Musk has linked it to his plans to make humans multi-planetary.",
+            "source": "The Guardian interview (2013), via TIME",
+            "url": "https://time.com/4122837/elon-musk-book-recommendations/"
+          },
+          {
+            "title": "Benjamin Franklin: An American Life",
+            "author": "Walter Isaacson",
+            "why": "The life of an inventor, writer and entrepreneur. \"Franklin's pretty awesome,\" Musk said.",
+            "source": "Foundation interview, via TIME",
+            "url": "https://time.com/4122837/elon-musk-book-recommendations/"
+          },
+          {
+            "title": "Structures: Or Why Things Don't Fall Down",
+            "author": "J.E. Gordon",
+            "why": "He calls it really, really good if you want a primer on structural design.",
+            "source": "KCRW interview, via TIME",
+            "url": "https://time.com/4122837/elon-musk-book-recommendations/"
+          },
+          {
+            "title": "Ignition!",
+            "author": "John D. Clark",
+            "why": "An informal, funny history of rocket fuels. Musk called it \"a really fun one\".",
+            "source": "Musk interview, via TIME",
+            "url": "https://time.com/4122837/elon-musk-book-recommendations/"
+          }
+        ]
+      }
+    ]
+  },
   "shelves": [
     {
       "slug": "popular",
