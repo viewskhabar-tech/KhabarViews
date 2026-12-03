@@ -82,6 +82,25 @@ def add_article_covers(body):
 
 
 # ---------------------------------------------------------------- content
+def check_thumbnail(fn, meta):
+    """Every published story must have a thumbnail with alt text and a credit, or the build stops."""
+    img = meta.get("image", "").strip()
+    problems = []
+    if not img:
+        problems.append("no 'image:' line (every story needs a thumbnail)")
+    elif img.startswith("/"):
+        if not os.path.isfile(os.path.join(ROOT, img.lstrip("/"))):
+            problems.append(f"image file {img} does not exist")
+    elif not img.startswith("https://"):
+        problems.append(f"image '{img}' must be a /static/... path or an https:// URL")
+    if img and not meta.get("image_alt", "").strip():
+        problems.append("no 'image_alt:' line (describe the picture)")
+    if img and not meta.get("image_credit", "").strip():
+        problems.append("no 'image_credit:' line (say who made or licensed the picture)")
+    if problems:
+        raise SystemExit(f"{fn}: " + "; ".join(problems) + ". See 'Thumbnails' in README.md.")
+
+
 def load_articles():
     arts = []
     folder = os.path.join(ROOT, "content", "articles")
@@ -102,6 +121,7 @@ def load_articles():
         cat = meta.get("category", SITE["categories"][0]["slug"])
         if cat not in CATS:
             raise SystemExit(f"{fn}: unknown category '{cat}'. Add it to site.json.")
+        check_thumbnail(fn, meta)
         arts.append({
             "slug": slug,
             "title": meta["title"],
