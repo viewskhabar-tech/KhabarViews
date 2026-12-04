@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="Arial, Helvetica, sans-serif">
+<rect width="1600" height="900" fill="#dff1ea"/>
+<rect x="0" y="700" width="1600" height="200" fill="#c9b79c"/>
+<line x1="0" y1="700" x2="1600" y2="700" stroke="#222" stroke-width="6"/>
+<!-- fridge -->
+<rect x="880" y="150" width="380" height="560" rx="18" fill="#f4f6f8" stroke="#222" stroke-width="8"/>
+<rect x="900" y="170" width="340" height="520" fill="#fff9d9" stroke="#222" stroke-width="5"/>
+<line x1="900" y1="330" x2="1240" y2="330" stroke="#222" stroke-width="5"/>
+<line x1="900" y1="490" x2="1240" y2="490" stroke="#222" stroke-width="5"/>
+<!-- open door -->
+<path d="M880 150 L760 200 L760 690 L880 710 Z" fill="#e3e8ec" stroke="#222" stroke-width="8"/>
+<!-- shelf items -->
+<rect x="930" y="270" width="60" height="60" fill="#e8590c" stroke="#222" stroke-width="4"/>
+<rect x="1150" y="250" width="50" height="80" fill="#7c3aed" stroke="#222" stroke-width="4"/>
+<circle cx="1040" cy="465" r="25" fill="#0f9d58" stroke="#222" stroke-width="4"/>
+<!-- light glow -->
+<path d="M900 170 L700 80 M1240 170 L1440 80" stroke="#f2c14e" stroke-width="6" stroke-dasharray="14 12"/>
+<!-- person -->
+<circle cx="560" cy="300" r="70" fill="#d9a066" stroke="#222" stroke-width="7"/>
+<path d="M495 280 q65 -90 130 0" fill="#3a2a1a" stroke="#222" stroke-width="5"/>
+<circle cx="585" cy="300" r="8" fill="#222"/>
+<circle cx="615" cy="300" r="8" fill="#222"/>
+<path d="M585 340 h30" stroke="#222" stroke-width="5"/>
+<rect x="490" y="370" width="140" height="200" rx="30" fill="#1f6feb" stroke="#222" stroke-width="7"/>
+<path d="M620 410 L740 400" stroke="#222" stroke-width="18" stroke-linecap="round"/>
+<path d="M500 570 L480 700 M610 570 L630 700" stroke="#222" stroke-width="18" stroke-linecap="round"/>
+<!-- thought bubble -->
+<circle cx="470" cy="210" r="12" fill="#fff" stroke="#222" stroke-width="4"/>
+<circle cx="430" cy="170" r="18" fill="#fff" stroke="#222" stroke-width="4"/>
+<ellipse cx="300" cy="100" rx="230" ry="70" fill="#fff" stroke="#222" stroke-width="6"/>
+<text x="300" y="92" text-anchor="middle" font-size="34" font-weight="900" fill="#222">5 minute mein</text>
+<text x="300" y="132" text-anchor="middle" font-size="34" font-weight="900" fill="#222">kuch naya aaya?</text>
+<!-- caption -->
+<rect x="80" y="760" width="1440" height="100" rx="14" fill="#fff8ea" stroke="#222" stroke-width="6"/>
+<text x="800" y="825" text-anchor="middle" font-size="46" font-weight="900" fill="#c8102e">Human habit #1: checking the fridge again</text>
+</svg>
