@@ -57,8 +57,9 @@ The local preview works at the domain root, so for a local test set `url` in `si
 
 ## Google Search, AdSense and earning
 - **Search Console:** add the site, then submit `sitemap.xml` and `news-sitemap.xml`.
-- **AdSense:** apply once you have about 25 or more original stories and a custom domain. AdSense can't be used on a github.io address. Put your `ca-pub-...` ID in `site.json` → `adsense_client` and push. Turn on **Auto ads**, or paste ad slot IDs into `ad_slots` to fill the 6 placeholder spots. `ads.txt` is created for you.
-- **Contact form and newsletter:** create free forms (Formspree for contact, Buttondown or Mailchimp for the newsletter) and put their URLs in `contact_form_action` and `newsletter_action`.
+- **AdSense:** apply once you have about 25 or more original stories and a custom domain. AdSense can't be used on a github.io address. Put your `ca-pub-...` ID in `site.json` → `adsense_client` and push. Turn on **Auto ads**, or paste ad slot IDs into `ad_slots` to fill the 6 ad spots. `ads.txt` is created for you. Until an AdSense ID is set, the ad spots are hidden on the live site; run `KV_AD_PLACEHOLDERS=1 python3 build.py` to see them in a local preview.
+- **Consent for Europe:** after approval, in AdSense go to **Privacy & messaging → European regulations** and publish the consent message. Google needs it to show personalised ads to visitors from the EEA, the UK and Switzerland, and the privacy policy already describes it.
+- **Contact form and newsletter:** create free forms (Formspree for contact, Buttondown or Mailchimp for the newsletter) and put their URLs in `contact_form_action` and `newsletter_action`. Until then the contact page shows only the email address and the newsletter box is hidden, because a static site can't receive form posts.
 - **What earns on news sites:** original reporting, explainers and clearly labelled opinion. Google demotes rewritten or AI-spun copies of other outlets' stories, and AdSense rejects "low-value content". Publish regularly, link your sources and correct mistakes openly.
 
 ## Logo kit (`static/logo/`)

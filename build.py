@@ -152,12 +152,15 @@ def fdate(d):
 
 # ---------------------------------------------------------------- pieces
 def ad(slot_name, size_class="ad-box"):
-    """Ad container. No AdSense ID -> visible placeholder (for design).
+    """Ad container. No AdSense ID -> nothing on the live site (an empty "Advertisement" box looks
+    unfinished to readers and AdSense reviewers); set KV_AD_PLACEHOLDERS=1 to see the spots locally.
     AdSense ID + slot ID -> real ad unit. AdSense ID only -> hidden (Auto ads fills the page)."""
     client = SITE.get("adsense_client", "").strip()
     slot = SITE.get("ad_slots", {}).get(slot_name, "").strip()
     if not client:
-        return f'<div class="ad {size_class}" aria-hidden="true"><span>Advertisement</span></div>'
+        if os.environ.get("KV_AD_PLACEHOLDERS") == "1":
+            return f'<div class="ad {size_class}" aria-hidden="true"><span>Advertisement</span></div>'
+        return ""
     if not slot:
         return ""
     return (f'<div class="ad {size_class} live"><ins class="adsbygoogle" style="display:block" '
@@ -206,19 +209,22 @@ def sidebar(arts, exclude=None):
         f'<li><a href="/category/{c["slug"]}.html">{esc(c["name"])}</a>'
         f'<span>{sum(1 for a in arts if a["category"] == c["slug"])}</span></li>'
         for c in SITE["categories"])
-    return f'''<aside class="sidebar">
-  {ad("sidebar", "ad-rect")}
-  <section class="widget"><h2 class="wt">Trending</h2><ol class="trend">{li}</ol></section>
-  <section class="widget news-letter">
+    nl_action = SITE.get("newsletter_action", "").strip()
+    # No signup service yet -> no form (a POST to a static page fails with an error).
+    newsletter = f'''  <section class="widget news-letter">
     <h2 class="wt">Get the weekly brief</h2>
     <p>The week's biggest stories and sharpest views, in one email.</p>
-    <form action="{esc(SITE.get("newsletter_action", "") or "/contact.html")}" method="post" class="nl">
+    <form action="{esc(nl_action)}" method="post" class="nl">
       <label class="sr" for="nl-email">Email address</label>
       <input id="nl-email" type="email" name="email" placeholder="you@example.com" required>
       <button type="submit">Subscribe</button>
     </form>
   </section>
-  <section class="widget"><h2 class="wt">Sections</h2><ul class="catlist">{cats}</ul></section>
+''' if nl_action else ""
+    return f'''<aside class="sidebar">
+  {ad("sidebar", "ad-rect")}
+  <section class="widget"><h2 class="wt">Trending</h2><ol class="trend">{li}</ol></section>
+{newsletter}  <section class="widget"><h2 class="wt">Sections</h2><ul class="catlist">{cats}</ul></section>
   {ad("sidebar2", "ad-tall")}
 </aside>'''
 
@@ -285,7 +291,7 @@ def page(title, body, desc="", path="/", active="", og_type="website", image="",
 </main>
 <footer class="footer"><div class="wrap">
   <div class="fcol"><a class="logo" href="/"><img src="/static/logo/logo-dark.svg" alt="{esc(SITE["name"])}" width="180" height="40"></a>
-    <p>{esc(SITE["tagline"])}. Independent reporting and explainers for engineers, students and the curious.</p></div>
+    <p>{esc(SITE["tagline"])}. Independent news, explainers and views for readers across India.</p></div>
   <div class="fcol"><h3>Sections</h3><ul>{"".join(f'<li><a href="/category/{c["slug"]}.html">{esc(c["name"])}</a></li>' for c in SITE["categories"])}</ul></div>
   <div class="fcol"><h3>Company</h3><ul>
     <li><a href="/about.html">About us</a></li><li><a href="/editorial-policy.html">Editorial policy</a></li>
@@ -498,6 +504,10 @@ def build_static_pages(arts):
                          ("{{updated}}", datetime.now().strftime("%d %B %Y")),
                          ("{{form_action}}", SITE.get("contact_form_action", "") or f"mailto:{SITE['email']}")):
             body = body.replace(key, esc(val))
+        if fn == "contact.html" and not SITE.get("contact_form_action", "").strip():
+            # No form service yet -> show the email address only, not a form that can't send.
+            body = re.sub(r'<form class="form".*?</form>\s*', "", body, flags=re.S)
+            body = body.replace(" or use the form below", "")
         wide = meta.get("layout") == "wide"
         inner = f'<article class="story static"><h1>{esc(meta["title"])}</h1><div class="prose">{body}</div></article>'
         if wide:

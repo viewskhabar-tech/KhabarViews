@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="Arial, Helvetica, sans-serif">
+<rect width="1600" height="900" fill="#fbe3e8"/>
+<!-- marigold strings -->
+<g fill="#f59f00" stroke="#b76e00" stroke-width="3">
+<circle cx="100" cy="40" r="18"/><circle cx="100" cy="80" r="18"/><circle cx="100" cy="120" r="18"/>
+<circle cx="400" cy="40" r="18"/><circle cx="400" cy="80" r="18"/><circle cx="400" cy="120" r="18"/>
+<circle cx="1200" cy="40" r="18"/><circle cx="1200" cy="80" r="18"/><circle cx="1200" cy="120" r="18"/>
+<circle cx="1500" cy="40" r="18"/><circle cx="1500" cy="80" r="18"/><circle cx="1500" cy="120" r="18"/>
+</g>
+<path d="M0 20 Q800 140 1600 20" fill="none" stroke="#c8102e" stroke-width="8"/>
+<!-- banner -->
+<rect x="470" y="60" width="660" height="140" rx="16" fill="#fff8ea" stroke="#222" stroke-width="6"/>
+<text x="800" y="122" text-anchor="middle" font-size="44" font-weight="900" fill="#c8102e">SHAADI SEASON</text>
+<text x="800" y="175" text-anchor="middle" font-size="38" font-weight="900" fill="#222">Survival Kit</text>
+<!-- floor -->
+<rect x="0" y="720" width="1600" height="180" fill="#8c5a3c"/>
+<line x1="0" y1="720" x2="1600" y2="720" stroke="#222" stroke-width="6"/>
+<!-- kit items: plate -->
+<ellipse cx="300" cy="560" rx="190" ry="60" fill="#e9ecef" stroke="#222" stroke-width="7"/>
+<circle cx="230" cy="545" r="30" fill="#e8590c" stroke="#222" stroke-width="4"/>
+<circle cx="300" cy="535" r="30" fill="#f2c14e" stroke="#222" stroke-width="4"/>
+<circle cx="370" cy="545" r="30" fill="#0f9d58" stroke="#222" stroke-width="4"/>
+<text x="300" y="680" text-anchor="middle" font-size="32" font-weight="900" fill="#222">Plate #4</text>
+<!-- shagun envelope -->
+<rect x="620" y="420" width="300" height="190" rx="10" fill="#fff" stroke="#222" stroke-width="7"/>
+<path d="M620 420 L770 530 L920 420" fill="none" stroke="#222" stroke-width="6"/>
+<text x="770" y="595" text-anchor="middle" font-size="40" font-weight="900" fill="#c8102e">₹101</text>
+<text x="770" y="680" text-anchor="middle" font-size="32" font-weight="900" fill="#222">Shagun</text>
+<!-- dhol -->
+<rect x="1080" y="400" width="300" height="210" rx="30" fill="#c8102e" stroke="#222" stroke-width="7"/>
+<ellipse cx="1080" cy="505" rx="30" ry="105" fill="#f3e3c3" stroke="#222" stroke-width="7"/>
+<ellipse cx="1380" cy="505" rx="30" ry="105" fill="#f3e3c3" stroke="#222" stroke-width="7"/>
+<path d="M1100 410 L1360 600 M1100 600 L1360 410" stroke="#f2c14e" stroke-width="6"/>
+<text x="1230" y="680" text-anchor="middle" font-size="32" font-weight="900" fill="#222">Dhol (non-stop)</text>
+<!-- music notes -->
+<text x="1430" y="380" font-size="70" fill="#222">♪</text>
+<text x="1000" y="360" font-size="60" fill="#222">♫</text>
+<!-- caption -->
+<rect x="200" y="770" width="1200" height="90" rx="14" fill="#fff8ea" stroke="#222" stroke-width="6"/>
+<text x="800" y="830" text-anchor="middle" font-size="42" font-weight="900" fill="#222">Pack light. Eat heavy. Dance on cue.</text>
+</svg>
