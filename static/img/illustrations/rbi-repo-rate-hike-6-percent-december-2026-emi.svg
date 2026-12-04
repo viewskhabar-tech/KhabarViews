@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="Arial, Helvetica, sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff7ea"/><stop offset="1" stop-color="#fde4c4"/></linearGradient></defs>
+<rect width="1600" height="900" fill="url(#bg)"/>
+<text x="90" y="150" font-size="76" font-weight="bold" fill="#3b1f0b" font-family="Georgia, 'Times New Roman', serif">Repo rate up to 6%</text>
+<text x="90" y="215" font-size="38" fill="#c8102e">RBI hikes by 50 basis points · 4 December 2026</text>
+<g transform="translate(120 300)">
+<rect x="0" y="0" width="560" height="500" rx="24" fill="#fff" stroke="#3b1f0b" stroke-width="5"/>
+<text x="280" y="90" font-size="40" text-anchor="middle" fill="#7a4a1f" font-weight="bold">REPO RATE</text>
+<text x="140" y="250" font-size="80" text-anchor="middle" fill="#9a8a7a">5.5%</text>
+<path d="M255 220 h65" stroke="#9a8a7a" stroke-width="10" stroke-linecap="round"/>
+<path d="M310 200 l25 20 l-25 20" fill="none" stroke="#9a8a7a" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="440" y="260" font-size="120" text-anchor="middle" fill="#c8102e" font-weight="bold">6%</text>
+<g font-size="30" fill="#3b1f0b">
+<text x="40" y="360">SDF  5.75%</text>
+<text x="40" y="410">MSF  6.25%</text>
+<text x="40" y="460">Vote  unanimous</text>
+</g>
+</g>
+<g transform="translate(780 300)">
+<path d="M0 500 L0 400 L130 280 L260 400 L260 500 Z" fill="#f4a259" stroke="#3b1f0b" stroke-width="5" stroke-linejoin="round"/>
+<rect x="100" y="420" width="60" height="80" fill="#3b1f0b"/>
+<path d="M330 470 C450 420 520 300 640 80" fill="none" stroke="#c8102e" stroke-width="22" stroke-linecap="round"/>
+<path d="M585 95 L650 60 L655 135" fill="none" stroke="#c8102e" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="300" y="40" width="230" height="300" rx="20" fill="#2b2b2b"/>
+<rect x="325" y="65" width="180" height="70" rx="8" fill="#d9f2d9"/>
+<text x="495" y="115" font-size="36" text-anchor="end" fill="#1b4d1b" font-weight="bold">EMI ↑</text>
+<g fill="#666"><rect x="325" y="160" width="45" height="35" rx="6"/><rect x="392" y="160" width="45" height="35" rx="6"/><rect x="460" y="160" width="45" height="35" rx="6"/>
+<rect x="325" y="215" width="45" height="35" rx="6"/><rect x="392" y="215" width="45" height="35" rx="6"/><rect x="460" y="215" width="45" height="35" rx="6"/>
+<rect x="325" y="270" width="45" height="35" rx="6"/><rect x="392" y="270" width="45" height="35" rx="6"/><rect x="460" y="270" width="45" height="35" rx="6" fill="#c8102e"/></g>
+</g>
+<text x="1510" y="860" font-size="24" text-anchor="end" fill="#7a4a1f">KhabarViews</text>
+</svg>
