@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="Georgia, 'Times New Roman', serif">
+<defs><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#141b3c"/><stop offset="1" stop-color="#3a3f7a"/></linearGradient></defs>
+<rect width="1600" height="900" fill="url(#s)"/>
+<g fill="#fff"><circle cx="900" cy="300" r="3"/><circle cx="420" cy="60" r="2"/><circle cx="700" cy="40" r="3"/><circle cx="980" cy="90" r="2"/><circle cx="1500" cy="300" r="3"/><circle cx="1050" cy="230" r="2"/><circle cx="260" cy="250" r="2"/><circle cx="1450" cy="70" r="2"/></g>
+<circle cx="1320" cy="190" r="90" fill="#e8590c"/>
+<ellipse cx="1320" cy="190" rx="150" ry="28" fill="none" stroke="#f2c14e" stroke-width="8" transform="rotate(-15 1320 190)"/>
+<text x="80" y="130" font-size="72" font-weight="bold" fill="#fff">Booker Prize 2026</text>
+<text x="80" y="195" font-size="42" fill="#c7d2fe">The six-book shortlist</text>
+<rect x="160" y="760" width="1280" height="34" fill="#8b5a2b" stroke="#222" stroke-width="5"/>
+<g stroke="#222" stroke-width="5">
+<rect x="230" y="470" width="150" height="290" rx="6" fill="#0d9488"/>
+<rect x="400" y="500" width="150" height="260" rx="6" fill="#c8102e"/>
+<rect x="570" y="380" width="190" height="380" rx="6" fill="#f2c14e"/>
+<rect x="780" y="490" width="150" height="270" rx="6" fill="#7c3aed"/>
+<rect x="950" y="460" width="150" height="300" rx="6" fill="#5c7cfa"/>
+<rect x="1120" y="510" width="150" height="250" rx="6" fill="#d63384"/>
+<polygon points="590,370 610,300 640,345 665,285 690,345 720,300 740,370" fill="#ffd43b"/>
+</g>
+<g fill="#fff" opacity=".6"><rect x="250" y="500" width="110" height="10"/><rect x="420" y="530" width="110" height="10"/><rect x="800" y="520" width="110" height="10"/><rect x="970" y="490" width="110" height="10"/><rect x="1140" y="540" width="110" height="10"/></g>
+<text x="665" y="560" font-size="44" font-weight="bold" fill="#222" text-anchor="middle">WINNER</text>
+<rect x="595" y="590" width="140" height="10" fill="#222" opacity=".5"/>
+<text x="800" y="860" font-size="32" fill="#c7d2fe" text-anchor="middle">A reading guide for Indian readers</text>
+</svg>

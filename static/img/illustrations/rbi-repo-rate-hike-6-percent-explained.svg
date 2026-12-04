@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="Georgia, 'Times New Roman', serif">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e6f4f1"/><stop offset="1" stop-color="#c9e7e1"/></linearGradient></defs>
+<rect width="1600" height="900" fill="url(#g)"/>
+<text x="80" y="140" font-size="84" font-weight="bold" fill="#0b3d38">Repo rate: 6%</text>
+<text x="80" y="210" font-size="40" fill="#0d9488">Up 50 basis points on 4 December 2026</text>
+<g stroke="#222" stroke-width="5">
+<rect x="120" y="690" width="160" height="60" rx="8" fill="#f2c14e"/>
+<rect x="300" y="630" width="160" height="120" rx="8" fill="#f2c14e"/>
+<rect x="480" y="560" width="160" height="190" rx="8" fill="#f2c14e"/>
+<rect x="660" y="470" width="160" height="280" rx="8" fill="#e8590c"/>
+</g>
+<g font-size="46" font-weight="bold" text-anchor="middle" fill="#222">
+<text x="200" y="735">₹</text><text x="380" y="700">₹</text><text x="560" y="660">5.5%</text><text x="740" y="560" fill="#fff">6%</text>
+</g>
+<polyline points="150,640 380,580 560,500 760,400" fill="none" stroke="#c8102e" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="800,370 735,385 775,435" fill="#c8102e"/>
+<line x1="60" y1="752" x2="900" y2="752" stroke="#222" stroke-width="6"/>
+<g transform="translate(1000,300)">
+<rect x="0" y="0" width="230" height="330" rx="22" fill="#1f2937" stroke="#222" stroke-width="5"/>
+<rect x="25" y="25" width="180" height="80" rx="8" fill="#a7f3d0"/>
+<text x="195" y="85" font-size="44" text-anchor="end" fill="#0b3d38" font-family="monospace">+957</text>
+<g fill="#94a3b8"><rect x="25" y="130" width="50" height="40" rx="6"/><rect x="90" y="130" width="50" height="40" rx="6"/><rect x="155" y="130" width="50" height="40" rx="6"/><rect x="25" y="185" width="50" height="40" rx="6"/><rect x="90" y="185" width="50" height="40" rx="6"/><rect x="155" y="185" width="50" height="40" rx="6"/><rect x="25" y="240" width="50" height="40" rx="6"/><rect x="90" y="240" width="50" height="40" rx="6"/></g>
+<rect x="155" y="240" width="50" height="40" rx="6" fill="#e8590c"/>
+</g>
+<g transform="translate(1270,250) rotate(6)">
+<rect x="0" y="0" width="250" height="360" fill="#fff" stroke="#222" stroke-width="5"/>
+<text x="125" y="60" font-size="34" font-weight="bold" text-anchor="middle" fill="#0b3d38">HOME LOAN</text>
+<text x="125" y="100" font-size="30" text-anchor="middle" fill="#555">EMI bill</text>
+<g stroke="#bbb" stroke-width="6"><line x1="30" y1="140" x2="220" y2="140"/><line x1="30" y1="180" x2="200" y2="180"/><line x1="30" y1="220" x2="210" y2="220"/></g>
+<text x="125" y="300" font-size="46" font-weight="bold" text-anchor="middle" fill="#c8102e">EMI ↑</text>
+</g>
+<text x="1320" y="790" font-size="34" text-anchor="middle" fill="#0b3d38">What it means for you</text>
+</svg>

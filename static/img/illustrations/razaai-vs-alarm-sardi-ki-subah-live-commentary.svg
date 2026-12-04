@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="'Comic Sans MS', 'Trebuchet MS', sans-serif">
+<rect width="1600" height="900" fill="#dbeafe"/>
+<rect y="640" width="1600" height="260" fill="#86c06c"/>
+<g fill="#fff" opacity=".8"><circle cx="200" cy="120" r="50"/><circle cx="260" cy="110" r="60"/><circle cx="320" cy="125" r="45"/></g>
+<g transform="translate(980,60)">
+<rect x="0" y="0" width="540" height="220" rx="14" fill="#1f2937" stroke="#222" stroke-width="6"/>
+<text x="270" y="60" font-size="40" fill="#fde047" text-anchor="middle" font-weight="bold">LIVE SCORE</text>
+<text x="40" y="125" font-size="44" fill="#fff">Razaai</text><text x="500" y="125" font-size="50" fill="#4ade80" text-anchor="end" font-weight="bold">6</text>
+<text x="40" y="190" font-size="44" fill="#fff">Alarm</text><text x="500" y="190" font-size="50" fill="#f87171" text-anchor="end" font-weight="bold">0</text>
+</g>
+<text x="60" y="270" font-size="64" font-weight="bold" fill="#1e3a8a">Razaai vs Alarm</text>
+<text x="60" y="330" font-size="38" fill="#c2410c">Sardi ki subah, live!</text>
+<g stroke="#222" stroke-width="6">
+<path d="M120,740 C120,560 300,520 520,540 C720,555 820,600 830,740 Z" fill="#f59f00"/>
+<path d="M200,650 Q400,600 620,640 M180,700 Q420,660 760,700" fill="none" stroke-width="4" stroke="#b45309"/>
+<circle cx="250" cy="560" r="62" fill="#e0b48a"/>
+<path d="M190,545 Q250,470 312,545 Z" fill="#c8102e"/>
+<circle cx="230" cy="568" r="6" fill="#222" stroke="none"/><circle cx="272" cy="568" r="6" fill="#222" stroke="none"/>
+<path d="M232,595 Q252,588 270,595" fill="none" stroke-width="4"/>
+</g>
+<g transform="translate(330,380)">
+<path d="M0,0 H470 Q500,0 500,30 V110 Q500,140 470,140 H90 L40,190 L55,140 H30 Q0,140 0,110 Z" fill="#fff" stroke="#222" stroke-width="5"/>
+<text x="250" y="85" font-size="38" text-anchor="middle" fill="#222" font-weight="bold">Bas paanch minute aur!</text>
+</g>
+<g transform="translate(1180,560)" stroke="#222" stroke-width="6">
+<circle cx="0" cy="0" r="95" fill="#c8102e"/>
+<circle cx="0" cy="0" r="72" fill="#fff"/>
+<line x1="0" y1="0" x2="0" y2="-50"/><line x1="0" y1="0" x2="38" y2="12"/>
+<path d="M-95,-30 Q-90,-130 0,-130 Q90,-130 95,-30 Z" fill="#1e3a8a"/>
+<rect x="-100" y="-40" width="200" height="16" fill="#334155"/>
+<line x1="-70" y1="85" x2="-90" y2="140"/><line x1="70" y1="85" x2="90" y2="140"/>
+<path d="M-140,-60 l-40,-20 M-140,-10 l-50,0 M140,-60 l40,-20 M140,-10 l50,0" stroke="#c8102e"/>
+</g>
+<circle cx="930" cy="610" r="28" fill="#c8102e" stroke="#222" stroke-width="5"/>
+<path d="M915,595 Q930,610 945,625" stroke="#fff" stroke-width="3" fill="none"/>
+<text x="1180" y="770" font-size="36" text-anchor="middle" fill="#1e3a8a" font-weight="bold">TRING TRING!</text>
+<text x="60" y="860" font-size="30" fill="#14532d">Satire · KhabarViews</text>
+</svg>
