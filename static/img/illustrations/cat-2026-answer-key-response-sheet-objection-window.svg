@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="Georgia, 'Times New Roman', serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#eef4ff"/><stop offset="1" stop-color="#dbe7fb"/></linearGradient></defs>
+<rect width="1600" height="900" fill="url(#bg)"/>
+<text x="90" y="150" font-size="78" font-weight="bold" fill="#13294b">CAT 2026 answer key</text>
+<text x="90" y="215" font-size="38" fill="#1f6feb" font-family="Arial, Helvetica, sans-serif">Response sheet out · Objections 8 to 10 December</text>
+<g transform="translate(110 280) rotate(-4)">
+<rect x="0" y="0" width="640" height="560" rx="14" fill="#fff" stroke="#13294b" stroke-width="5"/>
+<rect x="0" y="0" width="640" height="70" rx="14" fill="#13294b"/>
+<rect x="0" y="50" width="640" height="20" fill="#13294b"/>
+<text x="30" y="47" font-size="32" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-weight="bold">ANSWER SHEET</text>
+<g font-family="Arial, Helvetica, sans-serif" font-size="28" fill="#13294b">
+<text x="30" y="135">Q1</text><text x="30" y="215">Q2</text><text x="30" y="295">Q3</text><text x="30" y="375">Q4</text><text x="30" y="455">Q5</text><text x="30" y="525">Q6</text>
+</g>
+<g fill="none" stroke="#13294b" stroke-width="3">
+<circle cx="140" cy="125" r="22"/><circle cx="220" cy="125" r="22"/><circle cx="300" cy="125" r="22"/><circle cx="380" cy="125" r="22"/>
+<circle cx="140" cy="205" r="22"/><circle cx="220" cy="205" r="22"/><circle cx="300" cy="205" r="22"/><circle cx="380" cy="205" r="22"/>
+<circle cx="140" cy="285" r="22"/><circle cx="220" cy="285" r="22"/><circle cx="300" cy="285" r="22"/><circle cx="380" cy="285" r="22"/>
+<circle cx="140" cy="365" r="22"/><circle cx="220" cy="365" r="22"/><circle cx="300" cy="365" r="22"/><circle cx="380" cy="365" r="22"/>
+<circle cx="140" cy="445" r="22"/><circle cx="220" cy="445" r="22"/><circle cx="300" cy="445" r="22"/><circle cx="380" cy="445" r="22"/>
+</g>
+<g fill="#13294b"><circle cx="220" cy="125" r="16"/><circle cx="380" cy="205" r="16"/><circle cx="140" cy="285" r="16"/><circle cx="300" cy="365" r="16"/><circle cx="220" cy="445" r="16"/></g>
+<rect x="120" y="500" width="160" height="40" rx="6" fill="none" stroke="#13294b" stroke-width="3"/>
+<text x="140" y="530" font-size="26" fill="#13294b" font-family="Arial, Helvetica, sans-serif">42.5</text>
+<g stroke-width="9" fill="none" stroke-linecap="round">
+<path d="M470 125 l18 20 l34 -40" stroke="#0f9d58"/><path d="M470 205 l18 20 l34 -40" stroke="#0f9d58"/>
+<path d="M472 268 l40 36 M512 268 l-40 36" stroke="#c8102e"/>
+<path d="M470 365 l18 20 l34 -40" stroke="#0f9d58"/><path d="M470 445 l18 20 l34 -40" stroke="#0f9d58"/>
+<path d="M470 520 l18 20 l34 -40" stroke="#0f9d58"/>
+</g>
+</g>
+<g transform="translate(560 690) rotate(-35)">
+<rect x="0" y="0" width="300" height="34" fill="#f4b400" stroke="#13294b" stroke-width="4"/>
+<rect x="300" y="0" width="40" height="34" fill="#f2a7b5" stroke="#13294b" stroke-width="4"/>
+<polygon points="0,0 -50,17 0,34" fill="#f6d7a7" stroke="#13294b" stroke-width="4"/>
+<polygon points="-34,11 -50,17 -34,23" fill="#13294b"/>
+</g>
+<g transform="translate(960 290)">
+<rect x="0" y="0" width="520" height="470" rx="18" fill="#fff" stroke="#13294b" stroke-width="5"/>
+<rect x="0" y="0" width="520" height="90" rx="18" fill="#c8102e"/>
+<rect x="0" y="70" width="520" height="20" fill="#c8102e"/>
+<rect x="110" y="-24" width="18" height="50" rx="8" fill="#13294b"/><rect x="392" y="-24" width="18" height="50" rx="8" fill="#13294b"/>
+<text x="260" y="62" text-anchor="middle" font-size="44" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-weight="bold">DECEMBER</text>
+<g font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#13294b" text-anchor="middle">
+<text x="55" y="160">6</text><text x="125" y="160">7</text>
+<text x="195" y="160" fill="#fff">8</text><text x="265" y="160" fill="#fff">9</text><text x="335" y="160" fill="#fff">10</text>
+<text x="405" y="160">11</text><text x="470" y="160">12</text>
+<text x="55" y="240">13</text><text x="125" y="240">14</text><text x="195" y="240">15</text><text x="265" y="240">16</text><text x="335" y="240">17</text><text x="405" y="240">18</text><text x="470" y="240">19</text>
+</g>
+<rect x="165" y="118" width="200" height="58" rx="29" fill="#1f6feb" opacity=".9"/>
+<g font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#fff" text-anchor="middle" font-weight="bold"><text x="195" y="160">8</text><text x="265" y="160">9</text><text x="335" y="160">10</text></g>
+<text x="260" y="330" text-anchor="middle" font-size="36" fill="#13294b" font-family="Arial, Helvetica, sans-serif" font-weight="bold">Objection window</text>
+<text x="260" y="385" text-anchor="middle" font-size="30" fill="#334" font-family="Arial, Helvetica, sans-serif">8 Dec, 12 noon to</text>
+<text x="260" y="425" text-anchor="middle" font-size="30" fill="#334" font-family="Arial, Helvetica, sans-serif">10 Dec, 11:55 pm</text>
+</g>
+<text x="1510" y="865" text-anchor="end" font-size="24" fill="#13294b" opacity=".7" font-family="Arial, Helvetica, sans-serif">KhabarViews</text>
+</svg>
