@@ -460,9 +460,18 @@ def build_article(a, arts):
     rel = "".join(card(x, "sm", False) for x in related[:3])
     # put an ad after the 3rd paragraph
     abody = add_article_covers(a["body"]) if a["category"] == "books" else a["body"]
-    parts = re.split(r"(?<=</p>)", abody)
+    parts = re.split(r"(?<=</p>)|(?<=</ol>)|(?<=</ul>)", abody)
+    parts = [x for x in parts if x]
     if len(parts) > 4:
-        parts.insert(3, ad("in_article", "ad-inline"))
+        # only at a point outside any <div> (e.g. not inside a WhatsApp-chat or key-points box)
+        depth, spot = 0, None
+        for i, part in enumerate(parts[:-1], 1):
+            depth += len(re.findall(r"<div\b", part)) - len(re.findall(r"</div>", part))
+            if i >= 3 and depth == 0:
+                spot = i
+                break
+        if spot is not None:
+            parts.insert(spot, ad("in_article", "ad-inline"))
     body_html = "".join(parts)
     tags = "".join(f'<li>{esc(t)}</li>' for t in a["tags"])
     upd = (f' · Updated <time datetime="{a["updated"].date()}">{fdate(a["updated"])}</time>' if a["updated"] else "")
