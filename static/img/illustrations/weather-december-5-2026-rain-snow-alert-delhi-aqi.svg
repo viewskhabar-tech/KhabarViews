@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="Arial, Helvetica, sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dbe7f3"/><stop offset="1" stop-color="#9fb6cc"/></linearGradient></defs>
+<rect width="1600" height="900" fill="url(#bg)"/>
+<text x="80" y="120" font-size="70" font-weight="bold" fill="#13293d" font-family="Georgia, 'Times New Roman', serif">Weather today: 5 December</text>
+<text x="80" y="180" font-size="36" fill="#24425e">Snow in the hills · Rain in the north · Fog · Heavy rain in the south</text>
+<!-- mountains -->
+<polygon points="60,520 260,280 460,520" fill="#5b6f82"/><polygon points="200,350 260,280 320,350 290,340 260,360 230,340" fill="#fff"/>
+<polygon points="300,520 500,250 700,520" fill="#4a5e70"/><polygon points="440,330 500,250 560,330 530,320 500,345 470,320" fill="#fff"/>
+<g fill="#fff"><circle cx="250" cy="230" r="6"/><circle cx="330" cy="210" r="6"/><circle cx="420" cy="235" r="6"/><circle cx="520" cy="200" r="6"/><circle cx="600" cy="230" r="6"/><circle cx="380" cy="260" r="5"/></g>
+<rect x="80" y="560" width="520" height="80" rx="40" fill="#13293d"/><text x="340" y="612" font-size="32" fill="#fff" text-anchor="middle" font-weight="bold">J&amp;K · Himachal · U'khand</text>
+<!-- rain cloud -->
+<g transform="translate(760 230)">
+<ellipse cx="160" cy="110" rx="160" ry="80" fill="#6c7a89"/><ellipse cx="90" cy="90" rx="90" ry="70" fill="#7d8b99"/><ellipse cx="240" cy="80" rx="100" ry="80" fill="#7d8b99"/>
+<g stroke="#1f6feb" stroke-width="8" stroke-linecap="round"><line x1="60" y1="200" x2="40" y2="250"/><line x1="120" y1="210" x2="100" y2="260"/><line x1="180" y1="200" x2="160" y2="250"/><line x1="240" y1="210" x2="220" y2="260"/><line x1="300" y1="200" x2="280" y2="250"/></g>
+</g>
+<rect x="660" y="560" width="440" height="80" rx="40" fill="#1f6feb"/><text x="880" y="612" font-size="32" fill="#fff" text-anchor="middle" font-weight="bold">Delhi-NCR · Punjab · UP</text>
+<!-- AQI badge -->
+<g transform="translate(1230 230)">
+<circle cx="140" cy="140" r="130" fill="#7b1e3a"/><text x="140" y="115" font-size="34" fill="#fff" text-anchor="middle">Delhi AQI</text>
+<text x="140" y="185" font-size="80" fill="#fff" text-anchor="middle" font-weight="bold">314</text><text x="140" y="230" font-size="28" fill="#ffd6e0" text-anchor="middle">very poor</text>
+</g>
+<rect x="1140" y="560" width="400" height="80" rx="40" fill="#0f766e"/><text x="1340" y="612" font-size="32" fill="#fff" text-anchor="middle" font-weight="bold">Heavy rain: TN, Kerala</text>
+<rect x="0" y="700" width="1600" height="200" fill="#13293d"/>
+<text x="80" y="780" font-size="40" fill="#fff" font-weight="bold">Night temperatures in the north to fall 2 to 4°C</text>
+<text x="80" y="840" font-size="32" fill="#c9d6e3">IMD: no significant cold wave expected until mid-December</text>
+<text x="1520" y="840" font-size="28" fill="#c9d6e3" text-anchor="end">KhabarViews</text>
+</svg>
