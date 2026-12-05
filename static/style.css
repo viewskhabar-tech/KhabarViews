@@ -215,3 +215,15 @@ html.dark .lg-dark{display:block}
 .tlink{display:block;align-self:start}
 .great .pnav{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 18px}.great .pnav a{font:600 12px/1 var(--sans);padding:6px 10px;border-radius:999px;background:var(--bg2);color:var(--ink2);text-decoration:none}.great .pnav a:hover{color:var(--brand)}
 .person{margin:0 0 26px;scroll-margin-top:16px}.pname{font:700 19px/1.3 var(--serif);margin:0 0 4px}.prole{font:500 13px/1 var(--sans);color:var(--ink2);margin-left:6px}.pintro{font:15px/1.5 var(--sans);color:var(--ink2);margin:0 0 12px}.bsrc{font:12px/1.4 var(--sans);color:var(--ink2);margin:0}.bsrc a{color:var(--ink2)}
+/* Column box (e.g. Bollywood Gupshup on the Entertainment page) */
+.colbox{border:2px solid #b7791f;border-radius:10px;background:linear-gradient(135deg,#fff7e6,#fff);padding:16px 18px;margin:0 0 26px}
+html.dark .colbox{background:linear-gradient(135deg,#2a1f0d,var(--bg2))}
+.colhead{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;border-bottom:1px dashed #b7791f;padding-bottom:8px;margin-bottom:12px}
+.colhead h2{margin:0;font:800 24px/1.2 var(--serif);color:#b7791f}
+.colhead h2 a{color:inherit}
+.colhead p{margin:0;flex:1;color:var(--ink2);font-style:italic;font-size:15px}
+.colbox ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px}
+.colbox li .thumb{width:100%;aspect-ratio:16/9;height:auto;object-fit:cover;border-radius:6px}
+.colbox h3{margin:6px 0 4px;font:700 16px/1.3 var(--serif)}
+.colkick{color:#b7791f}
+@media (max-width:720px){.colhead p{flex-basis:100%}}

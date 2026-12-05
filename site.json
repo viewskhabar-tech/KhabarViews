@@ -79,5 +79,14 @@
       "desc": "The big stories, explained simply.",
       "color": "#0d9488"
     }
+  ],
+  "columns": [
+    {
+      "slug": "bollywood-gupshup",
+      "name": "Bollywood Gupshup",
+      "category": "entertainment",
+      "tagline": "Chatpati Bollywood baatein, pakki khabar ke saath.",
+      "desc": "Our daily chatpata column on Bollywood: star buzz, film announcements, re-releases, court cases and awards nights, in Hinglish. Every item is based on publicly reported news with sources linked; we don't run unverified rumours."
+    }
   ]
 }
