@@ -8,7 +8,7 @@ Edit site.json for your name, domain, AdSense ID and categories.
 Add an article by creating a file in content/articles/ (copy _TEMPLATE.html).
 """
 import html, json, math, os, re, shutil
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from email.utils import format_datetime
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -299,8 +299,11 @@ def page(title, body, desc="", path="/", active="", og_type="website", image="",
 
 # ---------------------------------------------------------------- pages
 def build_home(arts):
-    feat = [a for a in arts if a["featured"]] or arts
-    lead = feat[0]
+    # Lead story: a featured (else trending) story from the last 24 hours, else the newest story.
+    # Old "featured: yes" stories must not pin the big slot for days.
+    fresh = [a for a in arts if a["date"] >= arts[0]["date"] - timedelta(hours=24)]
+    lead = next((a for a in fresh if a["featured"]), None) or \
+        next((a for a in fresh if a["trending"]), None) or arts[0]
     side = [a for a in arts if a is not lead][:3]
     used = {lead["slug"], *[a["slug"] for a in side]}
     latest = [a for a in arts if a["slug"] not in used][:8]
