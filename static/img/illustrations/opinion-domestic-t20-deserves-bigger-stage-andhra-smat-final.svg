@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="'Trebuchet MS', Arial, sans-serif">
+<rect width="1600" height="900" fill="#0b1220"/>
+<polygon points="760,0 880,0 1180,900 460,900" fill="#fef9c3" opacity=".18"/>
+<g fill="#334155"><rect x="0" y="300" width="1600" height="60"/><rect x="0" y="360" width="1600" height="60" fill="#1e293b"/><rect x="0" y="420" width="1600" height="60"/></g>
+<g fill="#64748b"><circle cx="120" cy="330" r="12"/><circle cx="420" cy="390" r="12"/><circle cx="1320" cy="330" r="12"/><circle cx="1480" cy="450" r="12"/><circle cx="260" cy="450" r="12"/></g>
+<ellipse cx="800" cy="760" rx="900" ry="300" fill="#166534"/>
+<rect x="740" y="560" width="120" height="300" fill="#a3a36a" opacity=".7"/>
+<g stroke="#f8fafc" stroke-width="6"><line x1="770" y1="560" x2="770" y2="620"/><line x1="800" y1="560" x2="800" y2="620"/><line x1="830" y1="560" x2="830" y2="620"/></g>
+<g transform="translate(800,620)" stroke="#111" stroke-width="5">
+<circle cx="0" cy="-200" r="38" fill="#1d4ed8"/>
+<rect x="-35" y="-165" width="70" height="120" rx="14" fill="#f8fafc"/>
+<rect x="-30" y="-45" width="24" height="110" fill="#f8fafc"/><rect x="6" y="-45" width="24" height="110" fill="#f8fafc"/>
+<line x1="30" y1="-130" x2="150" y2="-230" stroke-width="16" stroke="#d97706"/>
+</g>
+<circle cx="1000" cy="330" r="16" fill="#dc2626" stroke="#111" stroke-width="3"/>
+<g transform="translate(1440,90)" fill="#fef9c3"><rect x="-70" y="-40" width="140" height="80" rx="8"/><rect x="-6" y="40" width="12" height="160" fill="#94a3b8"/></g>
+<g transform="translate(160,90)" fill="#fef9c3"><rect x="-70" y="-40" width="140" height="80" rx="8"/><rect x="-6" y="40" width="12" height="160" fill="#94a3b8"/></g>
+<text x="800" y="120" font-size="66" text-anchor="middle" fill="#fbbf24" font-weight="bold">Domestic cricket</text>
+<text x="800" y="200" font-size="54" text-anchor="middle" fill="#f8fafc">deserves the spotlight</text>
+<rect x="560" y="230" width="480" height="50" rx="25" fill="#c8102e"/>
+<text x="800" y="266" font-size="30" text-anchor="middle" fill="#fff" font-weight="bold">OPINION</text>
+</svg>

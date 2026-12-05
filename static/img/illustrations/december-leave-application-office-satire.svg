@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="'Comic Sans MS', 'Trebuchet MS', sans-serif">
+<rect width="1600" height="900" fill="#fef3c7"/>
+<rect y="700" width="1600" height="200" fill="#d6b48a"/>
+<text x="60" y="110" font-size="70" font-weight="bold" fill="#7c2d12">December ki chhutti</text>
+<text x="60" y="175" font-size="40" fill="#1e3a8a">Leave lene ka survival guide</text>
+<g transform="translate(1130,60)" stroke="#222" stroke-width="5">
+<rect width="400" height="330" rx="12" fill="#fff"/>
+<rect width="400" height="70" rx="12" fill="#c8102e"/>
+<text x="200" y="50" font-size="38" fill="#fff" text-anchor="middle" stroke="none" font-weight="bold">DECEMBER</text>
+<g fill="#fecaca" stroke="none"><rect x="245" y="95" width="60" height="50" rx="8"/><rect x="320" y="95" width="60" height="50" rx="8"/><rect x="20" y="165" width="60" height="50" rx="8"/><rect x="95" y="165" width="60" height="50" rx="8"/><rect x="170" y="165" width="60" height="50" rx="8"/><rect x="245" y="165" width="60" height="50" rx="8"/><rect x="320" y="165" width="60" height="50" rx="8"/><rect x="20" y="235" width="60" height="50" rx="8"/></g>
+<g font-size="30" fill="#222" stroke="none" text-anchor="middle">
+<text x="50" y="130">21</text><text x="125" y="130">22</text><text x="200" y="130">23</text><text x="275" y="130">24</text><text x="350" y="130">25</text>
+<text x="50" y="200">26</text><text x="125" y="200">27</text><text x="200" y="200">28</text><text x="275" y="200">29</text><text x="350" y="200">30</text>
+<text x="50" y="270">31</text>
+</g>
+
+</g>
+<!-- desk and manager -->
+<g stroke="#222" stroke-width="6">
+<rect x="1080" y="560" width="440" height="40" fill="#8b5a2b"/>
+<rect x="1110" y="600" width="30" height="130" fill="#8b5a2b"/><rect x="1460" y="600" width="30" height="130" fill="#8b5a2b"/>
+<circle cx="1300" cy="440" r="70" fill="#e0b48a"/>
+<path d="M1230,430 Q1300,340 1370,430" fill="#333"/>
+<rect x="1240" y="505" width="120" height="60" fill="#475569"/>
+<path d="M1265,450 l20,0 M1315,450 l20,0" stroke-width="5"/>
+<path d="M1275,480 Q1300,470 1325,480" fill="none" stroke-width="4"/>
+<rect x="1150" y="520" width="80" height="40" fill="#fff"/><rect x="1380" y="510" width="90" height="50" fill="#fff"/>
+</g>
+<text x="1300" y="590" font-size="26" text-anchor="middle" fill="#fff" font-weight="bold">MANAGER</text>
+<!-- queue -->
+<g stroke="#222" stroke-width="6">
+<g transform="translate(940,560)"><circle cx="0" cy="-90" r="45" fill="#c68642"/><rect x="-40" y="-45" width="80" height="150" rx="20" fill="#2563eb"/><rect x="40" y="-20" width="86" height="75" fill="#fff"/></g>
+<g transform="translate(770,570)"><circle cx="0" cy="-90" r="45" fill="#e0b48a"/><rect x="-40" y="-45" width="80" height="150" rx="20" fill="#16a34a"/><rect x="40" y="-20" width="86" height="75" fill="#fff"/></g>
+<g transform="translate(600,575)"><circle cx="0" cy="-90" r="45" fill="#8d5524"/><rect x="-40" y="-45" width="80" height="150" rx="20" fill="#9333ea"/><rect x="40" y="-20" width="86" height="75" fill="#fff"/></g>
+<g transform="translate(430,580)"><circle cx="0" cy="-90" r="45" fill="#f1c27d"/><rect x="-40" y="-45" width="80" height="150" rx="20" fill="#ea580c"/><rect x="40" y="-20" width="86" height="75" fill="#fff"/></g>
+<g transform="translate(260,585)"><circle cx="0" cy="-90" r="45" fill="#c68642"/><rect x="-40" y="-45" width="80" height="150" rx="20" fill="#0891b2"/><rect x="40" y="-20" width="86" height="75" fill="#fff"/></g>
+<g transform="translate(100,590)"><circle cx="0" cy="-90" r="45" fill="#e0b48a"/><rect x="-40" y="-45" width="80" height="150" rx="20" fill="#db2777"/><rect x="40" y="-20" width="86" height="75" fill="#fff"/></g>
+</g>
+<g font-size="19" fill="#222" text-anchor="middle" font-weight="bold"><text x="1023" y="585">LEAVE</text><text x="853" y="595">LEAVE</text><text x="683" y="600">LEAVE</text><text x="513" y="605">LEAVE</text><text x="343" y="610">LEAVE</text><text x="183" y="615">LEAVE</text></g>
+<g transform="translate(700,240)">
+<rect x="0" y="0" width="360" height="130" rx="28" fill="#fff" stroke="#222" stroke-width="5"/><path d="M190,127 L240,190 L250,127" fill="#fff" stroke="#222" stroke-width="5"/><rect x="192" y="118" width="55" height="10" fill="#fff"/>
+<text x="180" y="82" font-size="44" text-anchor="middle" fill="#222" font-weight="bold">Sir, bas 7 din!</text>
+</g>
+<text x="800" y="860" font-size="34" text-anchor="middle" fill="#7c2d12" font-weight="bold">Leave balance: 9 days. Lapses on 31 Dec.</text>
+</svg>

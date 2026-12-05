@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="'Trebuchet MS', Arial, sans-serif">
+<rect width="1600" height="900" fill="#e0f2fe"/>
+<text x="70" y="115" font-size="72" font-weight="bold" fill="#0c4a6e">Flight cancelled?</text>
+<text x="70" y="190" font-size="50" fill="#c2410c" font-weight="bold">Know your rights</text>
+<g transform="translate(70,250)">
+<rect width="800" height="420" rx="16" fill="#111827"/>
+<text x="30" y="60" font-size="34" fill="#fbbf24" font-weight="bold">DEPARTURES</text>
+<g font-family="'Courier New', monospace" font-size="32" fill="#e5e7eb">
+<text x="30" y="130">DEL → BOM  06:10</text><text x="30" y="200">BOM → DXB  09:45</text><text x="30" y="270">CCU → DEL  13:20</text><text x="30" y="340">PNQ → DEL  17:05</text><text x="30" y="400">HYD → GOI  20:30</text>
+</g>
+<g font-family="'Courier New', monospace" font-size="30" fill="#f87171" font-weight="bold">
+<text x="530" y="130">CANCELLED</text><text x="530" y="200">CANCELLED</text><text x="530" y="270">CANCELLED</text><text x="530" y="340">CANCELLED</text><text x="530" y="400">CANCELLED</text>
+</g>
+</g>
+<g transform="translate(980,520)" stroke="#334155" stroke-width="5">
+<path d="M0,40 L470,40 Q520,40 520,70 Q520,100 470,100 L0,100 Q-20,70 0,40 Z" fill="#f8fafc"/>
+<path d="M200,40 L300,-60 L340,-60 L290,40 Z" fill="#cbd5e1"/>
+<path d="M200,100 L300,190 L340,190 L290,100 Z" fill="#cbd5e1"/>
+<path d="M20,40 L-10,-30 L40,-30 L80,40 Z" fill="#cbd5e1"/>
+<g fill="#7dd3fc" stroke="none"><circle cx="420" cy="65" r="9"/><circle cx="390" cy="65" r="9"/><circle cx="360" cy="65" r="9"/><circle cx="330" cy="65" r="9"/></g>
+</g>
+<rect y="760" width="1600" height="140" fill="#64748b"/>
+<g fill="#f8fafc"><rect x="100" y="820" width="120" height="16"/><rect x="400" y="820" width="120" height="16"/><rect x="700" y="820" width="120" height="16"/><rect x="1000" y="820" width="120" height="16"/><rect x="1300" y="820" width="120" height="16"/></g>
+<g transform="translate(1100,180)">
+<rect width="420" height="230" rx="16" fill="#fff" stroke="#0c4a6e" stroke-width="5"/>
+<text x="210" y="60" font-size="34" text-anchor="middle" fill="#0c4a6e" font-weight="bold">DGCA rules</text>
+<text x="30" y="115" font-size="30" fill="#111">✓ Full refund</text>
+<text x="30" y="160" font-size="30" fill="#111">✓ Or another flight</text>
+<text x="30" y="205" font-size="30" fill="#111">✓ Card refund: 7 days</text>
+</g>
+</svg>
