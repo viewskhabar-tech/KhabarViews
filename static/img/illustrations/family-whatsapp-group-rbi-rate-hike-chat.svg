@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="'Comic Sans MS', 'Trebuchet MS', sans-serif">
+<rect width="1600" height="900" fill="#fde68a"/>
+<g transform="translate(560,40)">
+<rect width="520" height="840" rx="50" fill="#111" />
+<rect x="22" y="22" width="476" height="796" rx="34" fill="#efe7dd"/>
+<rect x="22" y="22" width="476" height="110" rx="34" fill="#075e54"/><rect x="22" y="80" width="476" height="52" fill="#075e54"/>
+<text x="60" y="88" font-size="34" fill="#fff" font-weight="bold">Sharma Parivaar 🙏🌹</text>
+<text x="60" y="122" font-size="22" fill="#d1fae5">Mama ji is typing...</text>
+<rect x="44" y="160" width="300" height="190" rx="14" fill="#fff"/>
+<rect x="60" y="176" width="268" height="130" rx="8" fill="#fbbf24"/>
+<circle cx="194" cy="241" r="40" fill="#92400e"/><g fill="#f59e0b"><circle cx="194" cy="185" r="18"/><circle cx="194" cy="297" r="18"/><circle cx="138" cy="241" r="18"/><circle cx="250" cy="241" r="18"/></g>
+<text x="60" y="336" font-size="22" fill="#111">Suprabhat 🙏</text>
+<rect x="44" y="370" width="420" height="150" rx="14" fill="#fff"/>
+<text x="62" y="402" font-size="20" fill="#667781" font-style="italic">↪ Forwarded many times</text>
+<text x="62" y="440" font-size="26" fill="#c8102e" font-weight="bold">RBI NE RATE BADHAYA!!!</text>
+<text x="62" y="476" font-size="24" fill="#111">SAB PAISA NIKAAL LO!!! 🙏🙏</text>
+<text x="62" y="506" font-size="24" fill="#111">SHARE KARO!!!</text>
+<rect x="150" y="540" width="330" height="90" rx="14" fill="#d9fdd3"/>
+<text x="170" y="595" font-size="26" fill="#111">Mama ji ye fake hai</text>
+<rect x="44" y="650" width="240" height="80" rx="14" fill="#fff"/>
+<text x="64" y="702" font-size="26" fill="#111">🎤 ▶ ━━━ 4:37</text>
+<rect x="44" y="745" width="110" height="56" rx="14" fill="#fff"/><text x="70" y="785" font-size="32">👍</text>
+<rect x="170" y="745" width="110" height="56" rx="14" fill="#fff"/><text x="196" y="785" font-size="32">👍</text>
+<rect x="296" y="745" width="110" height="56" rx="14" fill="#fff"/><text x="322" y="785" font-size="32">👍</text>
+</g>
+<g stroke="#222" stroke-width="6" transform="translate(1260,330)">
+<path d="M-90,570 C-90,380 190,380 190,570 Z" fill="#16a34a"/>
+<circle cx="50" cy="250" r="100" fill="#e0b48a"/>
+<path d="M-50,225 Q50,120 150,225 Q100,175 50,175 Q0,175 -50,225 Z" fill="#111"/>
+<path d="M-40,230 Q60,170 130,260 L120,300 Q40,230 -30,290 Z" fill="#e0b48a"/>
+<path d="M-120,300 Q-60,200 20,230 L40,300 Q-40,290 -80,360 Z" fill="#e0b48a"/>
+<path d="M10,320 Q50,300 90,320" fill="none" stroke-width="5"/>
+</g>
+<text x="1310" y="270" font-size="44" fill="#7c2d12" text-anchor="middle" font-weight="bold">Mama ji...</text>
+<text x="80" y="160" font-size="70" fill="#7c2d12" font-weight="bold">Family</text>
+<text x="80" y="240" font-size="70" fill="#7c2d12" font-weight="bold">group mein</text>
+<text x="80" y="320" font-size="70" fill="#c8102e" font-weight="bold">bhookamp!</text>
+<text x="80" y="420" font-size="36" fill="#92400e">Repo rate: 6%</text>
+<text x="80" y="470" font-size="36" fill="#92400e">Forward rate: 600%</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="'Comic Sans MS', 'Trebuchet MS', sans-serif">
+<rect width="1600" height="900" fill="#1e293b"/>
+<g fill="#334155"><rect x="60" y="60" width="420" height="250" rx="16"/><rect x="1120" y="60" width="420" height="250" rx="16"/></g>
+<text x="270" y="170" font-size="54" fill="#f8fafc" text-anchor="middle" font-weight="bold">EMI</text>
+<text x="270" y="240" font-size="70" fill="#f87171" text-anchor="middle" font-weight="bold">↑ 6%</text>
+<text x="1330" y="170" font-size="48" fill="#f8fafc" text-anchor="middle" font-weight="bold">Delhi AQI</text>
+<text x="1330" y="240" font-size="54" fill="#fbbf24" text-anchor="middle" font-weight="bold">"chewable"</text>
+<rect x="420" y="560" width="760" height="150" fill="#7c2d12" stroke="#222" stroke-width="6"/>
+<g stroke="#222" stroke-width="6">
+<path d="M640,560 C640,450 960,450 960,560 Z" fill="#1d4ed8"/>
+<circle cx="800" cy="360" r="95" fill="#e0b48a"/>
+<path d="M705,340 Q800,230 895,340 Q860,290 800,290 Q740,290 705,340 Z" fill="#111"/>
+<path d="M780,455 L820,455 L812,530 L800,545 L788,530 Z" fill="#c8102e"/>
+<path d="M1000,520 L1000,600 Q1000,620 1020,620 L1080,620 Q1100,620 1100,600 L1100,520 Z" fill="#fff"/>
+<path d="M1100,540 Q1135,560 1100,590" fill="none"/>
+<path d="M940,540 L1000,560" fill="none"/>
+</g>
+<g stroke="#222" stroke-width="5" fill="#fff"><circle cx="765" cy="355" r="22"/><circle cx="835" cy="355" r="22"/></g>
+<circle cx="770" cy="358" r="8" fill="#222"/><circle cx="840" cy="358" r="8" fill="#222"/>
+<path d="M770,410 Q800,395 830,410" fill="none" stroke="#222" stroke-width="5"/>
+<g fill="none" stroke="#e2e8f0" stroke-width="4"><path d="M1030,505 q10,-20 0,-40"/><path d="M1065,505 q10,-20 0,-40"/></g>
+<path d="M650,250 l30,-20 M640,290 l35,-5" stroke="#38bdf8" stroke-width="5"/>
+<rect y="740" width="1600" height="160" fill="#c8102e"/>
+<rect y="740" width="330" height="160" fill="#7f1d1d"/>
+<text x="165" y="840" font-size="62" fill="#fff" text-anchor="middle" font-weight="bold">BREAKING</text>
+<text x="360" y="808" font-size="40" fill="#fff" font-weight="bold">RBI ne rate badhaya. Papa: "Maine kaha tha,</text>
+<text x="360" y="862" font-size="40" fill="#fde047" font-weight="bold">FD hi best hai!"  •  Bank chatbot: "Insaan se milo"</text>
+</svg>

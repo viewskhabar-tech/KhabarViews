@@ -227,3 +227,25 @@ html.dark .colbox{background:linear-gradient(135deg,#2a1f0d,var(--bg2))}
 .colbox h3{margin:6px 0 4px;font:700 16px/1.3 var(--serif)}
 .colkick{color:#b7791f}
 @media (max-width:720px){.colhead p{flex-basis:100%}}
+
+/* ===== Comedy formats ===== */
+.prose .satire-note{font:italic 14px/1.4 var(--sans);color:var(--ink2);border-left:3px solid #f59f00;padding:4px 0 4px 12px}
+.prose .breaking p{background:var(--bg2);border-left:4px solid var(--brand);border-radius:4px;padding:10px 14px;margin:0 0 10px}
+.prose .breaking p b:first-child{background:var(--brand);color:#fff;font:700 12px/1 var(--sans);letter-spacing:.5px;padding:3px 7px;border-radius:3px;margin-right:6px;vertical-align:2px}
+.prose .wa-chat{background:#efe7dd;border-radius:12px;padding:0 12px 12px;margin:20px 0;font:15px/1.45 var(--sans);color:#111;overflow:hidden}
+html.dark .prose .wa-chat{background:#0b141a;color:#e9edef}
+.prose .wa-chat p{margin:0}
+.prose .wa-chat .wa-head{background:#075e54;color:#fff;font-weight:700;margin:0 -12px 10px;padding:10px 14px}
+.prose .wa-chat .wa-head span{display:block;font-weight:400;font-size:12px;opacity:.8}
+.prose .wa-chat .wa-day,.prose .wa-chat .wa-sys{text-align:center;font-size:12px;background:#fff8c5;color:#54656f;border-radius:6px;padding:3px 10px;margin:8px auto;width:fit-content;max-width:90%}
+.prose .wa-chat .msg{background:#fff;border-radius:8px;padding:6px 10px 4px;margin:6px 15% 6px 0;box-shadow:0 1px .5px rgba(0,0,0,.13);width:fit-content;max-width:85%}
+html.dark .prose .wa-chat .msg{background:#202c33}
+.prose .wa-chat .msg.me{background:#d9fdd3;margin:6px 0 6px auto}
+html.dark .prose .wa-chat .msg.me{background:#005c4b}
+.prose .wa-chat .msg b{display:block;font-size:13px;color:#c8102e}
+.prose .wa-chat .msg.me b{display:none}
+.prose .wa-chat .msg i{display:block;text-align:right;font-size:11px;font-style:normal;color:#667781}
+.prose .wa-chat .fwd{display:block;font-size:12px;font-style:italic;color:#667781}
+.prose ol.jokes{padding-left:1.6em}
+.prose ol.jokes li{margin:0 0 12px;padding-left:4px}
+.prose ol.jokes li::marker{font-weight:800;color:#f59f00}
