@@ -17,6 +17,7 @@ SITE = json.load(open(os.path.join(ROOT, "site.json"), encoding="utf-8"))
 BASE = SITE["url"].rstrip("/")
 PREFIX = re.sub(r"^https?://[^/]+", "", BASE)   # e.g. "/khabarbrief" on GitHub Pages, "" on a custom domain
 CATS = {c["slug"]: c for c in SITE["categories"]}
+COLS = {c["slug"]: c for c in SITE.get("columns", [])}
 YEAR = datetime.now().year
 CAT_CSS = "".join(f'.k-{c["slug"]}{{color:{c.get("color", "#c8102e")}}}.ph-{c["slug"]}{{--pc:{c.get("color", "#334")}}}'
                   for c in SITE["categories"])
@@ -121,6 +122,11 @@ def load_articles():
         cat = meta.get("category", SITE["categories"][0]["slug"])
         if cat not in CATS:
             raise SystemExit(f"{fn}: unknown category '{cat}'. Add it to site.json.")
+        col = meta.get("column", "").strip()
+        if col and col not in COLS:
+            raise SystemExit(f"{fn}: unknown column '{col}'. Add it to 'columns' in site.json.")
+        if col and COLS[col]["category"] != cat:
+            raise SystemExit(f"{fn}: column '{col}' belongs to category '{COLS[col]['category']}'.")
         check_thumbnail(fn, meta)
         arts.append({
             "slug": slug,
@@ -129,6 +135,7 @@ def load_articles():
             "date": datetime.fromisoformat(meta.get("date", "2026-01-01")),
             "updated": datetime.fromisoformat(meta["updated"]) if meta.get("updated") else None,
             "category": cat,
+            "column": col,
             "author": meta.get("author", SITE["author"]),
             "image": meta.get("image", ""),
             "image_alt": meta.get("image_alt", meta["title"]),
@@ -396,9 +403,39 @@ def books_hub():
     return html_out
 
 
+def column_box(col, arts, limit=4):
+    """Highlighted strip for a column (e.g. Bollywood Gupshup) at the top of its section page."""
+    items = [a for a in arts if a["column"] == col["slug"]][:limit]
+    if not items:
+        return ""
+    lis = "".join(
+        f'<li><a class="tlink" href="{a["url"]}" tabindex="-1" aria-hidden="true">{thumb(a)}</a>'
+        f'<div><h3><a href="{a["url"]}">{esc(a["title"])}</a></h3>'
+        f'<p class="meta"><time datetime="{a["date"].date()}">{fdate(a["date"])}</time></p></div></li>' for a in items)
+    return f'''<section class="colbox" aria-labelledby="col-{col["slug"]}">
+  <div class="colhead"><h2 id="col-{col["slug"]}"><a href="/column/{col["slug"]}.html">{esc(col["name"])}</a></h2>
+  <p>{esc(col["tagline"])}</p><a class="more" href="/column/{col["slug"]}.html">Saari gupshup →</a></div>
+  <ul>{lis}</ul>
+</section>'''
+
+
+def build_column(col, arts):
+    c = CATS[col["category"]]
+    ca = [a for a in arts if a["column"] == col["slug"]]
+    inner = "".join(card(a, "list") for a in ca) or '<p class="empty">No stories here yet.</p>'
+    body = f'''<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/category/{c["slug"]}.html">{esc(c["name"])}</a> › <span>{esc(col["name"])}</span></nav>
+<header class="cathead colpage"><h1>{esc(col["name"])}</h1><p>{esc(col["desc"])}</p></header>
+{ad("header", "ad-leader")}
+<div class="cols"><div class="maincol"><div class="list">{inner}</div></div>{sidebar(arts)}</div>'''
+    return page(col["name"], body, desc=col["desc"], path=f"/column/{col['slug']}.html", active=c["slug"])
+
+
 def build_category(c, arts):
     ca = [a for a in arts if a["category"] == c["slug"]]
     inner = "".join(card(a, "list") for a in ca) or '<p class="empty">No stories here yet.</p>'
+    boxes = "".join(column_box(col, arts) for col in COLS.values() if col["category"] == c["slug"])
+    if boxes:
+        inner = boxes + '<div class="sh"><h2>Latest stories</h2></div>' + inner
     if c["slug"] == "books":
         # Stories go first so new posts are visible without scrolling past every shelf
         inner = '<div class="sh"><h2>Latest book stories and Authors Speak</h2></div>' + inner + books_hub()
@@ -411,6 +448,9 @@ def build_category(c, arts):
 
 def build_article(a, arts):
     c = CATS[a["category"]]
+    col = COLS.get(a["column"])
+    colk = (f' <span class="kicker">·</span> <a class="kicker colkick" href="/column/{col["slug"]}.html">'
+            f'{esc(col["name"])}</a>') if col else ""
     url = BASE + a["url"]
     related = [x for x in arts if x["category"] == a["category"] and x["slug"] != a["slug"]]
     related += [x for x in arts if x["category"] != a["category"] and x["slug"] != a["slug"]]
@@ -438,7 +478,7 @@ def build_article(a, arts):
 <div class="cols">
 <article class="maincol story">
   <header>
-    <a class="kicker k-{c["slug"]}" href="/category/{c["slug"]}.html">{esc(c["name"])}</a>
+    <a class="kicker k-{c["slug"]}" href="/category/{c["slug"]}.html">{esc(c["name"])}</a>{colk}
     <h1>{esc(a["title"])}</h1>
     <p class="dek">{esc(a["summary"])}</p>
     <div class="byline"><span class="avatar">{esc(a["author"][0])}</span>
@@ -513,6 +553,7 @@ def build_static_pages(arts):
 def build_sitemap(arts):
     urls = [(BASE + "/", datetime.now(), "hourly", "1.0")]
     urls += [(f"{BASE}/category/{c['slug']}.html", datetime.now(), "daily", "0.8") for c in SITE["categories"]]
+    urls += [(f"{BASE}/column/{k}.html", datetime.now(), "daily", "0.7") for k in COLS]
     urls += [(BASE + a["url"], a["updated"] or a["date"], "weekly", "0.7") for a in arts]
     for p in ("about", "contact", "editorial-policy", "privacy-policy", "terms", "disclaimer"):
         urls.append((f"{BASE}/{p}.html", datetime.now(), "yearly", "0.3"))
@@ -568,6 +609,8 @@ def main():
     write("index.html", build_home(arts))
     for c in SITE["categories"]:
         write(f"category/{c['slug']}.html", build_category(c, arts))
+    for col in COLS.values():
+        write(f"column/{col['slug']}.html", build_column(col, arts))
     for a in arts:
         write(f"articles/{a['slug']}.html", build_article(a, arts))
     for fn, text in build_static_pages(arts).items():

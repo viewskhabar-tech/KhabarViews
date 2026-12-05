@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="Arial, Helvetica, sans-serif">
+<rect width="1600" height="900" fill="#14081f"/>
+<polygon points="300,0 420,0 760,900 500,900" fill="#fff6d5" opacity=".10"/>
+<polygon points="1300,0 1180,0 840,900 1100,900" fill="#fff6d5" opacity=".10"/>
+<!-- red carpet -->
+<polygon points="620,900 980,900 880,560 720,560" fill="#b3122e"/>
+<polygon points="640,900 660,900 735,560 725,560" fill="#f6c453" opacity=".6"/><polygon points="940,900 960,900 875,560 865,560" fill="#f6c453" opacity=".6"/>
+<text x="80" y="130" font-size="88" font-weight="bold" fill="#f6c453" font-family="Georgia, 'Times New Roman', serif">Awards night gupshup</text>
+<text x="84" y="195" font-size="38" fill="#e9d8ff">Bollywood Gupshup · OTT and film winners</text>
+<!-- trophy -->
+<g transform="translate(800 260)"><path d="M-110 0 h220 v40 a110 110 0 0 1 -220 0z" fill="#f6c453"/><path d="M-110 20 a60 60 0 0 0 -10 110 M110 20 a60 60 0 0 1 10 110" fill="none" stroke="#f6c453" stroke-width="18"/><rect x="-22" y="148" width="44" height="90" fill="#d9a92f"/><rect x="-90" y="238" width="180" height="40" rx="6" fill="#d9a92f"/><rect x="-120" y="278" width="240" height="30" rx="6" fill="#8a6a1c"/><polygon points="0,30 14,64 50,64 21,85 32,120 0,98 -32,120 -21,85 -50,64 -14,64" fill="#fff6d5"/></g>
+<!-- phone with play -->
+<g transform="translate(1200 340) rotate(10)"><rect width="200" height="360" rx="28" fill="#2b2b3a" stroke="#e9d8ff" stroke-width="6"/><rect x="18" y="40" width="164" height="270" rx="10" fill="#7c3aed"/><polygon points="80,130 80,220 150,175" fill="#fff"/></g>
+<!-- film reel -->
+<g transform="translate(300 560)" fill="none" stroke="#e9d8ff" stroke-width="12"><circle r="110"/><circle r="20"/><circle cx="0" cy="-60" r="26"/><circle cx="0" cy="60" r="26"/><circle cx="-60" cy="0" r="26"/><circle cx="60" cy="0" r="26"/></g>
+<g fill="#f6c453"><circle cx="1450" cy="120" r="7"/><circle cx="1500" cy="240" r="5"/><circle cx="180" cy="300" r="6"/><circle cx="560" cy="380" r="4"/><circle cx="1080" cy="300" r="5"/></g>
+<text x="80" y="860" font-size="24" fill="#e9d8ff" opacity=".8">Illustration: KhabarViews</text>
+</svg>

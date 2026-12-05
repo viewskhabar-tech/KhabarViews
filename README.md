@@ -34,6 +34,7 @@ After that, every push publishes automatically.
 2. Fill in the top lines: `title`, `summary`, `date`, `category` (india, views, world, business, tech, sports, entertainment or explainers) and `tags`. Set `draft: no`.
    - `featured: yes` puts the story in the big homepage slot. `trending: yes` adds it to the Trending list.
    - For opinion pieces, use `category: views` and start with "Opinion:" in the title.
+   - Columns: `column: bollywood-gupshup` puts an Entertainment story in the **Bollywood Gupshup** box at the top of the Entertainment page and on `/column/bollywood-gupshup.html`. Add more columns under `columns` in `site.json`. Gupshup items must be based on published reports or on-record announcements, with sources linked: no unverified rumours.
    - Thumbnail (required): every story needs `image`, `image_alt` and `image_credit`. See **Thumbnails** below.
 3. Write the story below the `---` line in simple HTML: `<p>`, `<h2>`, `<ul>`, `<a>`.
 4. Commit and push. You can do it in the GitHub website editor too, and the site rebuilds itself.
