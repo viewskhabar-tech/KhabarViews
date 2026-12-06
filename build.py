@@ -132,6 +132,8 @@ def load_articles():
             "slug": slug,
             "title": meta["title"],
             "summary": meta.get("summary", ""),
+            "seo_title": meta.get("seo_title", ""),
+            "meta_description": meta.get("meta_description", ""),
             "date": datetime.fromisoformat(meta.get("date", "2026-01-01")),
             "updated": datetime.fromisoformat(meta["updated"]) if meta.get("updated") else None,
             "category": cat,
@@ -231,8 +233,12 @@ def sidebar(arts, exclude=None):
 
 
 def page(title, body, desc="", path="/", active="", og_type="website", image="", extra_head="",
-         noindex=False, ticker=None):
+         noindex=False, ticker=None, seo_title=""):
     full_title = f"{title} | {SITE['name']}" if title != SITE["name"] else f"{SITE['name']}: {SITE['tagline']}"
+    if seo_title:
+        # Search-result title: keyword-first, about 60 characters. Add the brand only if it still fits.
+        branded = f"{seo_title} | {SITE['name']}"
+        full_title = branded if len(branded) <= 65 else seo_title
     desc = desc or SITE["tagline"]
     canon = BASE + ("/" if path in ("/", "/index.html") else path)
     client = SITE.get("adsense_client", "").strip()
@@ -531,8 +537,8 @@ def build_article(a, arts):
     head = (f'<meta property="article:published_time" content="{a["date"].isoformat()}">'
             f'<script type="application/ld+json">{json.dumps(ld)}</script>'
             f'<script type="application/ld+json">{json.dumps(crumbs)}</script>')
-    return page(a["title"], body, desc=a["summary"], path=a["url"], active=a["category"],
-                og_type="article", image=a["image"], extra_head=head)
+    return page(a["title"], body, desc=a["meta_description"] or a["summary"], path=a["url"], active=a["category"],
+                og_type="article", image=a["image"], extra_head=head, seo_title=a["seo_title"])
 
 
 def build_static_pages(arts):
