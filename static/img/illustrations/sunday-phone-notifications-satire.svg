@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="'Comic Sans MS', 'Trebuchet MS', sans-serif">
+<rect width="1600" height="900" fill="#fef3c7"/>
+<g fill="#fde68a"><circle cx="120" cy="120" r="70"/><circle cx="1500" cy="780" r="90"/><circle cx="1450" cy="140" r="40"/></g>
+<rect x="430" y="40" width="740" height="840" rx="70" fill="#111827"/>
+<rect x="455" y="70" width="690" height="780" rx="50" fill="#1e3a8a"/>
+<rect x="720" y="82" width="160" height="26" rx="13" fill="#111827"/>
+<text x="800" y="200" font-size="96" fill="#fff" text-anchor="middle" font-weight="bold">7:10</text>
+<text x="800" y="245" font-size="30" fill="#c7d2fe" text-anchor="middle">Sunday, 6 December</text>
+<g font-size="30" fill="#111827">
+<rect x="480" y="285" width="640" height="130" rx="22" fill="#fff"/>
+<text x="505" y="325" font-weight="bold" fill="#1d4ed8">BANK  ·  abhi</text>
+<text x="505" y="365">Repo rate 6%. EMI wahi, tenure +4 saal.</text>
+<text x="505" y="400" font-weight="bold" fill="#c8102e" font-size="27">Badhai ho, aap 2051 tak hamare saath hain!</text>
+<rect x="480" y="430" width="640" height="95" rx="22" fill="#fff"/>
+<text x="505" y="470" font-weight="bold" fill="#0f766e">AQI APP  ·  7:30</text>
+<text x="505" y="508">Hawa sirf "poor" hai. Party karo!</text>
+<rect x="480" y="540" width="640" height="95" rx="22" fill="#fff"/>
+<text x="505" y="580" font-weight="bold" fill="#7c3aed">TRADING APP  ·  11:15</text>
+<text x="505" y="618">Balance ₹212. Aap "interested investor" hain.</text>
+<rect x="480" y="650" width="640" height="110" rx="22" fill="#fee2e2" stroke="#c8102e" stroke-width="4"/>
+<text x="505" y="692" font-weight="bold" fill="#c8102e">MUMMY  ·  3 missed calls</text>
+<text x="505" y="735" font-size="40" font-weight="bold">Kahan ho?? (doosre kamre se)</text>
+</g>
+<text x="800" y="815" font-size="26" fill="#c7d2fe" text-anchor="middle">+ 13 more notifications</text>
+<g transform="translate(1290,560)">
+<path d="M-110,260 Q-130,40 0,20 Q130,40 110,260 Z" fill="#f97316" stroke="#111" stroke-width="6"/>
+<path d="M-110,120 L110,120 M-115,190 L115,190" stroke="#fdba74" stroke-width="10"/>
+<circle cx="0" cy="-20" r="62" fill="#fcd9b6" stroke="#111" stroke-width="6"/>
+<path d="M-62,-30 Q0,-120 62,-30 Q30,-70 0,-60 Q-30,-70 -62,-30Z" fill="#f97316" stroke="#111" stroke-width="5"/>
+<path d="M-30,-15 l20,0 M10,-15 l20,0" stroke="#111" stroke-width="6" stroke-linecap="round"/>
+<path d="M-18,22 Q0,10 18,22" stroke="#111" stroke-width="5" fill="none"/>
+<text x="-60" y="-110" font-size="44" fill="#111" font-weight="bold">Zzz?!</text>
+</g>
+<g transform="translate(250,600)">
+<rect x="-170" y="-60" width="340" height="120" rx="20" fill="#c8102e"/>
+<text y="-10" font-size="40" fill="#fff" text-anchor="middle" font-weight="bold">Ek Sunday,</text>
+<text y="40" font-size="40" fill="#fff" text-anchor="middle" font-weight="bold">17 notifications</text>
+</g>
+</svg>

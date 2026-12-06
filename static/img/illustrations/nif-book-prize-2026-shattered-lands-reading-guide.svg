@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="Georgia, 'Times New Roman', serif">
+<rect width="1600" height="900" fill="#f5ecd7"/>
+<g fill="none" stroke="#b9a37c" stroke-width="5">
+<path d="M300,120 C420,160 470,260 560,300 C640,340 720,330 780,420 C830,500 900,560 980,640"/>
+<path d="M1000,200 C1060,260 1120,260 1180,360 C1230,440 1300,470 1380,520"/>
+</g>
+<g fill="none" stroke="#8b6f47" stroke-width="5" stroke-dasharray="18 14">
+<path d="M560,230 C600,280 590,300 600,300"/>
+<path d="M1020,300 C1080,320 1140,300 1200,330"/>
+<path d="M200,420 C300,400 380,440 460,420"/>
+</g>
+<text x="800" y="110" font-size="64" fill="#3f2d17" text-anchor="middle" font-weight="bold">NIF Book Prize 2026</text>
+<text x="800" y="165" font-size="34" fill="#6b4f2a" text-anchor="middle" font-style="italic">Five books on modern India. One winner.</text>
+<rect x="180" y="790" width="1240" height="40" fill="#7c4a1e"/>
+<rect x="180" y="830" width="1240" height="20" fill="#5b3413"/>
+<g font-family="Georgia, serif" font-weight="bold" text-anchor="middle">
+<rect x="250" y="440" width="170" height="350" fill="#0f766e" stroke="#111" stroke-width="4"/>
+<text transform="translate(345,615) rotate(-90)" font-size="30" fill="#fff">Constitution</text>
+<rect x="440" y="480" width="150" height="310" fill="#1e3a8a" stroke="#111" stroke-width="4"/>
+<text transform="translate(525,635) rotate(-90)" font-size="30" fill="#fff">A Sixth of Humanity</text>
+<rect x="610" y="300" width="230" height="490" fill="#c8102e" stroke="#111" stroke-width="5"/>
+<text transform="translate(738,545) rotate(-90)" font-size="44" fill="#fde68a">SHATTERED LANDS</text>
+<rect x="860" y="380" width="200" height="410" fill="#6d28d9" stroke="#111" stroke-width="4"/>
+<text transform="translate(970,585) rotate(-90)" font-size="32" fill="#fff">A Man for All Seasons</text>
+<rect x="1080" y="460" width="160" height="330" fill="#b45309" stroke="#111" stroke-width="4"/>
+<text transform="translate(1170,625) rotate(-90)" font-size="30" fill="#fff">The Secret Master</text>
+</g>
+<g transform="translate(1340,640)">
+<path d="M-70,-140 L70,-140 L60,-60 Q0,10 -60,-60 Z" fill="#f59e0b" stroke="#111" stroke-width="5"/>
+<path d="M-70,-130 Q-120,-120 -100,-80 Q-90,-60 -55,-70" fill="none" stroke="#111" stroke-width="6"/>
+<path d="M70,-130 Q120,-120 100,-80 Q90,-60 55,-70" fill="none" stroke="#111" stroke-width="6"/>
+<rect x="-14" y="-20" width="28" height="70" fill="#f59e0b" stroke="#111" stroke-width="5"/>
+<rect x="-60" y="50" width="120" height="40" fill="#78350f" stroke="#111" stroke-width="5"/>
+<text y="-90" font-size="30" text-anchor="middle" fill="#111" font-weight="bold">₹15 lakh</text>
+</g>
+<g transform="translate(725,255)"><path d="M-60,0 L60,0 L40,-40 L20,-10 L0,-50 L-20,-10 L-40,-40 Z" fill="#facc15" stroke="#111" stroke-width="4"/>
+<text y="-62" font-size="28" text-anchor="middle" fill="#3f2d17" font-weight="bold">Winner</text></g>
+</svg>

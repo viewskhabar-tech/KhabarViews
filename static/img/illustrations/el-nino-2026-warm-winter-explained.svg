@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="'Trebuchet MS', Arial, sans-serif">
+<defs><radialGradient id="hot" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#dc2626"/><stop offset="0.6" stop-color="#f97316" stop-opacity="0.8"/><stop offset="1" stop-color="#f97316" stop-opacity="0"/></radialGradient></defs>
+<rect width="1600" height="900" fill="#0c4a6e"/>
+<text x="800" y="95" font-size="70" fill="#fff" text-anchor="middle" font-weight="bold">El Niño, explained</text>
+<text x="800" y="145" font-size="32" fill="#bae6fd" text-anchor="middle">A record-hot Pacific, a warmer Indian winter</text>
+<circle cx="520" cy="520" r="300" fill="#38bdf8" stroke="#e0f2fe" stroke-width="6"/>
+<path d="M300,380 Q360,330 420,370 Q440,430 380,470 Q320,470 300,420Z" fill="#65a30d"/>
+<path d="M260,560 Q320,520 360,600 Q340,700 290,690 Q250,640 260,560Z" fill="#65a30d"/>
+<ellipse cx="610" cy="560" rx="170" ry="90" fill="url(#hot)"/>
+<text x="610" y="570" font-size="34" fill="#fff" text-anchor="middle" font-weight="bold">Pacific +</text>
+<path d="M710,320 Q760,300 780,360 Q770,420 720,400 Z" fill="#65a30d"/>
+<text x="520" y="870" font-size="28" fill="#e0f2fe" text-anchor="middle">Niño 3.4 index: record high in October (IMD)</text>
+<g transform="translate(1130,430)">
+<path d="M-90,-170 L20,-200 L70,-150 L90,-60 L40,40 L0,170 L-40,60 L-120,0 L-140,-90 Z" fill="#fde68a" stroke="#fff" stroke-width="5"/>
+<text y="-60" font-size="40" fill="#7c2d12" text-anchor="middle" font-weight="bold">India</text>
+</g>
+<text x="1130" y="660" font-size="32" fill="#fde68a" text-anchor="middle" font-weight="bold">Warmer than normal winter</text>
+<g transform="translate(1420,400)">
+<rect x="-22" y="-200" width="44" height="300" rx="22" fill="#fff" stroke="#111" stroke-width="5"/>
+<rect x="-12" y="-120" width="24" height="220" fill="#dc2626"/>
+<circle cy="120" r="44" fill="#dc2626" stroke="#111" stroke-width="5"/>
+</g>
+<g transform="translate(880,740)" stroke="#ca8a04" stroke-width="6" fill="#facc15">
+<line x1="0" y1="120" x2="0" y2="-40"/>
+<ellipse cx="-14" cy="-30" rx="10" ry="20"/><ellipse cx="14" cy="-30" rx="10" ry="20"/>
+<ellipse cx="-14" cy="0" rx="10" ry="20"/><ellipse cx="14" cy="0" rx="10" ry="20"/>
+<ellipse cx="0" cy="-58" rx="9" ry="18"/>
+</g>
+<g transform="translate(1380,760)"><circle r="60" fill="#facc15"/><g stroke="#facc15" stroke-width="10"><path d="M0,-90 L0,-75 M0,75 L0,90 M-90,0 L-75,0 M75,0 L90,0 M-64,-64 L-53,-53 M53,53 L64,64 M-64,64 L-53,53 M53,-53 L64,-64"/></g></g>
+<text x="1140" y="790" font-size="30" fill="#fff" text-anchor="middle" font-weight="bold">Wheat?  Summer 2027?</text>
+</svg>
