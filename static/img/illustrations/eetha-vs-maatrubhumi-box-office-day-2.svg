@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="Arial, Helvetica, sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1a1208"/><stop offset="1" stop-color="#0d0904"/></linearGradient></defs>
+<rect width="1600" height="900" fill="url(#bg)"/>
+<text x="80" y="125" font-size="70" font-weight="bold" fill="#f6c453" font-family="Georgia, 'Times New Roman', serif">Box office day 2: Saturday</text>
+<text x="82" y="185" font-size="36" fill="#e8d5a8">India net, Sacnilk estimates · ₹ crore</text>
+<line x1="80" y1="780" x2="1520" y2="780" stroke="#e8d5a8" stroke-width="3"/><g transform="translate(150 0)"><text x="190" y="290" font-size="46" fill="#fff" text-anchor="middle" font-weight="bold">EETHA</text>
+<rect x="60" y="534.0" width="120" height="246.0" fill="#e0a030" opacity=".6"/><rect x="210" y="400.0" width="120" height="380.0" fill="#e0a030"/>
+<text x="120" y="524.0" font-size="34" fill="#fff" text-anchor="middle">6.15</text><text x="270" y="390.0" font-size="34" fill="#fff" text-anchor="middle" font-weight="bold">9.5</text>
+<text x="120" y="830" font-size="30" fill="#e8d5a8" text-anchor="middle">Fri</text><text x="270" y="830" font-size="30" fill="#e8d5a8" text-anchor="middle">Sat</text></g><g transform="translate(850 0)"><text x="190" y="290" font-size="46" fill="#fff" text-anchor="middle" font-weight="bold">MAATRUBHUMI</text>
+<rect x="60" y="510.0" width="120" height="270.0" fill="#5b9bd5" opacity=".6"/><rect x="210" y="510.0" width="120" height="270.0" fill="#5b9bd5"/>
+<text x="120" y="500.0" font-size="34" fill="#fff" text-anchor="middle">6.75</text><text x="270" y="500.0" font-size="34" fill="#fff" text-anchor="middle" font-weight="bold">6.75</text>
+<text x="120" y="830" font-size="30" fill="#e8d5a8" text-anchor="middle">Fri</text><text x="270" y="830" font-size="30" fill="#e8d5a8" text-anchor="middle">Sat</text></g><g transform="translate(620 360)"><rect width="200" height="90" rx="45" fill="#2a9d8f"/><text x="100" y="60" font-size="44" fill="#fff" text-anchor="middle" font-weight="bold">+54%</text></g><g transform="translate(1290 420)"><rect width="200" height="90" rx="45" fill="#6c757d"/><text x="100" y="60" font-size="44" fill="#fff" text-anchor="middle" font-weight="bold">flat</text></g></svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="Arial, Helvetica, sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2b1055"/><stop offset="1" stop-color="#120626"/></linearGradient></defs>
+<rect width="1600" height="900" fill="url(#bg)"/>
+<text x="80" y="125" font-size="70" font-weight="bold" fill="#f6c453" font-family="Georgia, 'Times New Roman', serif">UPI's 30% market cap</text>
+<text x="82" y="185" font-size="36" fill="#e8e0d0">Deadline 31 December 2026 · extension likely</text>
+<g transform="translate(140 250)"><rect width="300" height="580" rx="40" fill="#1b1b2f" stroke="#cfc6ff" stroke-width="6"/><rect x="25" y="60" width="250" height="460" rx="12" fill="#f5f3ff"/><circle cx="150" cy="190" r="70" fill="#7b2cbf"/><text x="150" y="212" font-size="60" fill="#fff" text-anchor="middle" font-weight="bold">₹</text><rect x="60" y="300" width="180" height="26" rx="13" fill="#d0c7f0"/><rect x="60" y="345" width="140" height="26" rx="13" fill="#d0c7f0"/><rect x="60" y="420" width="180" height="60" rx="30" fill="#2a9d8f"/><text x="150" y="460" font-size="30" fill="#fff" text-anchor="middle" font-weight="bold">PAY</text></g>
+<g transform="translate(820 530)"><circle r="260" fill="#3c2a6e"/><path d="M0 0 L0 -260 A260 260 0 0 1 248 79 Z" fill="#9d4edd"/><path d="M0 0 L248 79 A260 260 0 0 1 -191 176 Z" fill="#c77dff"/><path d="M0 0 L-191 176 A260 260 0 0 1 -245 -87 Z" fill="#5a189a"/>
+<path d="M0 0 L0 -260 A260 260 0 0 1 247 -80" fill="none" stroke="#f6c453" stroke-width="8" stroke-dasharray="16 10"/><text x="0" y="0" font-size="1" fill="none">.</text></g>
+<text x="820" y="230" font-size="34" fill="#f6c453" text-anchor="middle" font-weight="bold">30% line</text>
+<g transform="translate(1180 300)"><rect width="320" height="330" rx="16" fill="#f4efe4"/><rect width="320" height="80" rx="16" fill="#c0392b"/><text x="160" y="54" font-size="36" fill="#fff" text-anchor="middle" font-weight="bold">DECEMBER</text><text x="160" y="240" font-size="140" fill="#2b1055" text-anchor="middle" font-weight="bold">31</text><text x="160" y="300" font-size="30" fill="#2b1055" text-anchor="middle">2026 deadline?</text></g>
+<text x="1340" y="720" font-size="34" fill="#e8e0d0" text-anchor="middle">Two apps: 77%</text><text x="1340" y="770" font-size="34" fill="#e8e0d0" text-anchor="middle">of UPI volume</text>
+</svg>

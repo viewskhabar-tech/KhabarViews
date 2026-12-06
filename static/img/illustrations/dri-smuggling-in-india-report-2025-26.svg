@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="Arial, Helvetica, sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0e2a3a"/><stop offset="1" stop-color="#06141c"/></linearGradient></defs>
+<rect width="1600" height="900" fill="url(#bg)"/>
+<text x="80" y="125" font-size="70" font-weight="bold" fill="#f6c453" font-family="Georgia, 'Times New Roman', serif">Smuggling in India 2025-26</text>
+<text x="82" y="185" font-size="36" fill="#e8e0d0">DRI annual report · key seizures</text>
+<g transform="translate(90 300)"><rect width="430" height="470" rx="16" fill="#f4efe4"/><rect width="430" height="80" rx="16" fill="#c9a227"/><text x="215" y="54" font-size="34" font-weight="bold" fill="#0e2a3a" text-anchor="middle">REPORT 2025-26</text>
+<g font-size="30" fill="#0e2a3a"><text x="30" y="150">Drugs seized</text><text x="400" y="150" text-anchor="end" font-weight="bold">9,247 kg</text>
+<text x="30" y="230">Arrests (drugs)</text><text x="400" y="230" text-anchor="end" font-weight="bold">496</text>
+<text x="30" y="310">Gold seized</text><text x="400" y="310" text-anchor="end" font-weight="bold">315.82 kg</text>
+<text x="30" y="390">Duty fraud</text><text x="400" y="390" text-anchor="end" font-weight="bold">₹5,403 cr</text></g>
+<g stroke="#d8cfbd" stroke-width="2"><line x1="30" y1="180" x2="400" y2="180"/><line x1="30" y1="260" x2="400" y2="260"/><line x1="30" y1="340" x2="400" y2="340"/></g></g>
+<g transform="translate(640 560)"><rect width="520" height="200" fill="#8b5a2b"/><rect y="0" width="520" height="40" fill="#a0703f"/><text x="260" y="130" font-size="44" fill="#f4efe4" text-anchor="middle" font-weight="bold">CARGO</text></g>
+<g transform="translate(700 420)" fill="#e6b422" stroke="#a67c00" stroke-width="4"><polygon points="0,90 30,40 150,40 180,90"/><polygon points="190,90 220,40 340,40 370,90"/><polygon points="95,40 125,-10 245,-10 275,40"/></g>
+<g transform="translate(1230 300)"><circle cx="120" cy="120" r="110" fill="none" stroke="#f6c453" stroke-width="26"/><circle cx="120" cy="120" r="96" fill="#ffffff" opacity=".15"/><rect x="190" y="200" width="46" height="200" rx="20" fill="#f6c453" transform="rotate(-40 213 300)"/></g>
+<g transform="translate(1260 640)"><rect width="230" height="130" rx="10" fill="#c0392b"/><text x="115" y="80" font-size="34" fill="#fff" text-anchor="middle" font-weight="bold">SEIZED</text></g>
+</svg>

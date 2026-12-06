@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="Arial, Helvetica, sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b2e1f"/><stop offset="1" stop-color="#06160f"/></linearGradient></defs>
+<rect width="1600" height="900" fill="url(#bg)"/>
+<text x="80" y="125" font-size="70" font-weight="bold" fill="#f6c453" font-family="Georgia, 'Times New Roman', serif">Market week ahead: 7-11 December</text>
+<text x="82" y="185" font-size="36" fill="#e8e0d0">Nifty 25,698.90 · IPOs · US Fed decision</text>
+<g transform="translate(90 260)"><rect width="900" height="560" rx="18" fill="#0f3d2a" stroke="#2d6a4f" stroke-width="3"/>
+<line x1="40" y1="120" x2="860" y2="120" stroke="#f6c453" stroke-width="4" stroke-dasharray="18 12"/><text x="850" y="105" font-size="34" fill="#f6c453" text-anchor="end" font-weight="bold">26,000</text>
+<g stroke="#2d6a4f" stroke-width="2"><line x1="40" y1="240" x2="860" y2="240"/><line x1="40" y1="360" x2="860" y2="360"/><line x1="40" y1="480" x2="860" y2="480"/></g>
+<polyline points="60,330 160,300 260,350 360,380 460,410 560,360 660,300 760,230 840,190" fill="none" stroke="#52b788" stroke-width="10" stroke-linejoin="round"/>
+<circle cx="840" cy="190" r="16" fill="#52b788"/><text x="60" y="530" font-size="30" fill="#b7e4c7">Support 25,500 · 25,250</text></g>
+<g transform="translate(1060 260)"><rect width="440" height="300" rx="16" fill="#f4efe4"/><rect width="440" height="70" rx="16" fill="#c0392b"/><text x="220" y="48" font-size="34" fill="#fff" text-anchor="middle" font-weight="bold">DECEMBER</text>
+<g font-size="40" font-weight="bold" fill="#0b2e1f" text-anchor="middle"><text x="60" y="160">7</text><text x="140" y="160">8</text><text x="220" y="160">9</text><text x="300" y="160">10</text><text x="380" y="160">11</text></g>
+<text x="220" y="250" font-size="30" fill="#0b2e1f" text-anchor="middle">5 mainboard IPOs open</text></g>
+<g transform="translate(1080 620) rotate(-6)"><rect width="380" height="150" rx="16" fill="#f6c453"/><circle cx="0" cy="75" r="24" fill="#06160f"/><circle cx="380" cy="75" r="24" fill="#06160f"/><text x="190" y="95" font-size="54" fill="#0b2e1f" text-anchor="middle" font-weight="bold">IPO</text></g>
+</svg>
