@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="'Comic Sans MS', 'Trebuchet MS', sans-serif">
+<rect width="1600" height="900" fill="#fce7f3"/>
+<g fill="#fbcfe8"><circle cx="110" cy="110" r="80"/><circle cx="1520" cy="800" r="100"/></g>
+<rect x="80" y="40" width="760" height="110" rx="20" fill="#be185d"/>
+<text x="460" y="118" font-size="66" fill="#fff" text-anchor="middle" font-weight="bold">Dear Pammi Aunty</text>
+<!-- desk -->
+<rect x="60" y="640" width="900" height="40" rx="10" fill="#92400e"/>
+<rect x="100" y="680" width="40" height="200" fill="#78350f"/><rect x="880" y="680" width="40" height="200" fill="#78350f"/>
+<!-- letters -->
+<g fill="#fff" stroke="#9ca3af" stroke-width="3">
+<rect x="120" y="560" width="170" height="80" rx="6" transform="rotate(-8 205 600)"/>
+<rect x="150" y="530" width="170" height="80" rx="6" transform="rotate(5 235 570)"/>
+<rect x="700" y="560" width="170" height="80" rx="6" transform="rotate(7 785 600)"/>
+</g>
+<g stroke="#9ca3af" stroke-width="3"><line x1="160" y1="560" x2="235" y2="600"/><line x1="310" y1="545" x2="235" y2="600"/></g>
+<!-- aunty -->
+<path d="M330 640 Q330 430 480 420 Q630 430 630 640 Z" fill="#7c3aed"/>
+<path d="M360 520 Q480 470 600 520" stroke="#fbbf24" stroke-width="10" fill="none"/>
+<circle cx="480" cy="330" r="105" fill="#f3c9a0"/>
+<path d="M370 320 Q380 200 480 205 Q590 200 595 320 Q560 250 480 255 Q400 250 370 320 Z" fill="#1f2937"/>
+<circle cx="480" cy="215" r="40" fill="#1f2937"/>
+<g fill="none" stroke="#111" stroke-width="7"><circle cx="440" cy="330" r="32"/><circle cx="525" cy="330" r="32"/><line x1="472" y1="330" x2="493" y2="330"/></g>
+<circle cx="440" cy="332" r="7" fill="#111"/><circle cx="525" cy="332" r="7" fill="#111"/>
+<circle cx="482" cy="300" r="7" fill="#dc2626"/>
+<path d="M440 385 Q482 420 525 385" stroke="#7f1d1d" stroke-width="7" fill="none"/>
+<circle cx="380" cy="370" r="10" fill="#fbbf24"/><circle cx="585" cy="370" r="10" fill="#fbbf24"/>
+<!-- speech bubble -->
+<path d="M640 190 L1540 190 Q1570 190 1570 220 L1570 400 Q1570 430 1540 430 L760 430 L640 470 L700 430 L670 430 Q640 430 640 400 Z" fill="#fff" stroke="#111827" stroke-width="5"/>
+<text x="1105" y="285" font-size="46" fill="#111827" text-anchor="middle" font-weight="bold">"Beta, ab 15 minute aur</text>
+<text x="1105" y="345" font-size="46" fill="#111827" text-anchor="middle" font-weight="bold">loss kar sakte ho.</text>
+<text x="1105" y="405" font-size="46" fill="#be185d" text-anchor="middle" font-weight="bold">Isse growth kehte hain."</text>
+<!-- young man with phone -->
+<circle cx="1260" cy="560" r="70" fill="#d6a77a"/>
+<path d="M1195 540 Q1210 480 1260 485 Q1320 480 1328 540 Q1290 510 1260 515 Q1225 510 1195 540 Z" fill="#111827"/>
+<circle cx="1235" cy="565" r="8" fill="#111"/><circle cx="1285" cy="565" r="8" fill="#111"/>
+<path d="M1235 605 Q1260 590 1285 605" stroke="#111" stroke-width="6" fill="none"/>
+<path d="M1220 530 l15 8 M1300 530 l-15 8" stroke="#111" stroke-width="5"/>
+<circle cx="1340" cy="520" r="9" fill="#60a5fa"/>
+<path d="M1150 900 Q1150 650 1260 640 Q1370 650 1370 900 Z" fill="#0f766e"/>
+<rect x="1060" y="620" width="170" height="270" rx="22" fill="#111827" transform="rotate(-10 1145 755)"/>
+<rect x="1075" y="645" width="140" height="215" rx="12" fill="#fff" transform="rotate(-10 1145 755)"/>
+<g transform="rotate(-10 1145 755)">
+<text x="1145" y="690" font-size="34" text-anchor="middle" font-weight="bold" fill="#111">3:45</text>
+<polyline points="1085,720 1110,735 1130,725 1150,770 1175,780 1205,840" fill="none" stroke="#dc2626" stroke-width="7"/>
+</g>
+<text x="1540" y="110" font-size="28" fill="#9d174d" text-anchor="end">Satire · KhabarViews</text>
+</svg>
