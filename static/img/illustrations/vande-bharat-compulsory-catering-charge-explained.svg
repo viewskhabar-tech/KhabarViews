@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="'Trebuchet MS', Arial, sans-serif">
+<rect width="1600" height="900" fill="#e0f2fe"/>
+<text x="800" y="110" font-size="68" text-anchor="middle" fill="#0c4a6e" font-weight="bold">Meal included, like it or not</text>
+<!-- track -->
+<rect x="0" y="700" width="1600" height="16" fill="#475569"/>
+<g fill="#78716c"><rect x="40" y="716" width="30" height="14"/><rect x="200" y="716" width="30" height="14"/><rect x="360" y="716" width="30" height="14"/><rect x="520" y="716" width="30" height="14"/><rect x="680" y="716" width="30" height="14"/><rect x="840" y="716" width="30" height="14"/></g>
+<!-- train -->
+<path d="M60 520 L760 520 L760 700 L60 700 Z" fill="#fff" stroke="#1e3a8a" stroke-width="6"/>
+<path d="M760 520 Q920 540 960 700 L760 700 Z" fill="#fff" stroke="#1e3a8a" stroke-width="6"/>
+<rect x="60" y="640" width="900" height="30" fill="#1e40af"/>
+<g fill="#93c5fd"><rect x="100" y="550" width="120" height="60" rx="8"/><rect x="250" y="550" width="120" height="60" rx="8"/><rect x="400" y="550" width="120" height="60" rx="8"/><rect x="550" y="550" width="120" height="60" rx="8"/></g>
+<path d="M790 550 Q880 560 905 620 L790 620 Z" fill="#93c5fd"/>
+<!-- ticket -->
+<g transform="rotate(-4 1250 420)">
+<rect x="1030" y="180" width="460" height="500" rx="18" fill="#fff" stroke="#0c4a6e" stroke-width="4"/>
+<text x="1060" y="240" font-size="34" fill="#0c4a6e" font-weight="bold">E-TICKET · Chair Car</text>
+<line x1="1060" y1="265" x2="1460" y2="265" stroke="#cbd5e1" stroke-width="3"/>
+<text x="1060" y="315" font-size="30" fill="#334155">Base fare</text><text x="1460" y="315" font-size="30" fill="#334155" text-anchor="end">₹ ....</text>
+<text x="1060" y="370" font-size="30" fill="#b91c1c" font-weight="bold">Lunch (compulsory)</text><text x="1460" y="370" font-size="30" fill="#b91c1c" text-anchor="end" font-weight="bold">₹240</text>
+<text x="1060" y="425" font-size="30" fill="#334155">Catering:</text>
+<rect x="1060" y="450" width="40" height="40" fill="#fff" stroke="#334155" stroke-width="3"/><path d="M1068 470 L1078 482 L1095 455" stroke="#15803d" stroke-width="6" fill="none"/><text x="1115" y="482" font-size="30" fill="#334155">Yes</text>
+<rect x="1250" y="450" width="40" height="40" fill="#fff" stroke="#94a3b8" stroke-width="3"/><text x="1305" y="482" font-size="30" fill="#94a3b8">No</text>
+<line x1="1240" y1="470" x2="1370" y2="470" stroke="#b91c1c" stroke-width="6"/>
+<text x="1060" y="580" font-size="26" fill="#64748b">39 Vande Bharat services</text>
+<text x="1060" y="620" font-size="26" fill="#64748b">2-year trial</text>
+</g>
+<!-- tiffin -->
+<g transform="translate(250,190)">
+<rect x="0" y="40" width="160" height="50" rx="10" fill="#cbd5e1" stroke="#64748b" stroke-width="4"/>
+<rect x="0" y="95" width="160" height="50" rx="10" fill="#cbd5e1" stroke="#64748b" stroke-width="4"/>
+<rect x="0" y="150" width="160" height="50" rx="10" fill="#cbd5e1" stroke="#64748b" stroke-width="4"/>
+<path d="M30 40 Q80 -20 130 40" stroke="#64748b" stroke-width="8" fill="none"/>
+<text x="80" y="250" font-size="28" text-anchor="middle" fill="#0c4a6e">Ghar ka dabba?</text>
+</g>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="Georgia, 'Times New Roman', serif">
+<rect width="1600" height="900" fill="#fef3c7"/>
+<rect x="0" y="0" width="1600" height="150" fill="#78350f"/>
+<text x="800" y="100" font-size="64" fill="#fffbeb" text-anchor="middle" font-weight="bold">Readers' choice 2026: 15 winners</text>
+<rect x="150" y="740" width="800" height="30" fill="#92400e"/>
+<g>
+<rect x="250" y="660" width="560" height="80" rx="6" fill="#0f766e"/>
+<rect x="280" y="580" width="500" height="80" rx="6" fill="#be123c"/>
+<rect x="230" y="500" width="580" height="80" rx="6" fill="#1d4ed8"/>
+<rect x="300" y="420" width="460" height="80" rx="6" fill="#7c3aed"/>
+<rect x="260" y="340" width="520" height="80" rx="6" fill="#ea580c"/>
+</g>
+<g fill="#fff" opacity="0.6"><rect x="300" y="695" width="200" height="10"/><rect x="330" y="615" width="180" height="10"/><rect x="280" y="535" width="220" height="10"/><rect x="340" y="455" width="160" height="10"/><rect x="300" y="375" width="200" height="10"/></g>
+<!-- rosette -->
+<g transform="translate(560,280)">
+<polygon points="-40,40 -70,140 -20,110 0,150 10,40" fill="#b45309"/>
+<polygon points="40,40 70,140 20,110 0,150 -10,40" fill="#d97706"/>
+<circle r="80" fill="#f59e0b"/><circle r="60" fill="#fbbf24"/>
+<text y="16" font-size="44" text-anchor="middle" fill="#78350f" font-weight="bold">★</text>
+</g>
+<!-- phone -->
+<rect x="1060" y="220" width="360" height="600" rx="40" fill="#1f2937"/>
+<rect x="1080" y="260" width="320" height="520" rx="12" fill="#fff"/>
+<text x="1240" y="330" font-size="34" text-anchor="middle" fill="#78350f" font-weight="bold">Your vote</text>
+<text x="1240" y="400" font-size="52" text-anchor="middle" fill="#f59e0b">★★★★★</text>
+<text x="1240" y="490" font-size="30" text-anchor="middle" fill="#374151">Votes cast</text>
+<text x="1240" y="560" font-size="54" text-anchor="middle" fill="#0f766e" font-weight="bold">9,000,000+</text>
+<rect x="1130" y="640" width="220" height="70" rx="35" fill="#0f766e"/>
+<text x="1240" y="687" font-size="32" text-anchor="middle" fill="#fff">Vote ✓</text>
+</svg>

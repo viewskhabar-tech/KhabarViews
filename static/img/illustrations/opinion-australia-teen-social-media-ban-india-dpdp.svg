@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="'Trebuchet MS', Arial, sans-serif">
+<rect width="1600" height="900" fill="#f1f5f9"/>
+<text x="800" y="110" font-size="72" text-anchor="middle" fill="#0f172a" font-weight="bold">Ban or better design?</text>
+<!-- phone 1 -->
+<g transform="translate(260,170)">
+<rect width="380" height="660" rx="44" fill="#1e293b"/>
+<rect x="22" y="60" width="336" height="560" rx="14" fill="#e2e8f0"/>
+<g>
+<rect x="55" y="110" width="80" height="80" rx="20" fill="#e11d48"/><rect x="150" y="110" width="80" height="80" rx="20" fill="#2563eb"/><rect x="245" y="110" width="80" height="80" rx="20" fill="#111827"/>
+<rect x="55" y="220" width="80" height="80" rx="20" fill="#facc15"/><rect x="150" y="220" width="80" height="80" rx="20" fill="#dc2626"/><rect x="245" y="220" width="80" height="80" rx="20" fill="#0ea5e9"/>
+</g>
+<rect x="10" y="340" width="360" height="90" rx="10" fill="#dc2626"/>
+<text x="190" y="398" font-size="36" fill="#fff" text-anchor="middle" font-weight="bold">Under 16: blocked</text>
+<text x="190" y="520" font-size="30" fill="#334155" text-anchor="middle">1,536,000 accounts</text>
+<text x="190" y="560" font-size="30" fill="#334155" text-anchor="middle">removed</text>
+</g>
+<!-- phone 2 -->
+<g transform="translate(960,170)">
+<rect width="380" height="660" rx="44" fill="#1e293b"/>
+<rect x="22" y="60" width="336" height="560" rx="14" fill="#e2e8f0"/>
+<rect x="10" y="340" width="150" height="90" rx="10" fill="#dc2626"/>
+<rect x="220" y="340" width="150" height="90" rx="10" fill="#dc2626"/>
+<rect x="160" y="300" width="60" height="60" rx="16" fill="#e11d48"/>
+<rect x="165" y="380" width="55" height="55" rx="16" fill="#facc15"/>
+<rect x="160" y="455" width="60" height="60" rx="16" fill="#2563eb"/>
+<text x="190" y="565" font-size="30" fill="#334155" text-anchor="middle">81% still on a</text>
+<text x="190" y="600" font-size="30" fill="#334155" text-anchor="middle">banned app*</text>
+</g>
+<text x="800" y="500" font-size="80" text-anchor="middle" fill="#64748b">→</text>
+<text x="800" y="870" font-size="24" text-anchor="middle" fill="#64748b">*eSafety survey, three months after Australia's ban began</text>
+</svg>
