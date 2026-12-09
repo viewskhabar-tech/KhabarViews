@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="'Trebuchet MS', Arial, sans-serif">
+<rect width="1600" height="900" fill="#bfdbfe"/>
+<text x="800" y="95" font-size="66" text-anchor="middle" fill="#0c4a6e" font-weight="bold">Cyclone Kaani: where it is going</text>
+<!-- India peninsula -->
+<path d="M560 130 L1060 130 L1010 300 L940 420 L880 540 L830 620 L790 560 L740 450 L690 330 L620 220 Z" fill="#fef3c7" stroke="#a16207" stroke-width="5"/>
+<text x="840" y="260" font-size="44" text-anchor="middle" fill="#92400e" font-weight="bold">INDIA</text>
+<text x="725" y="545" font-size="26" fill="#92400e" text-anchor="end">Kerala</text>
+<text x="905" y="520" font-size="26" fill="#92400e">Tamil Nadu</text>
+<!-- Sri Lanka -->
+<path d="M960 560 Q1000 540 1020 600 Q1030 680 990 700 Q950 690 945 620 Z" fill="#fef3c7" stroke="#a16207" stroke-width="5"/>
+<text x="1045" y="640" font-size="26" fill="#92400e">Sri Lanka</text>
+<!-- Lakshadweep, Maldives -->
+<g fill="#fef3c7" stroke="#a16207" stroke-width="3"><circle cx="560" cy="460" r="8"/><circle cx="575" cy="490" r="6"/><circle cx="545" cy="510" r="6"/></g>
+<text x="420" y="440" font-size="24" fill="#1e3a8a">Lakshadweep</text>
+<g fill="#fef3c7" stroke="#a16207" stroke-width="3"><circle cx="560" cy="650" r="8"/><circle cx="570" cy="690" r="8"/><circle cx="555" cy="730" r="8"/><circle cx="565" cy="770" r="8"/></g>
+<text x="380" y="720" font-size="30" fill="#1e3a8a" font-weight="bold">Maldives</text>
+<!-- cyclone -->
+<g transform="translate(1200,780)">
+<circle r="70" fill="#e2e8f0" stroke="#475569" stroke-width="6"/>
+<path d="M0 -70 Q60 -60 50 0 M0 70 Q-60 60 -50 0 M-70 0 Q-60 -60 0 -50 M70 0 Q60 60 0 50" stroke="#334155" stroke-width="10" fill="none"/>
+<circle r="14" fill="#334155"/>
+</g>
+<text x="1290" y="790" font-size="34" fill="#7f1d1d" font-weight="bold">KAANI</text>
+<text x="1290" y="830" font-size="24" fill="#334155">gusts up to 130 km/h</text>
+<path d="M1120 780 Q850 830 620 720" stroke="#b91c1c" stroke-width="7" fill="none" stroke-dasharray="20 14"/>
+<path d="M620 720 L655 715 L640 748 Z" fill="#b91c1c"/>
+<text x="620" y="860" font-size="26" fill="#7f1d1d">expected near Maldives ~11 Dec</text>
+<!-- warnings -->
+<g font-size="22" fill="#1e3a8a">
+<text x="1160" y="400" font-size="30" font-weight="bold">India</text>
+<text x="1160" y="440">No landfall forecast</text>
+<text x="1160" y="475">Rough seas till 11 Dec</text>
+<text x="1160" y="510">Fishermen: stay ashore</text>
+</g>
+<g stroke="#1d4ed8" stroke-width="5" fill="none"><path d="M650 590 q15 -15 30 0 q15 15 30 0"/><path d="M880 650 q15 -15 30 0 q15 15 30 0"/></g>
+<text x="40" y="160" font-size="20" fill="#334155">Not to scale. Source: IMD bulletins, 9 Dec 2026</text>
+</svg>
