@@ -51,6 +51,7 @@ The local preview works at the domain root, so for a local test set `url` in `si
 - **Free-licence photo:** Wikimedia Commons, Pexels or Unsplash. Write the full `https://` URL, then `image_credit: Photo: Author / Wikimedia Commons, CC BY-SA 4.0` and `image_source:` with the file page.
 - **Humour and satire:** use an original cartoon (see `static/img/illustrations/`), never a real person's photo in a joke.
 - Don't use photos copied from news sites, film posters or Google Images.
+- Speed: always commit the full-size 1600×900 file. When `build.py` runs with Pillow installed (the GitHub workflow installs it), it makes small 480px and 960px WebP copies in `public/static/img/_r/` for cards and the story picture, and keeps the full file for social shares and Google Discover. Without Pillow the site still builds and uses the full file.
 
 ## Custom domain (khabarviews.com) later
 1. Buy `khabarviews.com` (and `.in` if you like) from any registrar.

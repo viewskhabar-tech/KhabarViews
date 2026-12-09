@@ -172,10 +172,9 @@ main{padding-top:24px;padding-bottom:48px}
   .topbar .wrap{justify-content:flex-end}
   .masthead .wrap{gap:12px}
   .search{flex:1}.search input{width:100%}
-  .menu{display:block;background:none;border:0;color:var(--ink);font:700 15px var(--sans);padding:12px 0;cursor:pointer}
-  .mainnav ul{display:none;flex-direction:column}
-  .mainnav ul.open{display:flex}
-  .mainnav{position:static}
+  .mainnav ul{scrollbar-width:none;-webkit-overflow-scrolling:touch;margin:0 -16px;padding:0 16px}
+  .mainnav ul::-webkit-scrollbar{display:none}
+  .mainnav li a{padding:11px 10px;font-size:14px}
   .grid3{grid-template-columns:1fr}
   .card-list{grid-template-columns:120px 1fr;gap:12px}
   .card-list h3{font-size:17px}
@@ -249,3 +248,27 @@ html.dark .prose .wa-chat .msg.me{background:#005c4b}
 .prose ol.jokes{padding-left:1.6em}
 .prose ol.jokes li{margin:0 0 12px;padding-left:4px}
 .prose ol.jokes li::marker{font-weight:800;color:#f59f00}
+
+/* ===== Speed and reading flow ===== */
+.sh .more{white-space:nowrap}
+.justin{list-style:none;margin:0;padding:0}
+.justin li{padding:10px 0;border-bottom:1px solid var(--line);font:600 15px/1.35 var(--serif)}
+.justin li:last-child{border:0}
+.justin time{display:block;font:12px/1.4 var(--sans);color:var(--ink2);margin-top:3px}
+.prose .alsoread{border-left:4px solid var(--brand);background:var(--bg2);border-radius:0 6px 6px 0;padding:10px 14px;margin:24px 0;font:600 17px/1.4 var(--serif)}
+.prose .alsoread span{display:block;font:700 11px/1.4 var(--sans);text-transform:uppercase;letter-spacing:.6px;color:var(--brand);margin-bottom:2px}
+.prose .alsoread a{color:var(--ink);text-decoration:none}
+.prose .alsoread a:hover{color:var(--brand);text-decoration:underline}
+.pager{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:8px 0 24px;font:600 15px var(--sans)}
+.pager span{color:var(--ink2);font-weight:400;font-size:14px}
+.pager a{padding:10px 16px;border:1px solid var(--line);border-radius:6px;background:var(--bg2)}
+.pager a:hover{border-color:var(--brand)}
+time.fresh{color:var(--brand);font-weight:600}
+/* Phones: related stories and homepage section rows as compact rows (picture left, headline right),
+   so more headlines fit on one screen. The first story of each homepage section keeps its big picture. */
+@media (max-width:720px){
+  .related .card-sm,.catrow .card-sm+.card-sm{display:grid;grid-template-columns:120px 1fr;gap:12px;align-items:start}
+  .related .card-sm .thumb,.catrow .card-sm+.card-sm .thumb{margin:0}
+  .related .card-sm h3,.catrow .card-sm+.card-sm h3{font-size:16px;margin-top:0}
+  .related .grid3,.catrow .grid3{gap:16px}
+}

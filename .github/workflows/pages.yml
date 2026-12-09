@@ -25,6 +25,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      # Pillow makes small WebP copies of thumbnails for faster pages (build.py works without it too).
+      - run: pip install --quiet "pillow>=11"
       - run: python3 build.py
       - uses: actions/upload-pages-artifact@v3
         with:
