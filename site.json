@@ -32,6 +32,14 @@
       "color": "#c8102e"
     },
     {
+      "slug": "upsc",
+      "name": "UPSC Current Affairs",
+      "desc": "Daily current affairs for UPSC and state PSC aspirants, sorted by GS paper, with prelims facts, mains angles, practice questions and a free PDF.",
+      "color": "#a21caf",
+      "pdf": true,
+      "highlight": true
+    },
+    {
       "slug": "world",
       "name": "World",
       "desc": "Global news and what it means for India.",
