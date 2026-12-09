@@ -145,6 +145,7 @@ def load_articles():
             "updated": datetime.fromisoformat(meta["updated"]) if meta.get("updated") else None,
             "category": cat,
             "column": col,
+            "fufa": meta.get("fufa", ""),
             "author": meta.get("author", SITE["author"]),
             "image": meta.get("image", ""),
             "image_alt": meta.get("image_alt", meta["title"]),
@@ -160,7 +161,25 @@ def load_articles():
             "url": f"/articles/{slug}.html",
         })
     arts.sort(key=lambda a: a["date"], reverse=True)
+    # Daily running gag: every comedy piece carries a "fufa:" line. Number them oldest first (Day 1, Day 2...).
+    for i, a in enumerate(sorted((a for a in arts if a["fufa"]), key=lambda a: a["date"]), 1):
+        a["fufa_day"] = i
     return arts
+
+
+def fufa_latest(arts, n=1):
+    return [a for a in arts if a["fufa"]][:n]
+
+
+def fufa_widget(arts):
+    """Sidebar box on every page: today's reason Fufa ji is upset. Pulls readers into Comedy daily."""
+    top = fufa_latest(arts)
+    if not top:
+        return ""
+    a = top[0]
+    return f'''<section class="widget fufa-w"><h2 class="wt">Aaj Fufa ji naraaz kyun hain?</h2>
+    <p class="fday">Naraazgi Meter · Day {a["fufa_day"]} 😤</p><p>{esc(a["fufa"])}</p>
+    <a href="{a["url"]}">Poora qissa padhiye →</a></section>'''
 
 
 def fdate(d):
@@ -313,6 +332,7 @@ def sidebar(arts, exclude=None):
     return f'''<aside class="sidebar">
   {ad("sidebar", "ad-rect")}
   <section class="widget"><h2 class="wt">Trending</h2><ol class="trend">{li}</ol></section>
+  {fufa_widget(arts)}
   <section class="widget"><h2 class="wt">Just in</h2><ul class="justin">{latest}</ul></section>
   <section class="widget news-letter">
     <h2 class="wt">Get the weekly brief</h2>
@@ -526,9 +546,40 @@ def column_box(col, arts, limit=4):
         f'<p class="meta"><time datetime="{a["date"].date()}">{fdate(a["date"])}</time></p></div></li>' for a in items)
     return f'''<section class="colbox" aria-labelledby="col-{col["slug"]}">
   <div class="colhead"><h2 id="col-{col["slug"]}"><a href="/column/{col["slug"]}.html">{esc(col["name"])}</a></h2>
-  <p>{esc(col["tagline"])}</p><a class="more" href="/column/{col["slug"]}.html">Saari gupshup →</a></div>
+  <p>{esc(col["tagline"])}</p><a class="more" href="/column/{col["slug"]}.html">{esc(col.get("more", "Saare episodes →"))}</a></div>
   <ul>{lis}</ul>
 </section>'''
+
+
+def comedy_hub(arts):
+    """Top of the Comedy page: today's Fufa ji gag, its history, and the weekly series timetable."""
+    out = ""
+    fl = fufa_latest(arts, 7)
+    if fl:
+        t, rest = fl[0], fl[1:]
+        hist = "".join(f'<li><span>Day {a["fufa_day"]}</span> <a href="{a["url"]}">{esc(a["fufa"])}</a></li>' for a in rest)
+        out += f'''<section class="fufa-hub" id="fufa" aria-labelledby="fufa-h">
+  <p class="fk">Roz ka running gag · Naraazgi Meter Day {t["fufa_day"]} 😤</p>
+  <h2 id="fufa-h">Aaj Fufa ji naraaz kyun hain?</h2>
+  <p class="fnow">{esc(t["fufa"])} <a href="{t["url"]}">Aaj ka episode →</a></p>
+  {f'<details><summary>Pichhle dinon ki naraazgi</summary><ul>{hist}</ul></details>' if hist else ""}
+</section>'''
+    cols = [c for c in COLS.values() if c["category"] == "comedy"]
+    if cols:
+        rows = ""
+        for col in cols:
+            eps = [a for a in arts if a["column"] == col["slug"]]
+            latest = (f'<a class="ep" href="{eps[0]["url"]}">{esc(eps[0]["title"])}</a>' if eps
+                      else '<span class="ep soon">Pehla episode jald aa raha hai</span>')
+            rows += (f'<li><span class="day">{esc(col.get("day", ""))}</span><div><h3><a href="/column/{col["slug"]}.html">'
+                     f'{esc(col["name"])}</a></h3><p>{esc(col["tagline"])}</p>{latest}</div></li>')
+        cast = SITE.get("comedy_cast_url", "")
+        out += f'''<section class="series" aria-labelledby="series-h">
+  <div class="colhead"><h2 id="series-h">Hafte ka comedy timetable</h2><p>Har din ek series, wahi kirdaar, nayi khabar.</p>
+  {f'<a class="more" href="{cast}">Kirdaaron se miliye →</a>' if cast else ""}</div>
+  <ul>{rows}</ul>
+</section>'''
+    return out
 
 
 def build_column(col, arts):
@@ -564,7 +615,10 @@ def build_category(c, arts):
                                                {col["category"] for col in COLS.values()}))
                         for i, a in enumerate(chunk)) or '<p class="empty">No stories here yet.</p>'
         if n == 1:
-            boxes = "".join(column_box(col, arts) for col in COLS.values() if col["category"] == c["slug"])
+            if c["slug"] == "comedy":
+                boxes = comedy_hub(arts)
+            else:
+                boxes = "".join(column_box(col, arts) for col in COLS.values() if col["category"] == c["slug"])
             if boxes:
                 inner = boxes + '<div class="sh"><h2>Latest stories</h2></div>' + inner
             if c["slug"] == "books":
@@ -579,6 +633,30 @@ def build_category(c, arts):
 <div class="cols"><div class="maincol"><div class="list">{inner}</div>{pg}</div>{sidebar(arts)}</div>'''
         out[path] = page(name, body, desc=c["desc"], path=path, active=c["slug"])
     return out
+
+
+def fufa_box(a):
+    if not a["fufa"]:
+        return ""
+    return (f'<aside class="fufa-box"><p class="fk">Naraazgi Meter · Day {a["fufa_day"]} 😤</p>'
+            f'<p><b>Aaj Fufa ji naraaz kyun hain?</b> {esc(a["fufa"])}</p>'
+            f'<p class="fmore">Kal phir naraaz honge. <a href="/category/comedy.html#fufa">Poori naraazgi history →</a></p></aside>')
+
+
+def episode_nav(a, arts):
+    """Previous / next episode links for a story in a column, so readers can binge a series."""
+    col = COLS.get(a["column"])
+    if not col:
+        return ""
+    eps = sorted((x for x in arts if x["column"] == col["slug"]), key=lambda x: x["date"])
+    i = next(k for k, x in enumerate(eps) if x["slug"] == a["slug"])
+    prev = eps[i - 1] if i > 0 else None
+    nxt = eps[i + 1] if i + 1 < len(eps) else None
+    p = (f'<a class="prev" href="{prev["url"]}"><span>← Pichhla episode</span>{esc(prev["title"])}</a>' if prev else "")
+    n = (f'<a class="next" href="{nxt["url"]}"><span>Agla episode →</span>{esc(nxt["title"])}</a>' if nxt else
+         f'<a class="next" href="/column/{col["slug"]}.html"><span>Agla episode</span>Jald aa raha hai. Poori series dekhiye →</a>')
+    return (f'<nav class="epnav" aria-label="{esc(col["name"])} episodes"><p class="eph"><a href="/column/{col["slug"]}.html">'
+            f'{esc(col["name"])}</a> · Episode {i + 1}</p><div>{p}{n}</div></nav>')
 
 
 def build_article(a, arts):
@@ -599,7 +677,8 @@ def build_article(a, arts):
         depth, spot = 0, None
         for i, part in enumerate(parts[:-1], 1):
             depth += len(re.findall(r"<div\b", part)) - len(re.findall(r"</div>", part))
-            if i >= 3 and depth == 0:
+            # never between a setup line and its punchline (comedy p.punch)
+            if i >= 3 and depth == 0 and 'class="punch"' not in parts[i][:40]:
                 spot = i
                 break
         # One "Also read" link further down: at least 3 blocks after the ad spot, so it never sits next to an ad.
@@ -608,7 +687,7 @@ def build_article(a, arts):
             depth, apos = 0, None
             for i, part in enumerate(parts[:-1], 1):
                 depth += len(re.findall(r"<div\b", part)) - len(re.findall(r"</div>", part))
-                if i >= start and depth == 0 and i <= len(parts) - 2:
+                if i >= start and depth == 0 and i <= len(parts) - 2 and 'class="punch"' not in parts[i][:40]:
                     apos = i
                     break
             if apos is not None:
@@ -656,6 +735,8 @@ def build_article(a, arts):
   {hero}
   {sample}
   <div class="prose">{body_html}</div>
+  {episode_nav(a, arts)}
+  {fufa_box(a)}
   {f'<ul class="tags">{tags}</ul>' if tags else ""}
   <div class="authorbox"><span class="avatar lg">{esc(a["author"][0])}</span><div><b>{esc(a["author"])}</b>
     <p>Writes for {esc(SITE["name"])}. Spotted an error? <a href="/contact.html">Tell us</a> and we will correct it.</p></div></div>

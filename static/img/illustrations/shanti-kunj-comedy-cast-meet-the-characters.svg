@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="DejaVu Sans, Arial, sans-serif"><rect width="1600" height="900" fill="#1e3a8a"/>
+<g fill="#334155"><rect x="80" y="40" width="1440" height="420"/></g>
+<g fill="#fde68a" opacity=".85"><rect x="120" y="80" width="90" height="70" rx="6"/><rect x="120" y="200" width="90" height="70" rx="6"/><rect x="120" y="320" width="90" height="70" rx="6"/><rect x="290" y="80" width="90" height="70" rx="6"/><rect x="290" y="200" width="90" height="70" rx="6"/><rect x="290" y="320" width="90" height="70" rx="6"/><rect x="460" y="80" width="90" height="70" rx="6"/><rect x="460" y="200" width="90" height="70" rx="6"/><rect x="460" y="320" width="90" height="70" rx="6"/><rect x="630" y="80" width="90" height="70" rx="6"/><rect x="630" y="200" width="90" height="70" rx="6"/><rect x="630" y="320" width="90" height="70" rx="6"/><rect x="800" y="80" width="90" height="70" rx="6"/><rect x="800" y="200" width="90" height="70" rx="6"/><rect x="800" y="320" width="90" height="70" rx="6"/><rect x="970" y="80" width="90" height="70" rx="6"/><rect x="970" y="200" width="90" height="70" rx="6"/><rect x="970" y="320" width="90" height="70" rx="6"/><rect x="1140" y="80" width="90" height="70" rx="6"/><rect x="1140" y="200" width="90" height="70" rx="6"/><rect x="1140" y="320" width="90" height="70" rx="6"/><rect x="1310" y="80" width="90" height="70" rx="6"/><rect x="1310" y="200" width="90" height="70" rx="6"/><rect x="1310" y="320" width="90" height="70" rx="6"/><rect x="1480" y="80" width="90" height="70" rx="6"/><rect x="1480" y="200" width="90" height="70" rx="6"/><rect x="1480" y="320" width="90" height="70" rx="6"/></g>
+<rect x="430" y="40" width="740" height="80" rx="10" fill="#f59f00"/><text x="800" y="96" font-size="44" text-anchor="middle" fill="#111" font-weight="bold">SHANTI KUNJ CHS · WING B</text>
+<rect x="0" y="460" width="1600" height="440" fill="#0f172a"/>
+<g>
+<path d="M40 730 Q40 610 110 610 Q180 610 180 730Z" fill="#7c3aed"/>
+<circle cx="110" cy="540" r="56" fill="#f5c6a0" stroke="#7c2d12" stroke-width="4"/>
+<path d="M54 534 Q110 445 166 534 Q150 490 110 490 Q70 490 54 534Z" fill="#111827"/>
+<circle cx="90" cy="540" r="6" fill="#1f2937"/><circle cx="130" cy="540" r="6" fill="#1f2937"/>
+<path d="M92 562 q18 16 36 0" stroke="#7c2d12" stroke-width="5" fill="none"/><rect x="150" y="610" width="40" height="66" rx="6" fill="#111"/>
+<text x="110" y="766" font-size="25" text-anchor="middle" fill="#fff" font-weight="bold">Chintu</text>
+</g><g>
+<path d="M230 730 Q230 610 300 610 Q370 610 370 730Z" fill="#db2777"/>
+<circle cx="300" cy="540" r="56" fill="#f5c6a0" stroke="#7c2d12" stroke-width="4"/>
+<path d="M244 534 Q300 445 356 534 Q340 490 300 490 Q260 490 244 534Z" fill="#111827"/>
+<circle cx="280" cy="540" r="6" fill="#1f2937"/><circle cx="320" cy="540" r="6" fill="#1f2937"/>
+<path d="M282 562 q18 16 36 0" stroke="#7c2d12" stroke-width="5" fill="none"/><rect x="330" y="640" width="70" height="40" rx="6" fill="#cbd5e1" stroke="#475569" stroke-width="4"/>
+<text x="300" y="766" font-size="25" text-anchor="middle" fill="#fff" font-weight="bold">Mummy</text>
+</g><g>
+<path d="M420 730 Q420 610 490 610 Q560 610 560 730Z" fill="#0f766e"/>
+<circle cx="490" cy="540" r="56" fill="#f5c6a0" stroke="#7c2d12" stroke-width="4"/>
+<path d="M434 534 Q490 445 546 534 Q530 490 490 490 Q450 490 434 534Z" fill="#6b7280"/>
+<circle cx="470" cy="540" r="6" fill="#1f2937"/><circle cx="510" cy="540" r="6" fill="#1f2937"/>
+<path d="M476 566 h28" stroke="#7c2d12" stroke-width="5"/><rect x="420" y="620" width="140" height="70" fill="#f8fafc" stroke="#64748b" stroke-width="3"/><text x="490" y="662" font-size="20" text-anchor="middle" fill="#111">FD 6%</text>
+<text x="490" y="766" font-size="25" text-anchor="middle" fill="#fff" font-weight="bold">Papa</text>
+</g><g>
+<path d="M610 730 Q610 610 680 610 Q750 610 750 730Z" fill="#ea580c"/>
+<circle cx="680" cy="540" r="56" fill="#f5c6a0" stroke="#7c2d12" stroke-width="4"/>
+<path d="M624 534 Q680 445 736 534 Q720 490 680 490 Q640 490 624 534Z" fill="#111827"/>
+<circle cx="660" cy="540" r="6" fill="#1f2937"/><circle cx="700" cy="540" r="6" fill="#1f2937"/>
+<path d="M662 562 q18 16 36 0" stroke="#7c2d12" stroke-width="5" fill="none"/><circle cx="660" cy="530" r="16" fill="none" stroke="#111" stroke-width="5"/><circle cx="700" cy="530" r="16" fill="none" stroke="#111" stroke-width="5"/>
+<text x="680" y="766" font-size="25" text-anchor="middle" fill="#fff" font-weight="bold">Pammi</text><text x="680" y="796" font-size="25" text-anchor="middle" fill="#fff" font-weight="bold">Aunty</text>
+</g><g>
+<path d="M800 730 Q800 610 870 610 Q940 610 940 730Z" fill="#f8fafc"/>
+<circle cx="870" cy="540" r="56" fill="#f5c6a0" stroke="#7c2d12" stroke-width="4"/>
+<path d="M814 534 Q870 445 926 534 Q910 490 870 490 Q830 490 814 534Z" fill="#111827"/>
+<circle cx="850" cy="540" r="6" fill="#1f2937"/><circle cx="890" cy="540" r="6" fill="#1f2937"/>
+<path d="M852 562 q18 16 36 0" stroke="#7c2d12" stroke-width="5" fill="none"/><path d="M845 552 q25 -14 50 0 q-25 8 -50 0Z" fill="#111827"/>
+<text x="870" y="766" font-size="25" text-anchor="middle" fill="#fff" font-weight="bold">Raju</text><text x="870" y="796" font-size="25" text-anchor="middle" fill="#fff" font-weight="bold">Bhaiya</text>
+</g><g>
+<path d="M990 730 Q990 610 1060 610 Q1130 610 1130 730Z" fill="#1d4ed8"/>
+<circle cx="1060" cy="540" r="56" fill="#f5c6a0" stroke="#7c2d12" stroke-width="4"/>
+<path d="M1004 534 Q1060 445 1116 534 Q1100 490 1060 490 Q1020 490 1004 534Z" fill="#9ca3af"/>
+<circle cx="1040" cy="540" r="6" fill="#1f2937"/><circle cx="1080" cy="540" r="6" fill="#1f2937"/>
+<path d="M1046 566 h28" stroke="#7c2d12" stroke-width="5"/><rect x="1100" y="610" width="60" height="80" fill="#fff" stroke="#111" stroke-width="3"/><text x="1130" y="645" font-size="14" text-anchor="middle" fill="#b91c1c" font-weight="bold">NOTICE</text><text x="1130" y="670" font-size="16" text-anchor="middle" fill="#111">₹200</text>
+<text x="1060" y="766" font-size="25" text-anchor="middle" fill="#fff" font-weight="bold">Secretary</text><text x="1060" y="796" font-size="25" text-anchor="middle" fill="#fff" font-weight="bold">Uncle</text>
+</g><g>
+<path d="M1180 730 Q1180 610 1250 610 Q1320 610 1320 730Z" fill="#65a30d"/>
+<circle cx="1250" cy="540" r="56" fill="#f5c6a0" stroke="#7c2d12" stroke-width="4"/>
+<path d="M1194 534 Q1250 445 1306 534 Q1290 490 1250 490 Q1210 490 1194 534Z" fill="#d1d5db"/>
+<circle cx="1230" cy="540" r="6" fill="#1f2937"/><circle cx="1270" cy="540" r="6" fill="#1f2937"/>
+<path d="M1236 566 h28" stroke="#7c2d12" stroke-width="5"/><text x="1250" y="470" font-size="22" text-anchor="middle" fill="#f87171" font-weight="bold">No signal</text>
+<text x="1250" y="766" font-size="25" text-anchor="middle" fill="#fff" font-weight="bold">Verma</text><text x="1250" y="796" font-size="25" text-anchor="middle" fill="#fff" font-weight="bold">Uncle</text>
+</g><g>
+<path d="M1380 730 Q1380 610 1450 610 Q1520 610 1520 730Z" fill="#7f1d1d"/>
+<circle cx="1450" cy="540" r="56" fill="#f5c6a0" stroke="#7c2d12" stroke-width="4"/>
+<path d="M1394 534 Q1450 445 1506 534 Q1490 490 1450 490 Q1410 490 1394 534Z" fill="#4b5563"/>
+<circle cx="1430" cy="540" r="6" fill="#1f2937"/><circle cx="1470" cy="540" r="6" fill="#1f2937"/>
+<path d="M1420 522 l18 8 M1480 522 l-18 8" stroke="#1f2937" stroke-width="6"/><path d="M1432 572 q18 -16 36 0" stroke="#7c2d12" stroke-width="5" fill="none"/><path d="M1395 640 h110" stroke="#f5c6a0" stroke-width="22" stroke-linecap="round"/>
+<text x="1450" y="766" font-size="25" text-anchor="middle" fill="#fff" font-weight="bold">Fufa ji</text><text x="1450" y="796" font-size="25" text-anchor="middle" fill="#fff" font-weight="bold">(naraaz)</text>
+</g><rect x="0" y="830" width="1600" height="70" fill="#f59f00"/><text x="800" y="877" font-size="34" text-anchor="middle" fill="#111" font-weight="bold">KhabarViews Comedy ke kirdaar · Sab kaalpanik, sab jaane-pehchaane</text></svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="DejaVu Sans, Arial, sans-serif"><defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fb923c"/><stop offset="1" stop-color="#fde68a"/></linearGradient></defs>
+<rect width="1600" height="900" fill="url(#sky)"/>
+<circle cx="1420" cy="560" r="90" fill="#fef3c7" opacity=".8"/>
+<rect x="0" y="640" width="1600" height="260" fill="#78716c"/>
+<rect x="30" y="250" width="40" height="420" fill="#57534e"/><rect x="330" y="250" width="40" height="420" fill="#57534e"/>
+<rect x="10" y="215" width="380" height="70" rx="8" fill="#1e3a8a"/><text x="200" y="262" font-size="34" text-anchor="middle" fill="#fde68a" font-weight="bold">SHANTI KUNJ CHS</text>
+<path d="M70 640 V330 M110 640 V330 M150 640 V330 M190 640 V330 M230 640 V330 M270 640 V330 M310 640 V330" stroke="#a8a29e" stroke-width="8"/>
+<g>
+<path d="M690 520 Q690 400 760 400 Q830 400 830 520Z" fill="#f8fafc"/>
+<circle cx="760" cy="330" r="56" fill="#f5c6a0" stroke="#7c2d12" stroke-width="4"/>
+<path d="M704 324 Q760 235 816 324 Q800 280 760 280 Q720 280 704 324Z" fill="#111827"/>
+<circle cx="740" cy="330" r="6" fill="#1f2937"/><circle cx="780" cy="330" r="6" fill="#1f2937"/>
+<path d="M742 352 q18 16 36 0" stroke="#7c2d12" stroke-width="5" fill="none"/><path d="M735 352 q25 -14 50 0 q-25 8 -50 0Z" fill="#111827"/><rect x="700" y="255" width="120" height="24" rx="10" fill="#dc2626"/>
+<text x="760" y="556" font-size="25" text-anchor="middle" fill="#fff" font-weight="bold"></text>
+</g><rect x="430" y="480" width="660" height="240" rx="14" fill="#b45309"/><rect x="430" y="480" width="660" height="30" fill="#92400e"/>
+<rect x="470" y="545" width="580" height="120" rx="10" fill="#fef3c7" stroke="#92400e" stroke-width="5"/>
+<text x="760" y="598" font-size="44" text-anchor="middle" fill="#7c2d12" font-weight="bold">RAJU BHAIYA KI TAPRI</text>
+<text x="760" y="645" font-size="32" text-anchor="middle" fill="#7c2d12">Cutting ₹15 · Gyaan free</text>
+<circle cx="500" cy="760" r="40" fill="#1f2937"/><circle cx="1020" cy="760" r="40" fill="#1f2937"/>
+<!-- kettle -->
+<path d="M880 480 q0 -70 60 -70 q60 0 60 70Z" fill="#9ca3af" stroke="#374151" stroke-width="5"/><path d="M1000 445 l50 -30" stroke="#374151" stroke-width="12"/>
+<path d="M920 395 q-20 -30 0 -60 q20 -30 0 -60 M960 395 q-20 -30 0 -60 q20 -30 0 -60" stroke="#fff" stroke-width="6" fill="none" opacity=".8"/>
+<g fill="#fff" stroke="#78350f" stroke-width="3"><rect x="560" y="445" width="30" height="36" rx="4"/><rect x="600" y="445" width="30" height="36" rx="4"/><rect x="640" y="445" width="30" height="36" rx="4"/></g>
+<g>
+<path d="M1190 660 Q1190 540 1260 540 Q1330 540 1330 660Z" fill="#16a34a"/>
+<circle cx="1260" cy="470" r="56" fill="#f5c6a0" stroke="#7c2d12" stroke-width="4"/>
+<path d="M1204 464 Q1260 375 1316 464 Q1300 420 1260 420 Q1220 420 1204 464Z" fill="#4b5563"/>
+<circle cx="1240" cy="470" r="6" fill="#1f2937"/><circle cx="1280" cy="470" r="6" fill="#1f2937"/>
+<path d="M1246 496 h28" stroke="#7c2d12" stroke-width="5"/><rect x="1310" y="560" width="50" height="80" rx="8" fill="#111827"/><rect x="1316" y="568" width="38" height="56" fill="#ef4444"/>
+<text x="1260" y="696" font-size="25" text-anchor="middle" fill="#fff" font-weight="bold">Gupta ji</text>
+</g><rect x="840" y="40" width="730" height="200" rx="30" fill="#fff" stroke="#111" stroke-width="5"/><path d="M920 237 L820 300 L1010 237Z" fill="#fff" stroke="#111" stroke-width="5"/><rect x="924" y="231" width="82" height="12" fill="#fff"/><text x="1205.0" y="110" font-size="40" text-anchor="middle" fill="#111" font-weight="bold">Compulsory khaana?</text><text x="1205.0" y="164" font-size="40" text-anchor="middle" fill="#111" font-weight="bold">Yeh railway nahi, sasural hai.</text><rect x="0" y="840" width="1600" height="60" fill="#1c1917"/><text x="40" y="881" font-size="30" fill="#fde68a">Raju Bhaiya ki Tapri · Episode 1 · Har Thursday · Satire</text></svg>
