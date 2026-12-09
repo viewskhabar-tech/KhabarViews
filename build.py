@@ -11,6 +11,11 @@ import html, json, math, os, re, shutil
 from datetime import datetime, timedelta, timezone
 from email.utils import format_datetime
 
+try:  # Optional: with Pillow installed, thumbnails are resized to small WebP files (much faster pages).
+    from PIL import Image
+except ImportError:  # Without it the site still builds and uses the original images.
+    Image = None
+
 ROOT = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(ROOT, "public")
 SITE = json.load(open(os.path.join(ROOT, "site.json"), encoding="utf-8"))
@@ -19,6 +24,8 @@ PREFIX = re.sub(r"^https?://[^/]+", "", BASE)   # e.g. "/khabarbrief" on GitHub 
 CATS = {c["slug"]: c for c in SITE["categories"]}
 COLS = {c["slug"]: c for c in SITE.get("columns", [])}
 YEAR = datetime.now().year
+IST = timezone(timedelta(hours=5, minutes=30))   # story dates in content/ are India time
+PER_PAGE = 20                                     # stories per section page before "Older stories"
 CAT_CSS = "".join(f'.k-{c["slug"]}{{color:{c.get("color", "#c8102e")}}}.ph-{c["slug"]}{{--pc:{c.get("color", "#334")}}}'
                   for c in SITE["categories"])
 esc = html.escape
@@ -149,6 +156,7 @@ def load_articles():
             "sample": meta.get("sample", "no").lower() == "yes",
             "body": body.strip(),
             "minutes": max(1, math.ceil(words / 220)),
+            "words": words,
             "url": f"/articles/{slug}.html",
         })
     arts.sort(key=lambda a: a["date"], reverse=True)
@@ -157,6 +165,84 @@ def load_articles():
 
 def fdate(d):
     return d.strftime("%d %b %Y").lstrip("0")
+
+
+def iso(d):
+    """Full timestamp with the India time zone, as Google News and schema.org expect."""
+    return (d if d.tzinfo else d.replace(tzinfo=IST)).isoformat(timespec="minutes")
+
+
+# ---------------------------------------------------------------- images
+IMG_WIDTHS = (480, 960)
+_RESP = {}
+
+
+def responsive(src):
+    """(src, srcset) for a thumbnail. Local PNG/JPG files get 480px and 960px WebP copies
+    (a 1600px PNG card thumbnail is often 1 MB; the WebP is about 30 KB). The original file
+    stays in place for og:image and Google Discover, which want 1200px or wider."""
+    if src in _RESP:
+        return _RESP[src]
+    out = (src, "")
+    if src.startswith("/static/img/") and Image and src.lower().endswith((".png", ".jpg", ".jpeg")):
+        stem = os.path.splitext(src[len("/static/img/"):])[0]
+        done = []
+        try:
+            with Image.open(os.path.join(ROOT, src.lstrip("/"))) as im:
+                im.load()
+                if im.mode not in ("RGB", "RGBA"):
+                    im = im.convert("RGBA" if im.mode in ("LA", "PA") or "transparency" in im.info else "RGB")
+                for w in IMG_WIDTHS:
+                    if im.width < w:
+                        continue
+                    rel = f"static/img/_r/{stem}-{w}.webp"
+                    dst = os.path.join(OUT, rel)
+                    os.makedirs(os.path.dirname(dst), exist_ok=True)
+                    im.resize((w, round(im.height * w / im.width)), Image.LANCZOS).save(dst, "WEBP", quality=78, method=4)
+                    done.append((w, "/" + rel))
+        except Exception as e:  # a broken image must never stop the daily publish
+            print(f"warning: could not resize {src}: {e}")
+        if done:
+            out = (done[-1][1], ", ".join(f"{u} {w}w" for w, u in done))
+    elif re.search(r"^https://(upload|thumb)\.wikimedia\.org/.*/thumb/.*/960px-[^/]+$", src):
+        # Wikimedia serves standard thumbnail widths; 500px is one of them.
+        small = re.sub(r"/960px-([^/]+)$", r"/500px-\1", src)
+        out = (src, f"{small} 500w, {src} 960w")
+    _RESP[src] = out
+    return out
+
+
+SIZES = {
+    "lg": "(max-width:980px) 100vw, 680px",
+    "row": "130px",
+    "list": "(max-width:720px) 120px, 240px",
+    "sm": "(max-width:720px) 100vw, 300px",
+    "hero": "(max-width:980px) 100vw, 780px",
+    "box": "(max-width:720px) 100vw, 240px",
+}
+
+
+def related_for(a, arts, n=7):
+    """Most relevant other stories: shared tags first, then same section, then how recent they are."""
+    tags = {t.lower() for t in a["tags"]}
+
+    def score(x):
+        s = 3 * len(tags & {t.lower() for t in x["tags"]})
+        s += 2 if x["category"] == a["category"] else 0
+        s += max(0.0, 2 - abs((a["date"] - x["date"]).days) / 7)
+        return s
+    pool = [x for x in arts if x["slug"] != a["slug"]]
+    return sorted(pool, key=lambda x: (-score(x), -x["date"].timestamp()))[:n]
+
+
+def pager(base, n, pages):
+    """Newer / Older links for long section pages. base is like /category/india"""
+    if pages <= 1:
+        return ""
+    href = lambda i: f"{base}.html" if i == 1 else f"{base}-page-{i}.html"
+    prev = f'<a rel="prev" href="{href(n - 1)}">← Newer stories</a>' if n > 1 else "<span></span>"
+    nxt = f'<a rel="next" href="{href(n + 1)}">Older stories →</a>' if n < pages else "<span></span>"
+    return f'<nav class="pager" aria-label="More stories">{prev}<span>Page {n} of {pages}</span>{nxt}</nav>'
 
 
 # ---------------------------------------------------------------- pieces
@@ -175,24 +261,28 @@ def ad(slot_name, size_class="ad-box"):
             f'<script>(adsbygoogle=window.adsbygoogle||[]).push({{}});</script></div>')
 
 
-def thumb(a, cls="thumb"):
+def thumb(a, cls="thumb", size="sm", eager=False):
+    """eager=True for the one big picture at the top of a page (the LCP image): load it first, never lazily."""
     if a["image"]:
-        return (f'<img class="{cls}" src="{esc(a["image"])}" alt="{esc(a["image_alt"])}" '
-                f'loading="lazy" width="800" height="450">')
+        src, srcset = responsive(a["image"])
+        ss = f' srcset="{esc(srcset)}" sizes="{SIZES.get(size, SIZES["sm"])}"' if srcset else ""
+        load = ' fetchpriority="high"' if eager else ' loading="lazy"'
+        return (f'<img class="{cls}" src="{esc(src)}"{ss} alt="{esc(a["image_alt"])}"{load} '
+                f'decoding="async" width="800" height="450">')
     return (f'<div class="{cls} ph ph-{a["category"]}" role="img" aria-label="{esc(a["title"])}">'
             f'<span>{esc(CATS[a["category"]]["name"])}</span></div>')
 
 
-def card(a, size="md", show_summary=True):
+def card(a, size="md", show_summary=True, eager=False):
     c = CATS[a["category"]]
     s = f'<p class="sum">{esc(a["summary"])}</p>' if show_summary and a["summary"] else ""
     return f'''<article class="card card-{size}">
-  <a class="tlink" href="{a["url"]}" tabindex="-1" aria-hidden="true">{thumb(a)}</a>
+  <a class="tlink" href="{a["url"]}" tabindex="-1" aria-hidden="true">{thumb(a, size=size, eager=eager)}</a>
   <div class="cbody">
     <a class="kicker k-{c["slug"]}" href="/category/{c["slug"]}.html">{esc(c["name"])}</a>
     <h3><a href="{a["url"]}">{esc(a["title"])}</a></h3>
     {s}
-    <p class="meta"><time datetime="{a["date"].date()}">{fdate(a["date"])}</time> · {a["minutes"]} min read</p>
+    <p class="meta"><time datetime="{iso(a["date"])}" data-ago>{fdate(a["date"])}</time> · {a["minutes"]} min read</p>
   </div>
 </article>'''
 
@@ -211,6 +301,11 @@ def sidebar(arts, exclude=None):
     li = "".join(
         f'<li><span class="n">{i}</span><a href="{a["url"]}">{esc(a["title"])}</a></li>'
         for i, a in enumerate(trend[:5], 1))
+    shown = {a["slug"] for a in trend[:5]}
+    latest = "".join(
+        f'<li><a href="{a["url"]}">{esc(a["title"])}</a>'
+        f'<time datetime="{iso(a["date"])}" data-ago>{fdate(a["date"])}</time></li>'
+        for a in [x for x in pool if x["slug"] not in shown][:5])
     cats = "".join(
         f'<li><a href="/category/{c["slug"]}.html">{esc(c["name"])}</a>'
         f'<span>{sum(1 for a in arts if a["category"] == c["slug"])}</span></li>'
@@ -218,6 +313,7 @@ def sidebar(arts, exclude=None):
     return f'''<aside class="sidebar">
   {ad("sidebar", "ad-rect")}
   <section class="widget"><h2 class="wt">Trending</h2><ol class="trend">{li}</ol></section>
+  <section class="widget"><h2 class="wt">Just in</h2><ul class="justin">{latest}</ul></section>
   <section class="widget news-letter">
     <h2 class="wt">Get the weekly brief</h2>
     <p>The week's biggest stories and sharpest views, in one email.</p>
@@ -233,7 +329,7 @@ def sidebar(arts, exclude=None):
 
 
 def page(title, body, desc="", path="/", active="", og_type="website", image="", extra_head="",
-         noindex=False, ticker=None, seo_title=""):
+         noindex=False, ticker=None, seo_title="", image_alt=""):
     full_title = f"{title} | {SITE['name']}" if title != SITE["name"] else f"{SITE['name']}: {SITE['tagline']}"
     if seo_title:
         # Search-result title: keyword-first, about 60 characters. Add the brand only if it still fits.
@@ -250,6 +346,10 @@ def page(title, body, desc="", path="/", active="", og_type="website", image="",
              f'gtag("js",new Date());gtag("config","{esc(ga)}");</script>') if ga else ""
     img = image or "/static/og-default.png"
     img = img if img.startswith("http") else BASE + img
+    img_alt = f'<meta property="og:image:alt" content="{esc(image_alt)}">' if image_alt else ""
+    # Open the connection to the image host early when the big picture comes from Wikimedia.
+    pre = "".join(f'<link rel="preconnect" href="https://{h}">' for h in ("upload.wikimedia.org", "thumb.wikimedia.org")
+                  if f"//{h}/" in body)
     tick = ""
     if ticker:
         items = "".join(f'<a href="{a["url"]}">{esc(a["title"])}</a>' for a in ticker[:6])
@@ -269,8 +369,12 @@ def page(title, body, desc="", path="/", active="", og_type="website", image="",
 <meta property="og:description" content="{esc(desc)}">
 <meta property="og:type" content="{og_type}">
 <meta property="og:url" content="{canon}">
-<meta property="og:image" content="{img}">
+<meta property="og:image" content="{img}">{img_alt}
+<meta property="og:locale" content="en_IN">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{esc(title)}">
+<meta name="twitter:description" content="{esc(desc)}">
+<meta name="twitter:image" content="{img}">{pre}
 <link rel="alternate" type="application/rss+xml" title="{esc(SITE["name"])}" href="/rss.xml">
 <link rel="icon" href="/static/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/static/apple-touch-icon.png"><meta name="theme-color" content="#c8102e">
 <link rel="stylesheet" href="/static/style.css">
@@ -290,7 +394,6 @@ def page(title, body, desc="", path="/", active="", og_type="website", image="",
     <input id="q" name="q" type="search" placeholder="Search stories"><button aria-label="Search">⌕</button></form>
 </div></header>
 <nav class="mainnav" aria-label="Sections"><div class="wrap">
-  <button class="menu" type="button" aria-expanded="false" aria-controls="navlist">☰ Sections</button>
   <ul id="navlist">{nav(active)}</ul></div></nav>
 {tick}
 <main id="main" class="wrap">
@@ -319,19 +422,19 @@ def build_home(arts):
         next((a for a in fresh if a["trending"]), None) or arts[0]
     side = [a for a in arts if a is not lead][:3]
     used = {lead["slug"], *[a["slug"] for a in side]}
-    latest = [a for a in arts if a["slug"] not in used][:8]
+    latest = [a for a in arts if a["slug"] not in used][:10]
     rows = ""
     for c in SITE["categories"]:
         ca = [a for a in arts if a["category"] == c["slug"]][:3]
         if not ca:
             continue
         rows += f'''<section class="catrow">
-  <div class="sh"><h2><a href="/category/{c["slug"]}.html">{esc(c["name"])}</a></h2><a class="more" href="/category/{c["slug"]}.html">More →</a></div>
+  <div class="sh"><h2><a href="/category/{c["slug"]}.html">{esc(c["name"])}</a></h2><a class="more" href="/category/{c["slug"]}.html">More {esc(c["name"])} →</a></div>
   <div class="grid3">{"".join(card(a, "sm", False) for a in ca)}</div></section>'''
     sideh = "".join(card(a, "row", False) for a in side)
     body = f'''<h1 class="sr">{esc(SITE["name"])}: {esc(SITE["tagline"])}</h1>
 <section class="hero">
-  <div class="lead">{card(lead, "lg")}</div>
+  <div class="lead">{card(lead, "lg", eager=True)}</div>
   <div class="hside">{sideh}</div>
 </section>
 {ad("header", "ad-leader")}
@@ -418,7 +521,7 @@ def column_box(col, arts, limit=4):
     if not items:
         return ""
     lis = "".join(
-        f'<li><a class="tlink" href="{a["url"]}" tabindex="-1" aria-hidden="true">{thumb(a)}</a>'
+        f'<li><a class="tlink" href="{a["url"]}" tabindex="-1" aria-hidden="true">{thumb(a, size="box")}</a>'
         f'<div><h3><a href="{a["url"]}">{esc(a["title"])}</a></h3>'
         f'<p class="meta"><time datetime="{a["date"].date()}">{fdate(a["date"])}</time></p></div></li>' for a in items)
     return f'''<section class="colbox" aria-labelledby="col-{col["slug"]}">
@@ -429,30 +532,53 @@ def column_box(col, arts, limit=4):
 
 
 def build_column(col, arts):
+    """Returns {file path: html}; long columns are split into pages of PER_PAGE stories."""
     c = CATS[col["category"]]
     ca = [a for a in arts if a["column"] == col["slug"]]
-    inner = "".join(card(a, "list") for a in ca) or '<p class="empty">No stories here yet.</p>'
-    body = f'''<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/category/{c["slug"]}.html">{esc(c["name"])}</a> › <span>{esc(col["name"])}</span></nav>
-<header class="cathead colpage"><h1>{esc(col["name"])}</h1><p>{esc(col["desc"])}</p></header>
+    base = f"/column/{col['slug']}"
+    pages = max(1, math.ceil(len(ca) / PER_PAGE))
+    out = {}
+    for n in range(1, pages + 1):
+        chunk = ca[(n - 1) * PER_PAGE:n * PER_PAGE]
+        inner = "".join(card(a, "list") for a in chunk) or '<p class="empty">No stories here yet.</p>'
+        name = col["name"] + (f" (page {n})" if n > 1 else "")
+        path = f"{base}.html" if n == 1 else f"{base}-page-{n}.html"
+        body = f'''<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/category/{c["slug"]}.html">{esc(c["name"])}</a> › <span>{esc(col["name"])}</span></nav>
+<header class="cathead colpage"><h1>{esc(name)}</h1><p>{esc(col["desc"])}</p></header>
 {ad("header", "ad-leader")}
-<div class="cols"><div class="maincol"><div class="list">{inner}</div></div>{sidebar(arts)}</div>'''
-    return page(col["name"], body, desc=col["desc"], path=f"/column/{col['slug']}.html", active=c["slug"])
+<div class="cols"><div class="maincol"><div class="list">{inner}</div>{pager(base, n, pages)}</div>{sidebar(arts)}</div>'''
+        out[path] = page(name, body, desc=col["desc"], path=path, active=c["slug"])
+    return out
 
 
 def build_category(c, arts):
+    """Returns {file path: html}. Page 1 keeps the column box (and the Books shelves); older stories
+    go to /category/<slug>-page-2.html and on, so section pages stay small and fast."""
     ca = [a for a in arts if a["category"] == c["slug"]]
-    inner = "".join(card(a, "list") for a in ca) or '<p class="empty">No stories here yet.</p>'
-    boxes = "".join(column_box(col, arts) for col in COLS.values() if col["category"] == c["slug"])
-    if boxes:
-        inner = boxes + '<div class="sh"><h2>Latest stories</h2></div>' + inner
-    if c["slug"] == "books":
-        # Stories go first so new posts are visible without scrolling past every shelf
-        inner = '<div class="sh"><h2>Latest book stories and Authors Speak</h2></div>' + inner + books_hub()
-    body = f'''<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › <span>{esc(c["name"])}</span></nav>
-<header class="cathead"><h1>{esc(c["name"])}</h1><p>{esc(c["desc"])}</p></header>
+    base = f"/category/{c['slug']}"
+    pages = max(1, math.ceil(len(ca) / PER_PAGE))
+    out = {}
+    for n in range(1, pages + 1):
+        chunk = ca[(n - 1) * PER_PAGE:n * PER_PAGE]
+        inner = "".join(card(a, "list", eager=(n == 1 and i == 0 and c["slug"] not in
+                                               {col["category"] for col in COLS.values()}))
+                        for i, a in enumerate(chunk)) or '<p class="empty">No stories here yet.</p>'
+        if n == 1:
+            boxes = "".join(column_box(col, arts) for col in COLS.values() if col["category"] == c["slug"])
+            if boxes:
+                inner = boxes + '<div class="sh"><h2>Latest stories</h2></div>' + inner
+            if c["slug"] == "books":
+                # Stories go first so new posts are visible without scrolling past every shelf
+                inner = '<div class="sh"><h2>Latest book stories and Authors Speak</h2></div>' + inner + pager(base, n, pages) + books_hub()
+        pg = "" if (n == 1 and c["slug"] == "books") else pager(base, n, pages)
+        name = c["name"] + (f" (page {n})" if n > 1 else "")
+        path = f"{base}.html" if n == 1 else f"{base}-page-{n}.html"
+        body = f'''<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › <span>{esc(c["name"])}</span></nav>
+<header class="cathead"><h1>{esc(name)}</h1><p>{esc(c["desc"])}</p></header>
 {ad("header", "ad-leader")}
-<div class="cols"><div class="maincol"><div class="list">{inner}</div></div>{sidebar(arts)}</div>'''
-    return page(c["name"], body, desc=c["desc"], path=f"/category/{c['slug']}.html", active=c["slug"])
+<div class="cols"><div class="maincol"><div class="list">{inner}</div>{pg}</div>{sidebar(arts)}</div>'''
+        out[path] = page(name, body, desc=c["desc"], path=path, active=c["slug"])
+    return out
 
 
 def build_article(a, arts):
@@ -461,9 +587,9 @@ def build_article(a, arts):
     colk = (f' <span class="kicker">·</span> <a class="kicker colkick" href="/column/{col["slug"]}.html">'
             f'{esc(col["name"])}</a>') if col else ""
     url = BASE + a["url"]
-    related = [x for x in arts if x["category"] == a["category"] and x["slug"] != a["slug"]]
-    related += [x for x in arts if x["category"] != a["category"] and x["slug"] != a["slug"]]
-    rel = "".join(card(x, "sm", False) for x in related[:3])
+    related = related_for(a, arts)
+    also, related = (related[0], related[1:]) if len(related) > 3 else (None, related)
+    rel = "".join(card(x, "sm", False) for x in related[:6])
     # put an ad after the 3rd paragraph
     abody = add_article_covers(a["body"]) if a["category"] == "books" else a["body"]
     parts = re.split(r"(?<=</p>)|(?<=</ol>)|(?<=</ul>)", abody)
@@ -476,11 +602,28 @@ def build_article(a, arts):
             if i >= 3 and depth == 0:
                 spot = i
                 break
+        # One "Also read" link further down: at least 3 blocks after the ad spot, so it never sits next to an ad.
+        if also is not None:
+            start = (spot or 2) + 3
+            depth, apos = 0, None
+            for i, part in enumerate(parts[:-1], 1):
+                depth += len(re.findall(r"<div\b", part)) - len(re.findall(r"</div>", part))
+                if i >= start and depth == 0 and i <= len(parts) - 2:
+                    apos = i
+                    break
+            if apos is not None:
+                parts.insert(apos, f'<aside class="alsoread"><span>Also read</span>'
+                                   f'<a href="{also["url"]}">{esc(also["title"])}</a></aside>')
+            else:
+                related.insert(0, also)
         if spot is not None:
             parts.insert(spot, ad("in_article", "ad-inline"))
+    elif also is not None:
+        related.insert(0, also)
+    rel = "".join(card(x, "sm", False) for x in related[:6])
     body_html = "".join(parts)
     tags = "".join(f'<li>{esc(t)}</li>' for t in a["tags"])
-    upd = (f' · Updated <time datetime="{a["updated"].date()}">{fdate(a["updated"])}</time>' if a["updated"] else "")
+    upd = (f' · Updated <time datetime="{iso(a["updated"])}">{fdate(a["updated"])}</time>' if a["updated"] else "")
     sample = ('<div class="notice"><b>Sample article.</b> This story shows the layout. Check every fact, '
               'rewrite it in your own words, or delete it before you publish the site.</div>') if a["sample"] else ""
     share_u = esc(url)
@@ -491,7 +634,7 @@ def build_article(a, arts):
         if a["image_source"]:
             cr = f'<a href="{esc(a["image_source"])}" target="_blank" rel="noopener">{cr}</a>'
         credit = f'<figcaption class="credit">{cr}</figcaption>'
-    hero = (f'<figure class="ahero">{thumb(a, "ahero-img")}{credit}</figure>')
+    hero = (f'<figure class="ahero">{thumb(a, "ahero-img", size="hero", eager=True)}{credit}</figure>')
     body = f'''<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/category/{c["slug"]}.html">{esc(c["name"])}</a></nav>
 <div class="cols">
 <article class="maincol story">
@@ -501,7 +644,7 @@ def build_article(a, arts):
     <p class="dek">{esc(a["summary"])}</p>
     <div class="byline"><span class="avatar">{esc(a["author"][0])}</span>
       <div><b>By <a href="/about.html">{esc(a["author"])}</a></b><br>
-      <time datetime="{a["date"].date()}">{fdate(a["date"])}</time>{upd} · {a["minutes"]} min read</div>
+      <time datetime="{iso(a["date"])}">{fdate(a["date"])}</time>{upd} · {a["minutes"]} min read</div>
       <div class="share">
         <a href="https://wa.me/?text={share_t}%20{share_u}" target="_blank" rel="noopener" aria-label="Share on WhatsApp">WhatsApp</a>
         <a href="https://twitter.com/intent/tweet?url={share_u}&text={share_t}" target="_blank" rel="noopener" aria-label="Share on X">X</a>
@@ -517,13 +660,14 @@ def build_article(a, arts):
   <div class="authorbox"><span class="avatar lg">{esc(a["author"][0])}</span><div><b>{esc(a["author"])}</b>
     <p>Writes for {esc(SITE["name"])}. Spotted an error? <a href="/contact.html">Tell us</a> and we will correct it.</p></div></div>
   {ad("after_article", "ad-leader")}
-  <section class="related"><div class="sh"><h2>Read next</h2></div><div class="grid3">{rel}</div></section>
+  <section class="related"><div class="sh"><h2>Read next</h2><a class="more" href="/category/{c["slug"]}.html">More {esc(c["name"])} →</a></div><div class="grid3">{rel}</div></section>
 </article>
 {sidebar(arts, a["slug"])}
 </div>'''
-    ld = {"@context": "https://schema.org", "@type": "NewsArticle", "headline": a["title"],
-          "description": a["summary"], "datePublished": a["date"].isoformat(),
-          "dateModified": (a["updated"] or a["date"]).isoformat(), "mainEntityOfPage": url,
+    ld = {"@context": "https://schema.org", "@type": "NewsArticle", "headline": a["title"][:110],
+          "description": a["summary"], "datePublished": iso(a["date"]),
+          "dateModified": iso(a["updated"] or a["date"]), "mainEntityOfPage": url,
+          "inLanguage": SITE["language"], "isAccessibleForFree": True, "wordCount": a["words"],
           "author": {"@type": "Organization", "name": a["author"], "url": BASE + "/about.html"},
           "publisher": {"@type": "Organization", "name": SITE["name"],
                         "logo": {"@type": "ImageObject", "url": BASE + "/static/logo.png"}},
@@ -534,11 +678,15 @@ def build_article(a, arts):
         {"@type": "ListItem", "position": 1, "name": "Home", "item": BASE + "/"},
         {"@type": "ListItem", "position": 2, "name": c["name"], "item": f"{BASE}/category/{c['slug']}.html"},
         {"@type": "ListItem", "position": 3, "name": a["title"], "item": url}]}
-    head = (f'<meta property="article:published_time" content="{a["date"].isoformat()}">'
+    head = (f'<meta property="article:published_time" content="{iso(a["date"])}">'
+            f'<meta property="article:modified_time" content="{iso(a["updated"] or a["date"])}">'
+            f'<meta property="article:section" content="{esc(c["name"])}">'
+            + "".join(f'<meta property="article:tag" content="{esc(t)}">' for t in a["tags"]) +
             f'<script type="application/ld+json">{json.dumps(ld)}</script>'
             f'<script type="application/ld+json">{json.dumps(crumbs)}</script>')
     return page(a["title"], body, desc=a["meta_description"] or a["summary"], path=a["url"], active=a["category"],
-                og_type="article", image=a["image"], extra_head=head, seo_title=a["seo_title"])
+                og_type="article", image=a["image"], extra_head=head, seo_title=a["seo_title"],
+                image_alt=a["image_alt"])
 
 
 def build_static_pages(arts):
@@ -572,13 +720,21 @@ def build_sitemap(arts):
     urls = [(BASE + "/", datetime.now(), "hourly", "1.0")]
     urls += [(f"{BASE}/category/{c['slug']}.html", datetime.now(), "daily", "0.8") for c in SITE["categories"]]
     urls += [(f"{BASE}/column/{k}.html", datetime.now(), "daily", "0.7") for k in COLS]
-    urls += [(BASE + a["url"], a["updated"] or a["date"], "weekly", "0.7") for a in arts]
+    imgs = {}
+    for a in arts:
+        u = BASE + a["url"]
+        urls.append((u, a["updated"] or a["date"], "weekly", "0.7"))
+        if a["image"]:
+            imgs[u] = a["image"] if a["image"].startswith("http") else BASE + a["image"]
     for p in ("about", "contact", "editorial-policy", "privacy-policy", "terms", "disclaimer"):
         urls.append((f"{BASE}/{p}.html", datetime.now(), "yearly", "0.3"))
     body = "".join(f"<url><loc>{esc(u)}</loc><lastmod>{d.date()}</lastmod><changefreq>{f}</changefreq>"
-                   f"<priority>{p}</priority></url>\n" for u, d, f, p in urls)
+                   f"<priority>{p}</priority>"
+                   + (f"<image:image><image:loc>{esc(imgs[u])}</image:loc></image:image>" if u in imgs else "")
+                   + "</url>\n" for u, d, f, p in urls)
     return ('<?xml version="1.0" encoding="UTF-8"?>\n'
-            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + body + "</urlset>\n")
+            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
+            'xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n' + body + "</urlset>\n")
 
 
 def build_news_sitemap(arts):
@@ -587,7 +743,7 @@ def build_news_sitemap(arts):
     recent = [a for a in arts if (now - a["date"]).days <= 2]
     body = "".join(
         f'<url><loc>{esc(BASE + a["url"])}</loc><news:news><news:publication><news:name>{esc(SITE["name"])}</news:name>'
-        f'<news:language>en</news:language></news:publication><news:publication_date>{a["date"].date()}</news:publication_date>'
+        f'<news:language>en</news:language></news:publication><news:publication_date>{iso(a["date"])}</news:publication_date>'
         f'<news:title>{esc(a["title"])}</news:title></news:news></url>\n' for a in recent)
     return ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
             'xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">\n' + body + "</urlset>\n")
@@ -596,10 +752,12 @@ def build_news_sitemap(arts):
 def build_rss(arts):
     items = "".join(
         f"<item><title>{esc(a['title'])}</title><link>{BASE + a['url']}</link><guid>{BASE + a['url']}</guid>"
-        f"<pubDate>{format_datetime(a['date'].replace(tzinfo=timezone.utc))}</pubDate>"
-        f"<category>{esc(CATS[a['category']]['name'])}</category><description>{esc(a['summary'])}</description></item>\n"
+        f"<pubDate>{format_datetime(a['date'].replace(tzinfo=IST))}</pubDate>"
+        f"<category>{esc(CATS[a['category']]['name'])}</category><description>{esc(a['summary'])}</description>"
+        + (f'<media:content url="{esc(a["image"] if a["image"].startswith("http") else BASE + a["image"])}" medium="image"/>'
+           if a["image"] else "") + "</item>\n"
         for a in arts[:30])
-    return (f'<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>{esc(SITE["name"])}</title>'
+    return (f'<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/"><channel><title>{esc(SITE["name"])}</title>'
             f'<link>{BASE}/</link><description>{esc(SITE["tagline"])}</description><language>{SITE["language"]}</language>\n'
             f'{items}</channel></rss>\n')
 
@@ -626,9 +784,11 @@ def main():
     shutil.copytree(os.path.join(ROOT, "static"), os.path.join(OUT, "static"))
     write("index.html", build_home(arts))
     for c in SITE["categories"]:
-        write(f"category/{c['slug']}.html", build_category(c, arts))
+        for path, text in build_category(c, arts).items():
+            write(path.lstrip("/"), text)
     for col in COLS.values():
-        write(f"column/{col['slug']}.html", build_column(col, arts))
+        for path, text in build_column(col, arts).items():
+            write(path.lstrip("/"), text)
     for a in arts:
         write(f"articles/{a['slug']}.html", build_article(a, arts))
     for fn, text in build_static_pages(arts).items():

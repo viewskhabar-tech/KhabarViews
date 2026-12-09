@@ -2,8 +2,17 @@
 (function(){
   var td=document.querySelector(".today");
   if(td)try{td.textContent=new Date().toLocaleDateString("en-IN",{weekday:"long",day:"2-digit",month:"long",year:"numeric",timeZone:"Asia/Kolkata"})}catch(e){}
-  var b=document.querySelector(".menu"),l=document.getElementById("navlist");
-  if(b&&l)b.addEventListener("click",function(){var o=l.classList.toggle("open");b.setAttribute("aria-expanded",o)});
+  // Section bar scrolls sideways on phones: bring the current section into view.
+  var l=document.getElementById("navlist"),on=l&&l.querySelector("a.on");
+  if(on&&l.scrollWidth>l.clientWidth)l.scrollLeft=on.parentNode.offsetLeft-16;
+  // "2 hours ago" for stories from the last day (the pages are built ahead of time, so this runs in the browser).
+  var now=Date.now();
+  document.querySelectorAll("time[data-ago]").forEach(function(el){
+    var t=Date.parse(el.getAttribute("datetime"));if(!t)return;
+    var m=Math.floor((now-t)/60000);if(m<0||m>=1440)return;
+    el.textContent=m<60?(m<2?"Just now":m+" min ago"):Math.floor(m/60)+(m<120?" hour ago":" hours ago");
+    el.classList.add("fresh");el.title=new Date(t).toLocaleString("en-IN",{timeZone:"Asia/Kolkata"});
+  });
   var t=document.querySelector(".theme");
   if(t)t.addEventListener("click",function(){var d=document.documentElement.classList.toggle("dark");try{localStorage.theme=d?"dark":"light"}catch(e){}});
   document.querySelectorAll(".copy").forEach(function(c){c.addEventListener("click",function(){
