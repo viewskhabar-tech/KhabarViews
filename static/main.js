@@ -13,6 +13,14 @@
     el.textContent=m<60?(m<2?"Just now":m+" min ago"):Math.floor(m/60)+(m<120?" hour ago":" hours ago");
     el.classList.add("fresh");el.title=new Date(t).toLocaleString("en-IN",{timeZone:"Asia/Kolkata"});
   });
+  // Comedy: a WhatsApp share link on every joke, ticker line and punchline (p.punch), so one line can travel on its own.
+  var su=location.href.split("#")[0];
+  document.querySelectorAll(".prose ol.jokes li,.prose .breaking p,.prose p.punch").forEach(function(el){
+    var txt=el.textContent.replace(/\s+/g," ").trim();if(!txt)return;
+    var a=document.createElement("a");a.className="jshare";a.target="_blank";a.rel="noopener";
+    a.href="https://wa.me/?text="+encodeURIComponent(txt+"\n\n😂 KhabarViews: "+su);a.textContent="📤 WhatsApp";
+    a.setAttribute("aria-label","Share this line on WhatsApp");el.appendChild(a);
+  });
   var t=document.querySelector(".theme");
   if(t)t.addEventListener("click",function(){var d=document.documentElement.classList.toggle("dark");try{localStorage.theme=d?"dark":"light"}catch(e){}});
   document.querySelectorAll(".copy").forEach(function(c){c.addEventListener("click",function(){

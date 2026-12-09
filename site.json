@@ -86,7 +86,72 @@
       "name": "Bollywood Gupshup",
       "category": "entertainment",
       "tagline": "Chatpati Bollywood baatein, pakki khabar ke saath.",
-      "desc": "Our daily chatpata column on Bollywood: star buzz, film announcements, re-releases, court cases and awards nights, in Hinglish. Every item is based on publicly reported news with sources linked; we don't run unverified rumours."
+      "desc": "Our daily chatpata column on Bollywood: star buzz, film announcements, re-releases, court cases and awards nights, in Hinglish. Every item is based on publicly reported news with sources linked; we don't run unverified rumours.",
+      "more": "Saari gupshup →"
+    },
+    {
+      "slug": "pammi-aunty",
+      "name": "Dear Pammi Aunty",
+      "category": "comedy",
+      "day": "Som",
+      "tagline": "Aapke sawaal, Pammi Aunty ke bilkul galat par bilkul sahi jawab.",
+      "desc": "Shanti Kunj ki B-201 wali Pammi Aunty har Monday is hafte ki khabron se pareshan logon ke sawaalon ka jawab deti hain. Salah absurd hoti hai, par galat kabhi nahi lagti. Kaalpanik kirdaar, asli khabrein.",
+      "more": "Saare episodes →"
+    },
+    {
+      "slug": "parivaar-group",
+      "name": "Sharma Parivaar Group",
+      "category": "comedy",
+      "day": "Mangal",
+      "tagline": "Ek family WhatsApp group. Ek hafte ki khabar. 47 unread.",
+      "desc": "Har Tuesday, Sharma parivaar ke WhatsApp group ki poori chat: Papa ke forwards, Mummy ke voice notes, Fufa ji ki naraazgi aur Chintu ka 'seen'. Is hafte ki asli khabar pe. Kaalpanik parivaar.",
+      "more": "Saare episodes →"
+    },
+    {
+      "slug": "breaking-ticker",
+      "name": "KhabarViews Breaking",
+      "category": "comedy",
+      "day": "Budh",
+      "tagline": "Asli khabar. Naqli ticker. Poora mohalla live.",
+      "desc": "Har Wednesday, hafte ki 10-12 asli khabrein, ek fake breaking news ticker pe, aur unpe hamare mohalle ka reaction. Satire: khabrein asli hain, reactions kaalpanik.",
+      "more": "Saare episodes →"
+    },
+    {
+      "slug": "raju-ki-tapri",
+      "name": "Raju Bhaiya ki Tapri",
+      "category": "comedy",
+      "day": "Guru",
+      "tagline": "₹15 ki cutting, free ka gyaan.",
+      "desc": "Har Thursday, Shanti Kunj ke gate wale chaiwale Raju Bhaiya hafte ki khabron pe ek-ek line ka gyaan dete hain. Har line chai jitni kadak. Kaalpanik kirdaar.",
+      "more": "Saare episodes →"
+    },
+    {
+      "slug": "daftar-diaries",
+      "name": "Daftar Diaries",
+      "category": "comedy",
+      "day": "Shukra",
+      "tagline": "Office ki zindagi, circular se LinkedIn tak.",
+      "desc": "Har Friday office life ka satire: HR circulars, leave applications, LinkedIn thought-leaders aur Monday ki meetings, is hafte ki khabron ke saath. Saari companies aur log kaalpanik.",
+      "more": "Saare episodes →"
+    },
+    {
+      "slug": "society-group",
+      "name": "Shanti Kunj Society Group",
+      "category": "comedy",
+      "day": "Shani",
+      "tagline": "Wing B ka WhatsApp group. Notice, chanda aur drama.",
+      "desc": "Har Saturday Shanti Kunj CHS, Wing B ke WhatsApp group ki chat: Secretary Uncle ke notice, ₹200 ka chanda, lift ka jhagda aur is hafte ki khabar. Kaalpanik society, asli bylaws.",
+      "more": "Saare episodes →"
+    },
+    {
+      "slug": "chintu-samjhaata-hai",
+      "name": "Chintu Samjhaata Hai",
+      "category": "comedy",
+      "day": "Ravi",
+      "tagline": "Gen Z beta, Boomer Papa, hafte ki sabse badi khabar.",
+      "desc": "Har Sunday 22 saal ka Chintu Papa ko hafte ki sabse badi khabar samjhaata hai. Papa samajh jaate hain. Galat cheez. Kaalpanik kirdaar, asli khabar, aur ek asli explainer ka link.",
+      "more": "Saare episodes →"
     }
-  ]
+  ],
+  "comedy_cast_url": "/articles/shanti-kunj-comedy-cast-meet-the-characters.html"
 }
