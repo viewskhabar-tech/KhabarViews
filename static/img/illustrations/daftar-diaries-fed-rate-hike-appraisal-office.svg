@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900"><rect width="1600" height="900" fill="#f4efe6"/>
+<rect x="0" y="0" width="1600" height="110" fill="#1d3557"/>
+<text x="800" y="75" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="700" fill="#fff" text-anchor="middle">Daftar Diaries</text>
+<rect x="120" y="170" width="760" height="620" rx="18" fill="#c8a165" stroke="#7a5a2b" stroke-width="10"/>
+<rect x="170" y="215" width="660" height="330" fill="#fff" transform="rotate(-2 500 380)"/>
+<circle cx="500" cy="222" r="14" fill="#e63946"/>
+<text x="500" y="295" font-family="Arial, Helvetica, sans-serif" font-size="50" font-weight="700" fill="#1d3557" text-anchor="middle" transform="rotate(-2 500 380)">HR Circular</text>
+<text x="500" y="375" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#222" text-anchor="middle" transform="rotate(-2 500 380)">Appraisal 2026:</text>
+<text x="500" y="440" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="700" fill="#e63946" text-anchor="middle" transform="rotate(-2 500 380)">"data-dependent"</text>
+<rect x="420" y="585" width="390" height="170" fill="#ffe066" transform="rotate(4 615 670)"/>
+<text x="615" y="655" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#222" text-anchor="middle" transform="rotate(4 615 670)">Data:</text>
+<text x="615" y="710" font-family="Arial, Helvetica, sans-serif" font-size="36" font-weight="700" fill="#222" text-anchor="middle" transform="rotate(4 615 670)">paise nahi hain</text>
+<!-- Gupta ji -->
+<rect x="1060" y="560" width="300" height="340" rx="60" fill="#457b9d"/>
+<polygon points="1210,570 1190,700 1210,760 1230,700" fill="#e63946"/>
+<circle cx="1210" cy="440" r="120" fill="#f1c27d"/>
+<path d="M1095 410 Q1210 290 1325 410 Q1300 340 1210 330 Q1120 340 1095 410Z" fill="#333"/>
+<circle cx="1170" cy="440" r="11" fill="#222"/><circle cx="1250" cy="440" r="11" fill="#222"/>
+<path d="M1160 495 Q1210 475 1260 495" stroke="#333" stroke-width="16" fill="none" stroke-linecap="round"/>
+<path d="M1180 525 Q1210 515 1240 525" stroke="#7a3b2e" stroke-width="6" fill="none"/>
+<rect x="1330" y="600" width="110" height="190" rx="14" fill="#222"/>
+<rect x="1342" y="615" width="86" height="150" fill="#fff"/>
+<polyline points="1348,740 1365,700 1380,720 1398,660 1412,690 1424,640" stroke="#2a9d8f" stroke-width="6" fill="none"/>
+<polyline points="1348,650 1370,690 1390,680 1424,750" stroke="#e63946" stroke-width="6" fill="none"/>
+<rect x="960" y="150" width="520" height="140" rx="30" fill="#fff" stroke="#222" stroke-width="5"/>
+<polygon points="1140,288 1180,288 1180,330" fill="#fff" stroke="#222" stroke-width="5"/>
+<text x="1220" y="240" font-family="Arial, Helvetica, sans-serif" font-size="52" font-weight="700" fill="#222" text-anchor="middle">Data kya kehta hai?</text>
+<text x="1210" y="880" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700" fill="#fff" text-anchor="middle">Gupta ji</text>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900"><rect width="1600" height="900" fill="#fde8c8"/>
+<rect y="640" width="1600" height="260" fill="#d9c49a"/>
+<text x="800" y="110" font-family="Arial, Helvetica, sans-serif" font-size="64" font-weight="700" fill="#5a2d0c" text-anchor="middle">Heritage PPP: what changes for visitors</text>
+<rect x="330" y="360" width="940" height="290" fill="#c9764a"/>
+<ellipse cx="800" cy="330" rx="180" ry="140" fill="#e3a06f"/>
+<rect x="785" y="150" width="30" height="60" fill="#c9764a"/>
+<rect x="370" y="250" width="50" height="110" fill="#c9764a"/><rect x="1180" y="250" width="50" height="110" fill="#c9764a"/>
+<ellipse cx="395" cy="250" rx="45" ry="35" fill="#e3a06f"/><ellipse cx="1205" cy="250" rx="45" ry="35" fill="#e3a06f"/>
+<path d="M720 650 v-150 q80 -110 160 0 v150z" fill="#6e3518"/>
+<path d="M450 650 v-110 q55 -80 110 0 v110z" fill="#6e3518"/><path d="M1040 650 v-110 q55 -80 110 0 v110z" fill="#6e3518"/>
+<rect x="90" y="560" width="260" height="200" fill="#2a9d8f"/><rect x="90" y="530" width="260" height="40" fill="#264653"/>
+<text x="220" y="558" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#fff" text-anchor="middle">TICKETS</text>
+<rect x="130" y="600" width="180" height="80" fill="#fff"/>
+<rect x="1290" y="560" width="200" height="200" fill="#f4a261"/><text x="1390" y="600" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#5a2d0c" text-anchor="middle">CAFE</text>
+<circle cx="1390" cy="680" r="40" fill="#fff"/>
+<rect x="330" y="740" width="940" height="110" rx="16" fill="#264653"/>
+<text x="800" y="812" font-family="Arial, Helvetica, sans-serif" font-size="50" font-weight="700" fill="#fff" text-anchor="middle">144 → 500 ticketed monuments</text>
+<rect x="1219" y="660" width="22" height="80" fill="#555"/><rect x="1180" y="600" width="100" height="60" rx="8" fill="#e9c46a"/><text x="1230" y="642" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="700" fill="#222" text-anchor="middle">i</text>
+</svg>
