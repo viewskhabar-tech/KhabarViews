@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="'Trebuchet MS', Arial, sans-serif"><rect width="1600" height="900" fill="#fff7ed"/>
+<text x="800" y="100" font-size="64" text-anchor="middle" fill="#7c2d12" font-weight="bold">2027 release calendar reshuffle</text>
+<rect x="150" y="160" width="1300" height="680" rx="22" fill="#fff" stroke="#7c2d12" stroke-width="6"/>
+<rect x="150" y="160" width="1300" height="100" rx="22" fill="#ea580c"/><rect x="150" y="230" width="1300" height="30" fill="#ea580c"/>
+<text x="800" y="230" font-size="58" text-anchor="middle" fill="#fff" font-weight="bold">2027</text>
+<rect x="200" y="300" width="560" height="500" rx="14" fill="#ffedd5"/><rect x="840" y="300" width="560" height="500" rx="14" fill="#ffedd5"/>
+<text x="480" y="370" font-size="50" text-anchor="middle" fill="#7c2d12" font-weight="bold">APRIL</text><text x="1120" y="370" font-size="50" text-anchor="middle" fill="#7c2d12" font-weight="bold">MAY</text>
+<rect x="400" y="430" width="160" height="160" rx="12" fill="#16a34a"/><text x="480" y="540" font-size="96" text-anchor="middle" fill="#fff" font-weight="bold">9</text>
+<rect x="1040" y="430" width="160" height="160" rx="12" fill="#fff" stroke="#ea580c" stroke-width="5"/><text x="1120" y="540" font-size="96" text-anchor="middle" fill="#ea580c" font-weight="bold">14</text>
+<path d="M1030 680 C900 760 700 760 590 640" stroke="#16a34a" stroke-width="14" fill="none"/><path d="M560 610 L630 620 L595 680 Z" fill="#16a34a"/>
+<g transform="translate(250 620) rotate(-8)"><rect width="150" height="110" rx="8" fill="#1f2937"/><rect width="150" height="34" fill="#f8fafc"/><g fill="#1f2937"><rect x="10" y="0" width="22" height="34"/><rect x="55" y="0" width="22" height="34"/><rect x="100" y="0" width="22" height="34"/></g></g>
+<g transform="translate(1260 640)"><circle cx="60" cy="60" r="60" fill="#334155"/><g fill="#cbd5e1"><circle cx="60" cy="25" r="14"/><circle cx="95" cy="60" r="14"/><circle cx="60" cy="95" r="14"/><circle cx="25" cy="60" r="14"/></g></g>
+</svg>

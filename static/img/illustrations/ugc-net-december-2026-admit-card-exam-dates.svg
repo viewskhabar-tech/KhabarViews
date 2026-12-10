@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="'Trebuchet MS', Arial, sans-serif"><rect width="1600" height="900" fill="#eef2ff"/>
+<text x="800" y="105" font-size="66" text-anchor="middle" fill="#1e1b4b" font-weight="bold">UGC NET admit card is out</text>
+<g transform="rotate(-4 430 500)"><rect x="170" y="200" width="520" height="600" rx="20" fill="#fff" stroke="#3730a3" stroke-width="5"/>
+<rect x="170" y="200" width="520" height="90" rx="20" fill="#3730a3"/><rect x="170" y="260" width="520" height="30" fill="#3730a3"/>
+<text x="430" y="262" font-size="40" text-anchor="middle" fill="#fff" font-weight="bold">ADMIT CARD</text>
+<rect x="210" y="330" width="150" height="180" fill="#e0e7ff" stroke="#6366f1" stroke-width="3"/><circle cx="285" cy="395" r="38" fill="#a5b4fc"/><path d="M225 505 Q285 430 345 505 Z" fill="#a5b4fc"/>
+<g fill="#c7d2fe"><rect x="390" y="340" width="260" height="22" rx="8"/><rect x="390" y="390" width="210" height="22" rx="8"/><rect x="390" y="440" width="240" height="22" rx="8"/><rect x="210" y="560" width="440" height="22" rx="8"/><rect x="210" y="610" width="380" height="22" rx="8"/></g>
+<g fill="#1e1b4b"><rect x="520" y="660" width="20" height="20"/><rect x="550" y="660" width="20" height="20"/><rect x="600" y="660" width="20" height="20"/><rect x="520" y="690" width="20" height="20"/><rect x="580" y="690" width="20" height="20"/><rect x="620" y="720" width="20" height="20"/><rect x="540" y="740" width="20" height="20"/><rect x="600" y="750" width="20" height="20"/></g></g>
+<rect x="820" y="220" width="620" height="400" rx="18" fill="#1e293b"/><rect x="845" y="245" width="570" height="350" fill="#f8fafc"/>
+<text x="870" y="300" font-size="30" fill="#1e1b4b" font-weight="bold">Q.1 Which of the following...</text>
+<g font-size="28" fill="#334155"><circle cx="890" cy="360" r="14" fill="none" stroke="#334155" stroke-width="3"/><text x="920" y="370">Option A</text>
+<circle cx="890" cy="420" r="14" fill="#16a34a"/><text x="920" y="430">Option B</text>
+<circle cx="890" cy="480" r="14" fill="none" stroke="#334155" stroke-width="3"/><text x="920" y="490">Option C</text>
+<circle cx="890" cy="540" r="14" fill="none" stroke="#334155" stroke-width="3"/><text x="920" y="550">Option D</text></g>
+<rect x="1060" y="620" width="140" height="60" fill="#334155"/><rect x="980" y="680" width="300" height="20" rx="8" fill="#334155"/>
+<rect x="850" y="730" width="560" height="110" rx="16" fill="#fde68a" stroke="#b45309" stroke-width="4"/>
+<text x="1130" y="800" font-size="44" text-anchor="middle" fill="#78350f" font-weight="bold">14 to 21 December</text>
+</svg>

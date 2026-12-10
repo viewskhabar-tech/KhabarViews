@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="'Trebuchet MS', Arial, sans-serif"><rect width="1600" height="900" fill="#1e3a8a"/>
+<rect x="0" y="560" width="1600" height="340" fill="#0369a1"/><line x1="0" y1="560" x2="1600" y2="560" stroke="#fff" stroke-width="6"/><line x1="800" y1="560" x2="800" y2="900" stroke="#fff" stroke-width="4"/>
+<text x="800" y="105" font-size="64" text-anchor="middle" fill="#fff" font-weight="bold">Hockey India League auction</text>
+<g stroke-linecap="round"><line x1="250" y1="250" x2="560" y2="700" stroke="#facc15" stroke-width="26"/><path d="M560 700 Q600 770 520 770" stroke="#facc15" stroke-width="26" fill="none"/>
+<line x1="760" y1="250" x2="450" y2="700" stroke="#f8fafc" stroke-width="26"/><path d="M450 700 Q410 770 490 770" stroke="#f8fafc" stroke-width="26" fill="none"/></g>
+<circle cx="505" cy="820" r="30" fill="#fff"/>
+<rect x="960" y="200" width="460" height="300" rx="20" fill="#0f172a" stroke="#facc15" stroke-width="6"/>
+<text x="1190" y="280" font-size="40" text-anchor="middle" fill="#facc15" font-weight="bold">SOLD</text>
+<text x="1190" y="410" font-size="110" text-anchor="middle" fill="#fff" font-weight="bold">₹58 L</text>
+<g transform="translate(1080 580)"><ellipse cx="110" cy="90" rx="110" ry="90" fill="#f8fafc" stroke="#0f172a" stroke-width="6"/><text x="110" y="120" font-size="64" text-anchor="middle" fill="#1e3a8a" font-weight="bold">HIL</text><rect x="95" y="175" width="30" height="120" fill="#a16207"/></g>
+</svg>
