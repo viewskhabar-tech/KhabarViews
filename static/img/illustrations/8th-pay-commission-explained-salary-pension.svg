@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="DejaVu Sans, Arial, sans-serif"><rect width="1600" height="900" fill="#eff6ff"/><rect width="1600" height="150" fill="#1e3a8a"/>
+<text x="800" y="98" font-size="58" text-anchor="middle" fill="#fff" font-weight="bold">8th Pay Commission, explained</text>
+<rect x="110" y="220" width="560" height="560" rx="18" fill="#fff" stroke="#1e3a8a" stroke-width="6"/>
+<rect x="110" y="220" width="560" height="90" rx="18" fill="#bfdbfe"/><text x="390" y="280" font-size="40" text-anchor="middle" fill="#1e3a8a" font-weight="bold">SALARY SLIP</text>
+<text x="150" y="390" font-size="36" fill="#1f2937">Basic pay</text><text x="630" y="390" font-size="36" text-anchor="end" fill="#1f2937" font-weight="bold">₹18,000</text>
+<text x="150" y="470" font-size="36" fill="#1f2937">DA</text><text x="630" y="470" font-size="36" text-anchor="end" fill="#15803d" font-weight="bold">63%</text>
+<text x="150" y="550" font-size="36" fill="#1f2937">7th CPC factor</text><text x="630" y="550" font-size="36" text-anchor="end" fill="#1f2937" font-weight="bold">2.57</text>
+<line x1="150" y1="600" x2="630" y2="600" stroke="#94a3b8" stroke-width="4" stroke-dasharray="12 10"/>
+<text x="150" y="680" font-size="36" fill="#1f2937">8th CPC factor</text><text x="630" y="680" font-size="44" text-anchor="end" fill="#dc2626" font-weight="bold">?</text>
+<text x="790" y="540" font-size="140" text-anchor="middle" fill="#1e3a8a" font-weight="bold">×</text>
+<g transform="translate(1110 470)"><circle r="190" fill="#fff" stroke="#1e3a8a" stroke-width="10"/>
+<path d="M-150 0 A150 150 0 0 1 150 0" stroke="#93c5fd" stroke-width="34" fill="none"/>
+<path d="M-150 0 A150 150 0 0 1 -45 -143" stroke="#22c55e" stroke-width="34" fill="none"/>
+<line x1="0" y1="0" x2="60" y2="-120" stroke="#dc2626" stroke-width="12" stroke-linecap="round"/><circle r="18" fill="#1e3a8a"/>
+<text x="0" y="80" font-size="40" text-anchor="middle" fill="#1e3a8a" font-weight="bold">Fitment factor</text><text x="0" y="140" font-size="60" text-anchor="middle" fill="#dc2626" font-weight="bold">?</text></g>
+<g transform="translate(1340 160)"><rect x="0" y="0" width="230" height="200" rx="14" fill="#fff" stroke="#b91c1c" stroke-width="6"/><rect width="230" height="50" rx="14" fill="#b91c1c"/>
+<text x="115" y="36" font-size="26" text-anchor="middle" fill="#fff" font-weight="bold">REPORT DUE</text><text x="115" y="115" font-size="34" text-anchor="middle" fill="#1f2937" font-weight="bold">about</text><text x="115" y="165" font-size="36" text-anchor="middle" fill="#b91c1c" font-weight="bold">May 2027</text></g>
+<text x="800" y="850" font-size="32" text-anchor="middle" fill="#1e3a8a">Salary, pension and DA: what is official and what is only an estimate</text></svg>
