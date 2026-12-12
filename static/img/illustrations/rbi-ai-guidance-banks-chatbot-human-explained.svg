@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="DejaVu Sans, Arial, sans-serif">
+<rect width="1600" height="900" fill="#e0f2fe"/>
+<text x="800" y="95" font-size="56" text-anchor="middle" fill="#0c4a6e" font-weight="bold">Your bank's chatbot: RBI's new AI guidance</text>
+<!-- phone -->
+<g transform="translate(160 150)">
+<rect width="460" height="700" rx="50" fill="#0f172a"/>
+<rect x="22" y="50" width="416" height="610" rx="14" fill="#fff"/>
+<rect x="22" y="50" width="416" height="80" fill="#1d4ed8"/>
+<text x="230" y="102" font-size="30" text-anchor="middle" fill="#fff" font-weight="bold">MyBank Help</text>
+<rect x="50" y="155" width="360" height="50" rx="25" fill="#fef3c7"/>
+<text x="230" y="189" font-size="22" text-anchor="middle" fill="#92400e" font-weight="bold">You are chatting with AI</text>
+<!-- robot -->
+<g transform="translate(60 240)"><rect x="0" y="10" width="70" height="60" rx="12" fill="#64748b"/><circle cx="22" cy="40" r="8" fill="#fff"/><circle cx="48" cy="40" r="8" fill="#fff"/><path d="M35 10 V-6" stroke="#64748b" stroke-width="5"/><circle cx="35" cy="-8" r="6" fill="#f43f5e"/></g>
+<rect x="145" y="240" width="265" height="110" rx="16" fill="#f1f5f9"/>
+<text x="160" y="285" font-size="22" fill="#0f172a">Hi! How can I</text><text x="160" y="320" font-size="22" fill="#0f172a">help you today?</text>
+<rect x="110" y="380" width="300" height="70" rx="16" fill="#dbeafe"/>
+<text x="130" y="425" font-size="22" fill="#0f172a">Why was my loan refused?</text>
+<rect x="60" y="560" width="340" height="70" rx="35" fill="#16a34a"/>
+<text x="230" y="605" font-size="28" text-anchor="middle" fill="#fff" font-weight="bold">Talk to a human</text>
+</g>
+<!-- document -->
+<g transform="translate(760 200)">
+<rect width="460" height="580" rx="10" fill="#fff" stroke="#0c4a6e" stroke-width="5"/>
+<rect width="460" height="110" fill="#0c4a6e"/>
+<text x="230" y="50" font-size="28" text-anchor="middle" fill="#fff" font-weight="bold">RBI guidance on</text>
+<text x="230" y="88" font-size="28" text-anchor="middle" fill="#fff" font-weight="bold">responsible AI</text>
+<text x="230" y="160" font-size="26" text-anchor="middle" fill="#0c4a6e">10 Dec 2026</text>
+<g font-size="26" fill="#0f172a">
+<text x="40" y="240">✓ Tell customers it's AI</text>
+<text x="40" y="300">✓ Human help on request</text>
+<text x="40" y="360">✓ Explain key decisions</text>
+<text x="40" y="420">✓ Complaints still count</text>
+<text x="40" y="480">✓ Kill-switch for AI agents</text>
+</g>
+<text x="230" y="545" font-size="22" text-anchor="middle" fill="#64748b" font-style="italic">Voluntary, for now</text>
+</g>
+<!-- rupee coin -->
+<g transform="translate(1390 640)"><circle r="130" fill="#f59e0b" stroke="#b45309" stroke-width="10"/><circle r="100" fill="none" stroke="#fde68a" stroke-width="6"/><text y="55" font-size="150" text-anchor="middle" fill="#7c2d12" font-weight="bold">₹</text></g>
+</svg>

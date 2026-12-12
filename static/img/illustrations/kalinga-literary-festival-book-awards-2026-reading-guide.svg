@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="DejaVu Sans, Arial, sans-serif">
+<rect width="1600" height="900" fill="#fdf6e3"/>
+<rect x="0" y="0" width="1600" height="150" fill="#7c2d12"/>
+<text x="800" y="100" font-size="64" text-anchor="middle" fill="#fef3c7" font-weight="bold">KLF Book Awards 2026</text>
+<!-- shelf -->
+<rect x="140" y="690" width="1100" height="34" fill="#78350f"/>
+<rect x="160" y="724" width="30" height="80" fill="#78350f"/><rect x="1190" y="724" width="30" height="80" fill="#78350f"/>
+<g>
+<rect x="180" y="300" width="220" height="390" fill="#1e3a8a"/><rect x="180" y="340" width="220" height="12" fill="#fbbf24"/><rect x="180" y="630" width="220" height="12" fill="#fbbf24"/>
+<text transform="translate(305 600) rotate(-90)" font-size="40" fill="#fef3c7" font-weight="bold">900+ pages</text>
+<rect x="410" y="380" width="80" height="310" fill="#b91c1c"/>
+<rect x="500" y="350" width="70" height="340" fill="#047857"/>
+<rect x="580" y="410" width="60" height="280" fill="#6d28d9"/>
+<rect x="650" y="370" width="85" height="320" fill="#0e7490"/>
+<rect x="745" y="430" width="55" height="260" fill="#be185d"/>
+<rect x="810" y="390" width="75" height="300" fill="#ca8a04"/>
+<rect x="895" y="420" width="65" height="270" fill="#334155"/>
+<rect x="970" y="360" width="80" height="330" fill="#9a3412"/>
+<rect x="1060" y="400" width="60" height="290" fill="#15803d"/>
+<rect x="1130" y="440" width="70" height="250" fill="#1d4ed8"/>
+<g stroke="#fff" stroke-width="4" opacity="0.7"><path d="M425 420 H475"/><path d="M515 390 H555"/><path d="M595 450 H625"/><path d="M665 410 H720"/><path d="M825 430 H870"/><path d="M985 400 H1035"/><path d="M1145 480 H1185"/></g>
+</g>
+<!-- trophy -->
+<g transform="translate(1330 420)">
+<path d="M0 0 H160 V60 Q160 160 80 170 Q0 160 0 60Z" fill="#f59e0b" stroke="#92400e" stroke-width="5"/>
+<path d="M0 30 Q-60 30 -50 90 Q-40 130 10 120" fill="none" stroke="#f59e0b" stroke-width="14"/>
+<path d="M160 30 Q220 30 210 90 Q200 130 150 120" fill="none" stroke="#f59e0b" stroke-width="14"/>
+<rect x="60" y="170" width="40" height="60" fill="#f59e0b"/><rect x="20" y="230" width="120" height="40" rx="6" fill="#92400e"/>
+<text x="80" y="95" font-size="44" text-anchor="middle" fill="#7c2d12" font-weight="bold">₹1L</text>
+</g>
+<!-- shawl -->
+<path d="M1260 740 Q1400 700 1540 740 L1520 800 Q1400 770 1280 800Z" fill="#dc2626"/>
+<path d="M1270 770 Q1400 735 1530 770" stroke="#fbbf24" stroke-width="8" fill="none"/>
+<text x="800" y="230" font-size="38" text-anchor="middle" fill="#7c2d12">12 winning books in English and Hindi</text>
+<text x="800" y="870" font-size="36" text-anchor="middle" fill="#7c2d12" font-weight="bold">Ceremony: 18 December, New Delhi</text>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="DejaVu Sans, Arial, sans-serif">
+<rect width="1600" height="900" fill="#ecfccb"/>
+<text x="800" y="100" font-size="58" text-anchor="middle" fill="#14532d" font-weight="bold">Fair play starts with the right age</text>
+<!-- track -->
+<rect y="600" width="1600" height="300" fill="#c2410c"/>
+<g stroke="#fff" stroke-width="8"><path d="M0 680 H1600"/><path d="M0 780 H1600"/><path d="M0 880 H1600"/></g>
+<rect x="440" y="600" width="14" height="300" fill="#fff"/>
+<!-- young sprinter (smaller) -->
+<g transform="translate(560 480)">
+<circle cx="60" cy="0" r="42" fill="#c68a5a"/><path d="M22 -12 Q60 -55 98 -12" fill="#1f2937"/>
+<rect x="25" y="45" width="70" height="110" rx="16" fill="#2563eb"/>
+<rect x="30" y="70" width="60" height="44" fill="#fff"/><text x="60" y="102" font-size="24" text-anchor="middle" fill="#111" font-weight="bold">U-18</text>
+<path d="M40 155 L20 230" stroke="#c68a5a" stroke-width="20" stroke-linecap="round"/><path d="M80 155 L100 230" stroke="#c68a5a" stroke-width="20" stroke-linecap="round"/>
+<path d="M25 60 L-10 130" stroke="#c68a5a" stroke-width="16" stroke-linecap="round"/><path d="M95 60 L130 130" stroke="#c68a5a" stroke-width="16" stroke-linecap="round"/>
+</g>
+<!-- older-looking runner (taller) -->
+<g transform="translate(820 330)">
+<circle cx="80" cy="0" r="52" fill="#b9784a"/><path d="M30 -10 Q80 -70 130 -10" fill="#4b5563"/>
+<path d="M45 20 Q80 60 115 20 Q110 50 80 55 Q50 50 45 20Z" fill="#374151"/>
+<rect x="30" y="60" width="100" height="190" rx="20" fill="#dc2626"/>
+<rect x="40" y="100" width="80" height="54" fill="#fff"/><text x="80" y="138" font-size="28" text-anchor="middle" fill="#111" font-weight="bold">U-18</text>
+<path d="M55 250 L40 380" stroke="#b9784a" stroke-width="26" stroke-linecap="round"/><path d="M105 250 L120 380" stroke="#b9784a" stroke-width="26" stroke-linecap="round"/>
+<path d="M30 80 L-15 190" stroke="#b9784a" stroke-width="20" stroke-linecap="round"/><path d="M130 80 L175 190" stroke="#b9784a" stroke-width="20" stroke-linecap="round"/>
+</g>
+<!-- referee with clipboard -->
+<g transform="translate(1180 360)">
+<circle cx="70" cy="0" r="46" fill="#e8b48a"/><rect x="25" y="50" width="90" height="160" rx="16" fill="#111827"/>
+<g fill="#fff"><rect x="25" y="70" width="90" height="16"/><rect x="25" y="110" width="90" height="16"/><rect x="25" y="150" width="90" height="16"/></g>
+<rect x="-110" y="50" width="160" height="200" rx="10" fill="#92400e"/><rect x="-98" y="70" width="136" height="168" fill="#fff"/>
+<text x="-30" y="115" font-size="28" text-anchor="middle" fill="#111" font-weight="bold">Age</text>
+<text x="-30" y="150" font-size="28" text-anchor="middle" fill="#111" font-weight="bold">check</text>
+<path d="M-80 185 l15 15 l30 -35" stroke="#16a34a" stroke-width="8" fill="none"/>
+<path d="M-75 220 H15" stroke="#9ca3af" stroke-width="6"/>
+</g>
+<text x="250" y="560" font-size="34" fill="#14532d" font-weight="bold" text-anchor="middle">START</text>
+</svg>
