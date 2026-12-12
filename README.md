@@ -12,7 +12,7 @@ A fast, ad-ready news and opinion website. No WordPress or database, and free to
 - `build.py`: turns all of the above into the finished site in `public/`.
 - `.github/workflows/pages.yml`: rebuilds and publishes the site on GitHub Pages every time you push.
 
-Sections: India, Views, World, Business, Tech, Sports, Entertainment and Explainers.
+Sections: India, Views, UPSC Current Affairs, World, Business, Tech, Sports, Entertainment, Comedy, Books and Explainers.
 
 ## Publish on GitHub Pages (one time)
 1. On GitHub, create a new **public** repository named `KhabarViews`. Leave it empty: don't add a README.
@@ -47,6 +47,14 @@ To preview on your computer, run `python3 build.py`, then `cd public && python3 
 The local preview works at the domain root, so for a local test set `url` in `site.json` to `http://localhost:8000`.
 
 **Before you go live:** the 8 starter stories are marked `sample: yes` and show a yellow notice. Rewrite them in your own words with your own sources, then remove the `sample: yes` line, or delete them. Replace the bracketed placeholder on the About page with your real bio.
+
+## UPSC Current Affairs (daily)
+- One story a day with `category: upsc`, slug `upsc-current-affairs-<d>-<month>-<yyyy>` (for example `upsc-current-affairs-10-december-2026`).
+- Layout: "Today at a glance", then one `<h2>` per item labelled by GS paper ("1. GS2 Polity: ..."), each with **What happened**, `<h3>Prelims facts</h3>` and `<h3>Mains angle</h3>`, sources linked; then practice prelims MCQs with answers, mains questions, and an essay/ethics thought.
+- Write everything in our own words from official releases (PIB, ministries, RBI, UN bodies) and news reports. Never copy coaching-institute notes.
+- Thumbnail: run `python3 tools/upsc_thumbnail.py 2026-12-10 "GS2|Polity|Short headline" "GS3|Economy|Short headline" ...` and paste the `image`, `image_alt` and `image_credit` lines it prints.
+- PDF: sections with `"pdf": true` in `site.json` get a free PDF of every story at `/pdf/<slug>.pdf` and a **Download PDF** button. `build.py` makes it with fpdf2 (the GitHub workflow installs it), so there is nothing extra to commit.
+- `"highlight": true` on a section makes its menu link stand out.
 
 ## Thumbnails (every story must have one)
 `build.py` stops with an error if a published story has no `image:`, no `image_alt:` or no `image_credit:`, or if a local image file is missing. That keeps homepage cards, section pages and social share previews (`og:image`) from ever showing a blank box.
