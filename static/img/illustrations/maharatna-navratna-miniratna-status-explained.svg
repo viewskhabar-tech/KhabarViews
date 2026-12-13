@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="DejaVu Sans, Arial, sans-serif">
+<rect width="1600" height="900" fill="#ecfeff"/>
+<text x="800" y="100" font-size="58" text-anchor="middle" fill="#164e63" font-weight="bold">The PSU "ratna" ladder, explained</text>
+<rect x="0" y="800" width="1600" height="100" fill="#cbd5e1"/>
+<!-- podium -->
+<rect x="200" y="560" width="380" height="240" fill="#a5f3fc" stroke="#0e7490" stroke-width="5"/>
+<rect x="600" y="440" width="380" height="360" fill="#67e8f9" stroke="#0e7490" stroke-width="5"/>
+<rect x="1000" y="320" width="380" height="480" fill="#22d3ee" stroke="#0e7490" stroke-width="5"/>
+<!-- gems -->
+<g stroke="#0f172a" stroke-width="4">
+<polygon points="390,600 430,640 390,700 350,640" fill="#a78bfa"/>
+<polygon points="790,480 840,530 790,600 740,530" fill="#34d399"/>
+<polygon points="1190,360 1250,420 1190,500 1130,420" fill="#f43f5e"/>
+</g>
+<text x="390" y="755" font-size="40" text-anchor="middle" fill="#0f172a" font-weight="bold">Miniratna</text>
+<text x="790" y="655" font-size="40" text-anchor="middle" fill="#0f172a" font-weight="bold">Navratna</text>
+<text x="790" y="705" font-size="28" text-anchor="middle" fill="#0f172a">up to ₹1,000 cr</text>
+<text x="1190" y="555" font-size="40" text-anchor="middle" fill="#0f172a" font-weight="bold">Maharatna</text>
+<text x="1190" y="605" font-size="28" text-anchor="middle" fill="#0f172a">up to ₹5,000 cr</text>
+<text x="390" y="790" font-size="24" text-anchor="middle" fill="#0f172a">up to ₹500 cr</text>
+<!-- train carriage climbing -->
+<g transform="translate(1040 200) rotate(-4)">
+<rect x="0" y="0" width="300" height="110" rx="18" fill="#1e3a8a"/>
+<rect x="20" y="20" width="60" height="45" rx="6" fill="#bfdbfe"/><rect x="100" y="20" width="60" height="45" rx="6" fill="#bfdbfe"/><rect x="180" y="20" width="60" height="45" rx="6" fill="#bfdbfe"/>
+<text x="150" y="100" font-size="30" text-anchor="middle" fill="#fde68a" font-weight="bold">IRFC</text>
+<circle cx="60" cy="118" r="20" fill="#111827"/><circle cx="240" cy="118" r="20" fill="#111827"/>
+</g>
+<!-- note -->
+<g transform="rotate(5 1460 180)"><rect x="1360" y="130" width="210" height="110" rx="8" fill="#fef08a" stroke="#ca8a04" stroke-width="3"/>
+<text x="1465" y="178" font-size="28" text-anchor="middle" fill="#111" font-weight="bold">Maharatna</text>
+<text x="1465" y="215" font-size="28" text-anchor="middle" fill="#111" font-weight="bold">No. 15</text></g>
+<text x="60" y="870" font-size="26" fill="#334155">Limits: single-project investment a board can approve without the government</text>
+</svg>

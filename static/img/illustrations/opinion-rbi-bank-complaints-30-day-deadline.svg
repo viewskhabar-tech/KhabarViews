@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="DejaVu Sans, Arial, sans-serif">
+<rect width="1600" height="900" fill="#f1f5f9"/>
+<text x="800" y="100" font-size="62" text-anchor="middle" fill="#0f172a" font-weight="bold">A deadline needs a cost</text>
+<!-- counter -->
+<rect x="0" y="620" width="1600" height="280" fill="#475569"/>
+<rect x="0" y="600" width="1600" height="30" fill="#334155"/>
+<rect x="120" y="520" width="360" height="80" rx="10" fill="#1e40af"/>
+<text x="300" y="573" font-size="36" text-anchor="middle" fill="#fff" font-weight="bold">Complaints</text>
+<!-- calendar -->
+<rect x="560" y="160" width="480" height="400" rx="16" fill="#fff" stroke="#0f172a" stroke-width="5"/>
+<rect x="560" y="160" width="480" height="80" rx="16" fill="#dc2626"/>
+<text x="800" y="215" font-size="38" text-anchor="middle" fill="#fff" font-weight="bold">Complaint clock</text>
+<g font-size="28" fill="#334155" text-anchor="middle">
+<text x="620" y="300">24</text><text x="700" y="300">25</text><text x="780" y="300">26</text><text x="860" y="300">27</text><text x="940" y="300">28</text>
+<text x="620" y="380">29</text><text x="780" y="380">31</text><text x="860" y="380">32</text><text x="940" y="380">33</text>
+<text x="620" y="460">34</text><text x="700" y="460">35</text><text x="780" y="460">36</text><text x="860" y="460">37</text><text x="940" y="460">38</text>
+</g>
+<text x="700" y="382" font-size="34" text-anchor="middle" fill="#dc2626" font-weight="bold">30</text>
+<ellipse cx="700" cy="370" rx="48" ry="36" fill="none" stroke="#dc2626" stroke-width="6"/>
+<text x="800" y="530" font-size="30" text-anchor="middle" fill="#dc2626" font-weight="bold">Day 30</text>
+<!-- customer -->
+<circle cx="1280" cy="330" r="70" fill="#c68642"/>
+<path d="M1210 315 Q1220 250 1280 255 Q1345 250 1350 315 Q1310 285 1280 290 Q1245 285 1210 315 Z" fill="#1f2937"/>
+<circle cx="1255" cy="335" r="7" fill="#111"/><circle cx="1305" cy="335" r="7" fill="#111"/>
+<path d="M1258 372 Q1280 362 1302 372" stroke="#111" stroke-width="5" fill="none"/>
+<path d="M1170 600 Q1170 420 1280 410 Q1390 420 1390 600 Z" fill="#16a34a"/>
+<g transform="rotate(-8 1150 470)"><rect x="1060" y="430" width="200" height="110" rx="8" fill="#fff" stroke="#0f172a" stroke-width="3"/>
+<text x="1160" y="475" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Ticket #1042</text>
+<text x="1160" y="510" font-size="20" text-anchor="middle" fill="#64748b">Status: pending</text></g>
+<!-- stopwatch + coin -->
+<circle cx="300" cy="320" r="110" fill="#fff" stroke="#0f172a" stroke-width="8"/>
+<rect x="280" y="185" width="40" height="30" fill="#0f172a"/>
+<path d="M300 320 L300 250 M300 320 L355 350" stroke="#dc2626" stroke-width="8" stroke-linecap="round"/>
+<circle cx="300" cy="760" r="90" fill="#facc15" stroke="#a16207" stroke-width="8"/>
+<text x="300" y="790" font-size="90" text-anchor="middle" fill="#a16207" font-weight="bold">₹</text>
+<text x="700" y="740" font-size="44" fill="#fff" font-weight="bold">₹ per day of delay?</text>
+<text x="700" y="800" font-size="28" fill="#e2e8f0">RBI draft: 30-day deadline, updates every 15 days</text>
+</svg>
