@@ -16,6 +16,11 @@ try:  # Optional: with Pillow installed, thumbnails are resized to small WebP fi
 except ImportError:  # Without it the site still builds and uses the original images.
     Image = None
 
+try:  # Optional: with fpdf2 installed, sections marked "pdf": true in site.json get a free PDF of every story.
+    from fpdf import FPDF
+except ImportError:  # Without it the site still builds; those stories just have no "Download PDF" button.
+    FPDF = None
+
 ROOT = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(ROOT, "public")
 SITE = json.load(open(os.path.join(ROOT, "site.json"), encoding="utf-8"))
@@ -309,7 +314,8 @@ def card(a, size="md", show_summary=True, eager=False):
 def nav(active=""):
     items = [f'<li><a href="/"{" class=on" if active == "home" else ""}>Home</a></li>']
     for c in SITE["categories"]:
-        on = " class=on" if active == c["slug"] else ""
+        cls = " ".join(x for x in ("on" if active == c["slug"] else "", "hl" if c.get("highlight") else "") if x)
+        on = f' class="{cls}"' if cls else ""
         items.append(f'<li><a href="/category/{c["slug"]}.html"{on}>{esc(c["name"])}</a></li>')
     return "\n".join(items)
 
@@ -659,6 +665,88 @@ def episode_nav(a, arts):
             f'{esc(col["name"])}</a> · Episode {i + 1}</p><div>{p}{n}</div></nav>')
 
 
+# ---------------------------------------------------------------- PDFs
+# Stories in a section with "pdf": true in site.json (UPSC Current Affairs) get a printable PDF at /pdf/<slug>.pdf.
+_FONT_DIRS = ["/usr/share/fonts/truetype/dejavu", "/usr/share/fonts/dejavu", "/usr/share/fonts/TTF",
+              os.path.join(ROOT, "static", "fonts")]
+
+
+def _pdf_font(pdf):
+    """Use DejaVu Sans (has the ₹ sign) when the system has it, else the built-in Helvetica."""
+    for d in _FONT_DIRS:
+        reg, bold = os.path.join(d, "DejaVuSans.ttf"), os.path.join(d, "DejaVuSans-Bold.ttf")
+        if os.path.isfile(reg) and os.path.isfile(bold):
+            ital, boldital = os.path.join(d, "DejaVuSans-Oblique.ttf"), os.path.join(d, "DejaVuSans-BoldOblique.ttf")
+            pdf.add_font("dv", "", reg)
+            pdf.add_font("dv", "B", bold)
+            pdf.add_font("dv", "I", ital if os.path.isfile(ital) else reg)
+            pdf.add_font("dv", "BI", boldital if os.path.isfile(boldital) else bold)
+            return "dv"
+    return None
+
+
+def _pdf_text(t, unicode_ok):
+    if unicode_ok:
+        return t
+    for a, b in (("₹", "Rs "), ("‘", "'"), ("’", "'"), ("“", '"'), ("”", '"'), ("–", "-"), ("—", "-"), ("…", "...")):
+        t = t.replace(a, b)
+    return t.encode("latin-1", "replace").decode("latin-1")
+
+
+def build_pdf(a):
+    """Render one story as a clean A4 PDF (title, date, source link, body). Returns bytes, or None."""
+    if FPDF is None:
+        return None
+    pdf = FPDF(format="A4")
+    pdf.set_margins(18, 16, 18)
+    pdf.set_auto_page_break(True, 18)
+    pdf.set_title(a["title"])
+    pdf.set_author(SITE["name"])
+    font = _pdf_font(pdf)
+    uni = font is not None
+    font = font or "helvetica"
+    url = f'{BASE}{a["url"]}'
+
+    def footer():
+        pdf.set_y(-13)
+        pdf.set_font(font, "", 8)
+        pdf.set_text_color(110, 110, 110)
+        pdf.cell(0, 6, _pdf_text(f'{SITE["name"]} · {url} · Page {pdf.page_no()}', uni), align="C")
+    pdf.footer = footer
+    pdf.add_page()
+    color = CATS[a["category"]].get("color", "#c8102e").lstrip("#")
+    r, g, b = (int(color[i:i + 2], 16) for i in (0, 2, 4))
+    pdf.set_font(font, "B", 10)
+    pdf.set_text_color(r, g, b)
+    pdf.cell(0, 6, _pdf_text(f'{SITE["name"].upper()} · {CATS[a["category"]]["name"].upper()}', uni),
+             new_x="LMARGIN", new_y="NEXT")
+    pdf.set_text_color(20, 20, 20)
+    pdf.set_font(font, "B", 17)
+    pdf.multi_cell(0, 8, _pdf_text(a["title"], uni), align="L", new_x="LMARGIN", new_y="NEXT")
+    pdf.ln(1)
+    pdf.set_font(font, "", 9)
+    pdf.set_text_color(90, 90, 90)
+    pdf.multi_cell(0, 5, _pdf_text(f'{fdate(a["date"])} · {a["author"]} · Read online: {url}', uni), align="L",
+                   new_x="LMARGIN", new_y="NEXT")
+    pdf.ln(2)
+    pdf.set_draw_color(r, g, b)
+    pdf.set_line_width(0.6)
+    pdf.line(pdf.l_margin, pdf.get_y(), pdf.w - pdf.r_margin, pdf.get_y())
+    pdf.ln(3)
+    pdf.set_text_color(20, 20, 20)
+    body = a["body"]
+    body = re.sub(r"</?(div|aside|section|figure|span)[^>]*>", "", body)
+    body = re.sub(r'\s(class|target|rel|id|style)="[^"]*"', "", body)
+    body = re.sub(r'href="/', f'href="{BASE}/', body)
+    body = f"<p><i>{esc(a['summary'])}</i></p>" + body
+    body += (f'<p><font size="9">Free study notes from {esc(SITE["name"])}. Latest edition: '
+             f'<a href="{BASE}/category/{a["category"]}.html">{BASE}/category/{a["category"]}.html</a>. '
+             f'Please share the link rather than re-uploading this file.</font></p>')
+    pdf.set_font(font, "", 10.5)
+    pdf.write_html(_pdf_text(body, uni), font_family=font)
+    return bytes(pdf.output())
+
+
 def build_article(a, arts):
     c = CATS[a["category"]]
     col = COLS.get(a["column"])
@@ -713,6 +801,11 @@ def build_article(a, arts):
         if a["image_source"]:
             cr = f'<a href="{esc(a["image_source"])}" target="_blank" rel="noopener">{cr}</a>'
         credit = f'<figcaption class="credit">{cr}</figcaption>'
+    pdf_btn = pdf_box = ""
+    if a.get("pdf"):
+        pdf_btn = f'<a class="pdfbtn" href="{a["pdf"]}" download>Download PDF</a>'
+        pdf_box = (f'<div class="pdfbox"><b>Save these notes</b><p>Get today\'s notes as a free, printable PDF.</p>'
+                   f'<a class="pdfbtn" href="{a["pdf"]}" download>Download PDF</a></div>')
     hero = (f'<figure class="ahero">{thumb(a, "ahero-img", size="hero", eager=True)}{credit}</figure>')
     body = f'''<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/category/{c["slug"]}.html">{esc(c["name"])}</a></nav>
 <div class="cols">
@@ -729,12 +822,14 @@ def build_article(a, arts):
         <a href="https://twitter.com/intent/tweet?url={share_u}&text={share_t}" target="_blank" rel="noopener" aria-label="Share on X">X</a>
         <a href="https://www.linkedin.com/sharing/share-offsite/?url={share_u}" target="_blank" rel="noopener" aria-label="Share on LinkedIn">LinkedIn</a>
         <button type="button" class="copy" data-url="{share_u}">Copy link</button>
+        {pdf_btn}
       </div>
     </div>
   </header>
   {hero}
   {sample}
   <div class="prose">{body_html}</div>
+  {pdf_box}
   {episode_nav(a, arts)}
   {fufa_box(a)}
   {f'<ul class="tags">{tags}</ul>' if tags else ""}
@@ -870,6 +965,13 @@ def main():
     for col in COLS.values():
         for path, text in build_column(col, arts).items():
             write(path.lstrip("/"), text)
+    for a in arts:
+        if CATS[a["category"]].get("pdf"):
+            data = build_pdf(a)
+            if data:
+                os.makedirs(os.path.join(OUT, "pdf"), exist_ok=True)
+                open(os.path.join(OUT, "pdf", a["slug"] + ".pdf"), "wb").write(data)
+                a["pdf"] = f"/pdf/{a['slug']}.pdf"
     for a in arts:
         write(f"articles/{a['slug']}.html", build_article(a, arts))
     for fn, text in build_static_pages(arts).items():

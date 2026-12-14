@@ -303,3 +303,10 @@ html.dark .fufa-hub,html.dark .fufa-box{background:linear-gradient(135deg,#2e220
 .prose .jshare{font:600 12px/1 var(--sans);margin-left:8px;white-space:nowrap;color:#128c7e;text-decoration:none;opacity:.85}
 .prose .jshare:hover{opacity:1;text-decoration:underline}
 @media (max-width:720px){.epnav div{grid-template-columns:1fr}.epnav a.next{grid-column:1}}
+/* UPSC Current Affairs: highlighted nav button and PDF download */
+.mainnav li a.hl{color:#a21caf}
+.mainnav li a.hl::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:#a21caf;margin-right:6px;vertical-align:middle}
+.pdfbtn,.share a.pdfbtn{display:inline-block;background:#a21caf;color:#fff!important;font-weight:700;font-size:13px;padding:6px 12px;border-radius:6px;text-decoration:none}
+.pdfbtn:hover,.share a.pdfbtn:hover{background:#86198f}
+.pdfbox{margin:24px 0;padding:16px 18px;border:2px solid #a21caf;border-radius:10px;background:#fdf4ff}
+.pdfbox p{margin:4px 0 10px}
