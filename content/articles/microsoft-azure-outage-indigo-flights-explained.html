@@ -1,0 +1,41 @@
+title: One cloud glitch, over 260 IndiGo flights cancelled: what broke at Microsoft Azure, explained simply
+seo_title: Microsoft Azure outage: why IndiGo flights were cancelled
+summary: A failure inside Microsoft's Azure cloud on 13-14 December knocked out storage servers in several regions and took down IndiGo's reservation and check-in systems, leading to well over 260 cancelled flights in India. Here is what went wrong according to Microsoft's incident report, who else was hit, what refunds IndiGo is offering, and why one cloud outage can ground an airline.
+meta_description: A Microsoft Azure storage failure hit IndiGo's booking systems and cancelled 260+ flights. What broke, who else was affected and how to claim your refund.
+date: 2026-12-15T07:30
+category: tech
+author: KhabarViews Desk
+image: /static/img/illustrations/microsoft-azure-outage-indigo-flights-explained.png
+image_alt: Illustration of a grey cloud with a warning sign above a row of server racks with red lights, connected by a broken cable to an airport departures board showing several flights marked cancelled, with a plane parked below
+image_credit: Illustration: KhabarViews
+tags: Microsoft Azure outage, IndiGo, flight cancellations, cloud computing, refund, airlines, tech news India
+draft: no
+---
+<p>Thousands of passengers at Indian airports on Monday morning learned an uncomfortable lesson about how modern airlines work. A failure inside <b>Microsoft Azure</b>, one of the world's biggest cloud computing platforms, disrupted <b>IndiGo</b>'s reservation and check-in systems, and the airline ended up cancelling well over 200 flights on 14 December. The planes and crews were fine. What broke was software running on servers thousands of kilometres away. Here is what happened, in plain language.</p>
+<div class="keypoints"><h2>Key points</h2><ul>
+<li>The Azure disruption began around 17:20 UTC on 13 December (about 10:50 pm IST) and was mitigated by 04:30 UTC on 14 December (10 am IST)</li>
+<li>Microsoft traced it to failures in a server management program called the Host Agent; it found no sign of a cyberattack</li>
+<li>IndiGo cancelled between 269 and 281 flights, according to tallies of its own cancellation list</li>
+<li>Affected passengers can take a full refund or a free change to another IndiGo flight on the same route</li>
+</ul></div>
+
+<h2>What broke inside Azure</h2>
+<p>According to Microsoft's incident report, as summarised by <a href="https://windowsreport.com/microsoft-explains-the-cause-of-azure-outage-that-took-down-multiple-services-globally-businesses-and-flights-affected/" rel="noopener">Windows Report</a>, the trouble started with the <b>Host Agent</b> (also called RDAgent). This is a small program that runs on every server behind <b>Azure Storage</b> and keeps it healthy and connected. On the evening of 13 December (UTC), the agent unexpectedly crashed or failed to start on many servers, which left them marked as unhealthy. Microsoft also saw signs of memory corruption in the agent. It said it found <b>no evidence of a cybersecurity incident</b>, but the exact trigger is still under investigation.</p>
+<p>Because storage sits underneath almost everything in a cloud, the effect spread. Customers saw failed storage operations, slow responses and services that came and went. Databases that depend on that storage were also hit. <a href="https://www.businesstoday.in/india/story/indigo-cancels-flights-tweaks-schedules-as-microsoft-azure-outage-hits-ops-offers-full-refunds-572982-2026-12-14" rel="noopener">Business Today</a> reported that 37 Azure infrastructure regions were affected across the Americas, Europe, Asia, Australia, the Middle East and Africa.</p>
+
+<h2>How Microsoft fixed it</h2>
+<p>Microsoft paused new deployments, then used a procedure that cleared the Host Agent's internal state and restarted it, which brought servers back without a full reboot. By 00:28 UTC on 14 December about 97.8% of affected storage nodes had recovered, the issue was mitigated by 04:30 UTC, and a later update said more than 99.99% of affected virtual machines were back, Windows Report said.</p>
+
+<h2>Why an airline went down with it</h2>
+<p>IndiGo said a disruption at its <b>reservation system provider</b>, linked to the Azure outage, hit parts of its booking and operational systems. In its first post on X at 2:03 am, the airline reported "intermittent technical issues" from the global Microsoft outage, and at 6:55 am said its systems were "up and running" and stabilising, <a href="https://thefederal.com/category/business/indigo-hit-by-microsoft-azure-glitch-flights-delayed-cancelled-266088" rel="noopener">The Federal (PTI)</a> reported. The Ministry of Civil Aviation said it was monitoring the situation and coordinating with the airline and airports.</p>
+<p>Airlines need their reservation systems to check passengers in, issue boarding passes, build passenger lists and balance aircraft loads. When that system is slow or unreachable, flights cannot be processed at normal speed, delays pile up through the day, and crews run into duty-time limits. That is why an outage of a few hours can turn into hundreds of cancellations. IndiGo runs over 2,200 flights a day, so even a short gap has a large knock-on effect.</p>
+<p><a href="https://www.thetraveler.org/indigo-offers-full-refunds-after-azure-outage-cancels-280-flights/" rel="noopener">The Traveler</a>, using tallies of IndiGo's own cancellation list, counted between 269 and 281 cancelled flights, including about 90 at Delhi, 53 at Mumbai, 46 at Kolkata, 43 at Hyderabad and 42 at Bengaluru. Chennai airport reportedly switched to manual operations for a while.</p>
+
+<h2>Who else was hit</h2>
+<p>The outage was global. Windows Report said Snowflake, MongoDB and Elastic warned of failures or slowdowns for services hosted on Azure, and school software provider PowerSchool reported intermittent problems.</p>
+
+<h2>What passengers can do</h2>
+<p>IndiGo said passengers on cancelled flights can choose a <b>full refund</b> or a <b>free change</b> to another IndiGo flight on the same sector. If you paid by card or UPI, the money goes back through your bank or payment gateway. If you booked through a travel agent or an online travel site, follow up with them. Hotels, taxis and other non-refundable plans are usually not covered automatically, so keep your boarding pass, booking confirmation and receipts, as the ministry advised.</p>
+
+<h2>The bigger lesson</h2>
+<p>A few large cloud providers now host the systems of airlines, banks and shops around the world. That brings scale and lower costs, but it also means one software bug can ripple across countries in minutes. Expect questions this week about backup systems that let airlines keep checking passengers in when a cloud provider stumbles.</p>
