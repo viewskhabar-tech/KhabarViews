@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="'Trebuchet MS', Arial, sans-serif">
+<rect width="1600" height="900" fill="#1e293b"/>
+<rect x="0" y="0" width="1600" height="90" fill="#0f172a"/>
+<text x="60" y="62" font-size="44" fill="#fbbf24" font-weight="bold">KHABARVIEWS LIVE</text>
+<circle cx="1480" cy="45" r="14" fill="#ef4444"/><text x="1510" y="58" font-size="34" fill="#fff" font-weight="bold">LIVE</text>
+<!-- left screen: price arrow -->
+<rect x="90" y="140" width="420" height="270" rx="16" fill="#334155" stroke="#94a3b8" stroke-width="5"/>
+<polyline points="140,350 220,320 290,330 360,250 440,180" stroke="#ef4444" stroke-width="12" fill="none" stroke-linejoin="round"/>
+<path d="M440 180 l-40 5 l25 30z" fill="#ef4444"/>
+<text x="300" y="395" font-size="32" text-anchor="middle" fill="#fde68a" font-weight="bold">Pyaaz +117.87%</text>
+<!-- right screen: cloud with broken plug -->
+<rect x="1090" y="140" width="420" height="270" rx="16" fill="#334155" stroke="#94a3b8" stroke-width="5"/>
+<path d="M1200 300 q-50 0 -50 -45 q0 -45 50 -45 q10 -50 70 -50 q55 0 70 45 q55 -5 60 45 q0 50 -55 50z" fill="#e2e8f0"/>
+<path d="M1300 300 v25 M1285 325 h30" stroke="#e2e8f0" stroke-width="8"/>
+<path d="M1300 345 v20" stroke="#e2e8f0" stroke-width="8"/>
+<text x="1300" y="345" font-size="40" text-anchor="middle" fill="#ef4444" font-weight="bold">⚡</text>
+<text x="1300" y="395" font-size="30" text-anchor="middle" fill="#fde68a">Cloud down, flight cancel</text>
+<!-- anchor -->
+<circle cx="800" cy="250" r="90" fill="#f5c6a0" stroke="#7c2d12" stroke-width="5"/>
+<path d="M712 220 Q800 130 888 220 Q860 170 800 170 Q740 170 712 220Z" fill="#1f2937"/>
+<circle cx="770" cy="245" r="10" fill="#1f2937"/><circle cx="830" cy="245" r="10" fill="#1f2937"/>
+<path d="M755 222 l30 8 M845 222 l-30 8" stroke="#1f2937" stroke-width="5"/>
+<ellipse cx="800" cy="300" rx="18" ry="14" fill="#7c2d12"/>
+<path d="M745 270 q-5 20 5 30" stroke="#38bdf8" stroke-width="5" fill="none"/>
+<path d="M650 470 Q650 340 800 340 Q950 340 950 470Z" fill="#1d4ed8"/>
+<path d="M780 342 L800 410 L820 342Z" fill="#fff"/>
+<!-- onion held up -->
+<path d="M950 390 L1010 300" stroke="#f5c6a0" stroke-width="30" stroke-linecap="round"/>
+<ellipse cx="1025" cy="255" rx="55" ry="60" fill="#a21caf"/>
+<path d="M1025 195 q-10 -35 5 -55" stroke="#65a30d" stroke-width="8" fill="none"/>
+<path d="M995 220 q30 40 0 80 M1055 220 q-30 40 0 80" stroke="#f0abfc" stroke-width="4" fill="none"/>
+<!-- desk -->
+<rect x="420" y="460" width="760" height="120" rx="10" fill="#92400e"/>
+<rect x="420" y="460" width="760" height="22" fill="#b45309"/>
+<text x="800" y="545" font-size="40" text-anchor="middle" fill="#fde68a" font-weight="bold">AAJ KI KHABAR</text>
+<!-- ticker -->
+<rect x="0" y="640" width="1600" height="200" fill="#b91c1c"/>
+<rect x="0" y="640" width="300" height="200" fill="#7f1d1d"/>
+<text x="150" y="760" font-size="50" text-anchor="middle" fill="#fff" font-weight="bold">BREAKING</text>
+<text x="330" y="720" font-size="44" fill="#fff" font-weight="bold">Pyaaz 117% mehnga.</text>
+<text x="330" y="790" font-size="44" fill="#fde68a" font-weight="bold">Mummy ab sabziwale se EMI pe baat karti hain.</text>
+<rect x="0" y="840" width="1600" height="60" fill="#0f172a"/>
+<text x="40" y="880" font-size="28" fill="#cbd5e1">Satire • Shanti Kunj CHS, Wing B • IPL auction kal • King trailer 12:15 • Advance tax aaj</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="Arial, Helvetica, sans-serif">
+<rect width="1600" height="900" fill="#e0f2fe"/>
+<rect x="0" y="0" width="1600" height="520" fill="#f8fafc"/>
+<!-- scoreboard -->
+<rect x="980" y="60" width="540" height="200" rx="14" fill="#0f172a"/>
+<text x="1250" y="120" font-size="32" fill="#93c5fd" text-anchor="middle">MBBS seats 2026-27</text>
+<text x="1250" y="210" font-size="86" fill="#fbbf24" text-anchor="middle" font-weight="bold">1,36,939</text>
+<!-- blackboard -->
+<rect x="80" y="60" width="760" height="260" rx="10" fill="#14532d" stroke="#78350f" stroke-width="14"/>
+<text x="460" y="170" font-size="54" fill="#f0fdf4" text-anchor="middle">Seats ↑</text>
+<text x="460" y="250" font-size="54" fill="#fca5a5" text-anchor="middle">Teachers ?</text>
+<!-- podium -->
+<path d="M640 380 h320 l-30 220 h-260z" fill="#92400e" stroke="#451a03" stroke-width="6"/>
+<rect x="620" y="360" width="360" height="30" rx="6" fill="#b45309"/>
+<text x="800" y="500" font-size="150" fill="#fde68a" text-anchor="middle" font-weight="bold">?</text>
+<rect x="650" y="300" width="300" height="56" rx="8" fill="#dc2626"/>
+<text x="800" y="338" font-size="30" fill="#fff" text-anchor="middle" font-weight="bold">Faculty post vacant</text>
+<!-- students -->
+<defs><g id="s"><circle cx="0" cy="0" r="34" fill="#f5c6a0" stroke="#7c2d12" stroke-width="3"/><path d="M-34 -6 q34 -44 68 0 q-10 -26 -34 -26 q-24 0 -34 26z" fill="#1f2937"/><path d="M-60 90 q0 -55 60 -55 q60 0 60 55z" fill="#fff" stroke="#94a3b8" stroke-width="3"/><path d="M-12 40 v30 M12 40 v30" stroke="#0ea5e9" stroke-width="4"/></g></defs><g>
+<use href="#s" x="150" y="680"/><use href="#s" x="330" y="680"/><use href="#s" x="510" y="680"/><use href="#s" x="1090" y="680"/><use href="#s" x="1270" y="680"/><use href="#s" x="1450" y="680"/>
+<use href="#s" x="240" y="800"/><use href="#s" x="420" y="800"/><use href="#s" x="600" y="800"/><use href="#s" x="800" y="800"/><use href="#s" x="1000" y="800"/><use href="#s" x="1180" y="800"/><use href="#s" x="1360" y="800"/>
+</g>
+</svg>
