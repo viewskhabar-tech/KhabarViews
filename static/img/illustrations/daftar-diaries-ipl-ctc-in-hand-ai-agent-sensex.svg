@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900"><rect width="1600" height="900" fill="#f4efe6"/>
+<rect width="1600" height="110" fill="#1d3557"/><text x="800" y="75" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="700" fill="#fff" text-anchor="middle" >Daftar Diaries</text>
+<rect x="110" y="160" width="800" height="660" rx="18" fill="#c8a165" stroke="#7a5a2b" stroke-width="10"/>
+<g transform="rotate(-2 510 480)"><rect x="160" y="200" width="700" height="560" fill="#fff"/>
+<circle cx="510" cy="212" r="14" fill="#e63946"/>
+<text x="510" y="285" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="700" fill="#1d3557" text-anchor="middle" >Appraisal Letter</text>
+<line x1="210" y1="310" x2="810" y2="310" stroke="#ccc" stroke-width="4"/>
+<text x="220" y="390" font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="700" fill="#222" text-anchor="start" >CTC:</text><text x="800" y="390" font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="700" fill="#2a9d8f" text-anchor="end" >₹28 lakh</text>
+<text x="220" y="480" font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="700" fill="#222" text-anchor="start" >In-hand:</text><text x="800" y="480" font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="700" fill="#e63946" text-anchor="end" >₹18 lakh</text>
+<text x="220" y="575" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="700" fill="#222" text-anchor="start" >Baaki:</text><text x="800" y="575" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="700" fill="#222" text-anchor="end" >boli ki izzat</text>
+<ellipse cx="660" cy="560" rx="170" ry="55" fill="none" stroke="#e63946" stroke-width="7"/>
+<text x="510" y="690" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="400" fill="#666" text-anchor="middle" >HR, Deadline Kal Tak Pvt Ltd</text></g>
+<g transform="rotate(12 960 700)"><rect x="945" y="640" width="26" height="200" fill="#7a5a2b"/><circle cx="958" cy="620" r="70" fill="#ffb703" stroke="#7a5a2b" stroke-width="6"/><text x="958" y="634" font-family="Arial, Helvetica, sans-serif" font-size="36" font-weight="700" fill="#1d3557" text-anchor="middle" >SOLD</text></g>
+<rect x="1110" y="580" width="300" height="320" rx="60" fill="#457b9d"/>
+<polygon points="1260,590 1240,720 1260,780 1280,720" fill="#e63946"/>
+<circle cx="1260" cy="460" r="120" fill="#f1c27d"/>
+<path d="M1145 430 Q1260 310 1375 430 Q1350 360 1260 350 Q1170 360 1145 430Z" fill="#333"/>
+<circle cx="1220" cy="460" r="11" fill="#222"/><circle cx="1300" cy="460" r="11" fill="#222"/>
+<path d="M1210 515 Q1260 495 1310 515" stroke="#333" stroke-width="16" fill="none" stroke-linecap="round"/>
+<ellipse cx="1260" cy="550" rx="22" ry="14" fill="#7a3b2e"/>
+<rect x="990" y="160" width="560" height="150" rx="30" fill="#fff" stroke="#222" stroke-width="5"/>
+<polygon points="1200,308 1240,308 1235,350" fill="#fff" stroke="#222" stroke-width="5"/>
+<text x="1270" y="255" font-family="Arial, Helvetica, sans-serif" font-size="50" font-weight="700" fill="#222" text-anchor="middle" >Baaki ₹10 lakh kahan?</text>
+<text x="1260" y="880" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700" fill="#fff" text-anchor="middle" >Gupta ji</text>
+</svg>

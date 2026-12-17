@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900"><rect width="1600" height="900" fill="#eef2f7"/>
+<rect x="90" y="110" width="520" height="560" rx="20" fill="#fff" stroke="#1d3557" stroke-width="8"/>
+<rect x="90" y="110" width="520" height="130" rx="20" fill="#e63946"/><rect x="90" y="200" width="520" height="40" fill="#e63946"/>
+<text x="350" y="200" font-family="Arial, Helvetica, sans-serif" font-size="64" font-weight="700" fill="#fff" text-anchor="middle" >DECEMBER 2026</text>
+<text x="350" y="500" font-family="Arial, Helvetica, sans-serif" font-size="230" font-weight="700" fill="#1d3557" text-anchor="middle" >31</text>
+<ellipse cx="350" cy="420" rx="170" ry="140" fill="none" stroke="#e63946" stroke-width="10"/>
+<text x="350" y="630" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="700" fill="#e63946" text-anchor="middle" >Belated ITR last date</text>
+<rect x="400" y="700" width="390" height="150" rx="14" fill="#fff" stroke="#457b9d" stroke-width="6"/>
+<text x="595" y="760" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700" fill="#457b9d" text-anchor="middle" >MARCH 2027</text><text x="595" y="825" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" fill="#1d3557" text-anchor="middle" >31: revise (fee)</text>
+<rect x="760" y="170" width="720" height="460" rx="20" fill="#1d3557"/>
+<rect x="790" y="200" width="660" height="400" fill="#fff"/>
+<rect x="790" y="200" width="660" height="70" fill="#457b9d"/><text x="1120" y="247" font-family="Arial, Helvetica, sans-serif" font-size="36" font-weight="700" fill="#fff" text-anchor="middle" >Income Tax Return  |  AY 2026-27</text>
+<text x="830" y="330" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="400" fill="#444" text-anchor="start" >Return type:</text><text x="1410" y="330" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700" fill="#e63946" text-anchor="end" >Belated (139(4))</text>
+<rect x="830" y="360" width="580" height="16" rx="8" fill="#ddd"/><rect x="830" y="410" width="480" height="16" rx="8" fill="#ddd"/><rect x="830" y="460" width="530" height="16" rx="8" fill="#ddd"/>
+<rect x="1180" y="520" width="230" height="58" rx="12" fill="#2a9d8f"/><text x="1295" y="560" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="700" fill="#fff" text-anchor="middle" >Submit</text>
+<polygon points="700,630 1540,630 1580,670 660,670" fill="#adb5bd"/>
+<g transform="rotate(-10 1050 780)"><rect x="880" y="720" width="340" height="120" rx="16" fill="#ffb703" stroke="#7a5a2b" stroke-width="5"/><circle cx="910" cy="780" r="14" fill="#fff" stroke="#7a5a2b" stroke-width="4"/><text x="1070" y="770" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="700" fill="#222" text-anchor="middle" >Late fee</text><text x="1070" y="820" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="700" fill="#222" text-anchor="middle" >₹1,000 / ₹5,000</text></g>
+<circle cx="1400" cy="770" r="95" fill="#fff" stroke="#1d3557" stroke-width="10"/>
+<line x1="1400" y1="770" x2="1400" y2="695" stroke="#1d3557" stroke-width="10" stroke-linecap="round"/>
+<line x1="1400" y1="770" x2="1385" y2="705" stroke="#e63946" stroke-width="7" stroke-linecap="round"/>
+<text x="1120" y="110" font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="700" fill="#1d3557" text-anchor="middle" >File by 31 December</text>
+</svg>

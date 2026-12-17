@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b2d42"/><stop offset="1" stop-color="#f4a261"/></linearGradient></defs>
+<rect width="1600" height="900" fill="url(#sky)"/>
+<circle cx="160" cy="140" r="60" fill="#fff3c4"/>
+<path d="M0 520 L120 380 L230 470 L360 330 L480 460 L600 360 L760 500 L900 400 L1040 520 L1600 520 L1600 900 L0 900Z" fill="#3a5a40"/>
+<path d="M0 600 L180 470 L330 560 L520 450 L700 580 L1600 600 L1600 900 L0 900Z" fill="#588157"/>
+<rect x="80" y="620" width="860" height="280" fill="#b08968"/>
+<rect x="80" y="600" width="860" height="30" fill="#7f5539"/>
+<rect x="260" y="390" width="440" height="215" fill="#f8f4ec" stroke="#7f5539" stroke-width="6"/>
+<polygon points="240,395 480,320 720,395" fill="#9c6644"/>
+<rect x="320" y="440" width="120" height="100" fill="#ffd166" stroke="#7f5539" stroke-width="6"/>
+<line x1="380" y1="440" x2="380" y2="540" stroke="#7f5539" stroke-width="5"/>
+<rect x="530" y="460" width="90" height="145" fill="#6b4226"/>
+<path d="M770 560 Q830 500 890 560Z" fill="#1e6fd9"/><line x1="830" y1="530" x2="840" y2="640" stroke="#222" stroke-width="5"/>
+<rect x="1010" y="560" width="520" height="30" fill="#7f5539"/><rect x="1050" y="300" width="52" height="260" fill="#e63946" stroke="#222" stroke-width="3"/><rect x="1108" y="330" width="52" height="230" fill="#457b9d" stroke="#222" stroke-width="3"/><rect x="1166" y="280" width="52" height="280" fill="#2a9d8f" stroke="#222" stroke-width="3"/><rect x="1224" y="320" width="52" height="240" fill="#ffb703" stroke="#222" stroke-width="3"/><rect x="1282" y="290" width="52" height="270" fill="#6d597a" stroke="#222" stroke-width="3"/><rect x="1340" y="340" width="52" height="220" fill="#f4a261" stroke="#222" stroke-width="3"/><rect x="1398" y="270" width="52" height="290" fill="#1d3557" stroke="#222" stroke-width="3"/><rect x="1456" y="310" width="52" height="250" fill="#8ab17d" stroke="#222" stroke-width="3"/>
+<rect x="1000" y="630" width="540" height="200" rx="20" fill="#fff" opacity="0.92"/>
+<text x="1270" y="705" font-family="Arial, Helvetica, sans-serif" font-size="50" font-weight="700" fill="#1d3557" text-anchor="middle" >70 years of</text>
+<text x="1270" y="775" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="700" fill="#e63946" text-anchor="middle" >The Room on the Roof</text>
+<text x="1270" y="140" font-family="Arial, Helvetica, sans-serif" font-size="60" font-weight="700" fill="#fff" text-anchor="middle" >Ruskin Bond</text><text x="1270" y="205" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="400" fill="#fff" text-anchor="middle" >8 books for winter</text>
+</svg>
