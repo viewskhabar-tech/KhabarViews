@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="'Trebuchet MS', Arial, sans-serif"><rect width="1600" height="900" fill="#ecfdf5"/><rect width="1600" height="140" fill="#065f46"/><text x="800" y="94" font-size="58" text-anchor="middle" fill="#fff" font-weight="bold">Ganga floodplains: no construction</text>
+<rect y="140" width="1600" height="760" fill="#d9f99d"/>
+<path d="M0,560 C300,480 500,640 800,560 S1300,480 1600,560 L1600,900 L0,900Z" fill="#fde68a" opacity="0.8"/>
+<path d="M0,600 C300,520 500,680 800,600 S1300,520 1600,600 L1600,780 C1300,700 1100,860 800,780 S300,700 0,780Z" fill="#fcd34d"/>
+<path d="M0,650 C300,570 500,730 800,650 S1300,570 1600,650 L1600,730 C1300,650 1100,810 800,730 S300,650 0,730Z" fill="#38bdf8"/>
+<g font-size="30" font-weight="bold" fill="#065f46"><text x="60" y="545">100-year zone</text><text x="1180" y="850">25-year zone</text><text x="620" y="700" fill="#fff">Active floodplain</text></g>
+<g transform="translate(1180,200)"><rect x="60" y="0" width="240" height="140" rx="16" fill="#fff" stroke="#065f46" stroke-width="6"/><rect x="90" y="40" width="60" height="100" fill="#a8a29e"/><rect x="170" y="70" width="90" height="70" fill="#a8a29e"/><line x1="70" y1="10" x2="290" y2="130" stroke="#dc2626" stroke-width="14"/><circle cx="180" cy="70" r="85" fill="none" stroke="#dc2626" stroke-width="14"/></g>
+<g transform="translate(220,210)"><rect x="-50" y="-20" width="100" height="60" fill="#475569"/><rect x="-150" y="-5" width="90" height="30" fill="#1d4ed8"/><rect x="60" y="-5" width="90" height="30" fill="#1d4ed8"/><polygon points="-30,40 30,40 120,260 -120,260" fill="#fef08a" opacity="0.55"/></g>
+<g transform="translate(620,190)"><rect x="0" y="40" width="140" height="44" rx="10" fill="#78350f" transform="rotate(-25 70 62)"/><rect x="100" y="90" width="120" height="26" rx="8" fill="#92400e" transform="rotate(-25 70 62)"/><rect x="-10" y="220" width="200" height="30" rx="8" fill="#78350f"/></g>
+<text x="800" y="880" font-size="30" text-anchor="middle" fill="#065f46" font-weight="bold">11 states must map zones and remove illegal structures</text></svg>
