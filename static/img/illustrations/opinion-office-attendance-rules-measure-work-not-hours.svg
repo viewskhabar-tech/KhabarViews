@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="'Trebuchet MS', DejaVu Sans, sans-serif">
+<rect width="1600" height="900" fill="#eef2ff"/>
+<rect y="740" width="1600" height="160" fill="#c7d2fe"/>
+<text x="800" y="110" font-size="64" font-weight="bold" fill="#1e1b4b" text-anchor="middle">Count the work, not the swipe</text>
+<!-- gate -->
+<rect x="140" y="300" width="70" height="440" rx="10" fill="#475569"/>
+<rect x="560" y="300" width="70" height="440" rx="10" fill="#475569"/>
+<rect x="210" y="480" width="200" height="22" rx="10" fill="#f59e0b"/>
+<rect x="210" y="380" width="60" height="80" rx="8" fill="#1f2937"/><circle cx="240" cy="420" r="16" fill="#22c55e"/>
+<!-- clock -->
+<rect x="180" y="170" width="410" height="110" rx="16" fill="#0f172a"/>
+<text x="385" y="248" font-size="72" font-weight="bold" fill="#ef4444" text-anchor="middle">6:00 hrs</text>
+<!-- card -->
+<g transform="rotate(-12 300 600)"><rect x="240" y="560" width="160" height="100" rx="12" fill="#fff" stroke="#6366f1" stroke-width="4"/><rect x="255" y="580" width="40" height="50" rx="4" fill="#c7d2fe"/><rect x="310" y="590" width="70" height="10" fill="#6366f1"/><rect x="310" y="612" width="50" height="10" fill="#a5b4fc"/></g>
+<!-- laptop -->
+<g transform="translate(860 230)">
+<rect x="0" y="0" width="580" height="380" rx="18" fill="#1f2937"/>
+<rect x="22" y="22" width="536" height="336" rx="8" fill="#fff"/>
+<rect x="-50" y="380" width="680" height="34" rx="12" fill="#9ca3af"/>
+<text x="290" y="80" font-size="40" font-weight="bold" fill="#1e1b4b" text-anchor="middle">Work done</text>
+<g font-size="32" fill="#111827">
+<text x="110" y="150">Feature shipped</text><text x="110" y="210">Code reviewed</text><text x="110" y="270">Client call</text><text x="110" y="330">Junior mentored</text>
+</g>
+<g stroke="#16a34a" stroke-width="8" fill="none" stroke-linecap="round">
+<path d="M60 138 l14 14 l24 -28"/><path d="M60 198 l14 14 l24 -28"/><path d="M60 258 l14 14 l24 -28"/><path d="M60 318 l14 14 l24 -28"/>
+</g>
+</g>
+<text x="390" y="820" font-size="34" fill="#3730a3" text-anchor="middle">Hours at the gate</text>
+<text x="1150" y="820" font-size="34" fill="#3730a3" text-anchor="middle">Work that gets done</text>
+<text x="770" y="470" font-size="90" fill="#6366f1" text-anchor="middle" font-weight="bold">≠</text>
+</svg>

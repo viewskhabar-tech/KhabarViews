@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="'Trebuchet MS', DejaVu Sans, sans-serif">
+<rect width="1600" height="900" fill="#f1f5f9"/>
+<!-- Tibet region -->
+<path d="M0 0 H1600 V300 Q1200 340 800 290 Q400 250 0 310Z" fill="#e7e5e4"/>
+<text x="60" y="80" font-size="40" font-weight="bold" fill="#57534e">TIBET (CHINA)</text>
+<!-- border -->
+<path d="M0 310 Q400 250 800 290 Q1200 340 1600 300" stroke="#dc2626" stroke-width="5" stroke-dasharray="18 12" fill="none"/>
+<!-- Arunachal hills -->
+<path d="M0 900 V520 L120 420 L240 500 L380 380 L520 480 L660 400 L820 500 L980 390 L1120 490 L1260 410 L1420 500 L1600 420 V900Z" fill="#bbf7d0"/>
+<path d="M0 900 V640 L180 560 L360 640 L560 570 L760 650 L980 580 L1200 660 L1400 590 L1600 650 V900Z" fill="#86efac"/>
+<text x="900" y="860" font-size="40" font-weight="bold" fill="#166534">ARUNACHAL PRADESH (INDIA)</text>
+<!-- river -->
+<path d="M120 150 Q400 120 560 200 Q700 270 720 330 Q760 460 640 560 Q520 680 700 780 Q820 850 900 900" stroke="#2563eb" stroke-width="34" fill="none" stroke-linecap="round"/>
+<text x="150" y="210" font-size="28" fill="#1d4ed8" font-style="italic">Yarlung Tsangpo</text>
+<text x="770" y="640" font-size="30" fill="#1d4ed8" font-style="italic">Siang</text>
+<!-- China dam -->
+<g transform="translate(560 200)">
+<rect x="-70" y="-30" width="140" height="60" rx="8" fill="#57534e" transform="rotate(30)"/>
+</g>
+<rect x="410" y="40" width="380" height="80" rx="14" fill="#fff" stroke="#57534e" stroke-width="4"/>
+<text x="600" y="92" font-size="34" font-weight="bold" fill="#44403c" text-anchor="middle">China: 60,000 MW</text>
+<line x1="600" y1="120" x2="575" y2="175" stroke="#57534e" stroke-width="4"/>
+<!-- India dam -->
+<g transform="translate(700 450)"><rect x="-60" y="-24" width="120" height="48" rx="8" fill="#0f766e" transform="rotate(-50)"/></g>
+<rect x="880" y="360" width="560" height="110" rx="14" fill="#fff" stroke="#0f766e" stroke-width="4"/>
+<text x="1160" y="408" font-size="34" font-weight="bold" fill="#0f766e" text-anchor="middle">Siang project: 11,200 MW</text>
+<text x="1160" y="448" font-size="26" fill="#334155" text-anchor="middle">(proposed, pre-feasibility stage)</text>
+<line x1="880" y1="420" x2="740" y2="450" stroke="#0f766e" stroke-width="4"/>
+<!-- villages -->
+<g fill="#fef3c7" stroke="#92400e" stroke-width="3">
+<rect x="480" y="600" width="50" height="38"/><path d="M472 600 L505 572 L538 600Z" fill="#b45309"/>
+<rect x="560" y="650" width="50" height="38"/><path d="M552 650 L585 622 L618 650Z" fill="#b45309"/>
+<rect x="800" y="700" width="50" height="38"/><path d="M792 700 L825 672 L858 700Z" fill="#b45309"/>
+</g>
+<text x="370" y="740" font-size="26" fill="#78350f">Adi villages</text>
+<rect x="1010" y="560" width="560" height="90" rx="16" fill="#1e3a8a"/>
+<text x="1290" y="618" font-size="40" font-weight="bold" fill="#fff" text-anchor="middle">Siang project explained</text>
+</svg>
