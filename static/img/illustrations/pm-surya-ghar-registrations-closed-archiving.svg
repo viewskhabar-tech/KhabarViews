@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="'Trebuchet MS', Arial, sans-serif"><rect width="1600" height="900" fill="#fffbeb"/><rect width="1600" height="140" fill="#92400e"/><text x="800" y="94" font-size="58" text-anchor="middle" fill="#fff" font-weight="bold">PM Surya Ghar: registrations closed</text>
+<circle cx="1400" cy="250" r="70" fill="#fbbf24"/><g stroke="#fbbf24" stroke-width="8">
+<line x1="1400" y1="150" x2="1400" y2="165"/><line x1="1300" y1="250" x2="1315" y2="250"/><line x1="1485" y1="250" x2="1500" y2="250"/></g>
+<polygon points="140,480 400,300 660,480" fill="#b91c1c"/><g fill="#1e3a8a" stroke="#93c5fd" stroke-width="4"><polygon points="230,420 330,350 380,385 280,455"/><polygon points="350,335 450,265 500,300 400,370" transform="translate(-10,25)"/></g>
+<rect x="180" y="480" width="440" height="300" fill="#fde68a" stroke="#92400e" stroke-width="6"/><rect x="350" y="620" width="100" height="160" fill="#92400e"/><rect x="220" y="530" width="90" height="80" fill="#bfdbfe" stroke="#92400e" stroke-width="5"/><rect x="490" y="530" width="90" height="80" fill="#bfdbfe" stroke="#92400e" stroke-width="5"/>
+<rect x="760" y="300" width="460" height="300" rx="20" fill="#1f2937"/><rect x="785" y="325" width="410" height="250" fill="#f8fafc"/><rect x="720" y="600" width="540" height="30" rx="10" fill="#374151"/>
+<text x="990" y="390" font-size="34" text-anchor="middle" fill="#334155" font-weight="bold">National Portal</text>
+<rect x="820" y="420" width="340" height="90" rx="14" fill="#dc2626"/><text x="990" y="478" font-size="38" text-anchor="middle" fill="#fff" font-weight="bold">CLOSED</text>
+<text x="990" y="550" font-size="26" text-anchor="middle" fill="#475569">New registrations</text>
+<g transform="translate(1290,420)"><rect width="250" height="270" rx="16" fill="#fff" stroke="#92400e" stroke-width="5"/><rect width="250" height="60" rx="16" fill="#92400e"/><text x="125" y="42" font-size="30" text-anchor="middle" fill="#fff" font-weight="bold">December</text>
+<text x="70" y="150" font-size="56" text-anchor="middle" fill="#1f2937" font-weight="bold">20</text><circle cx="70" cy="132" r="48" fill="none" stroke="#dc2626" stroke-width="6"/>
+<text x="180" y="150" font-size="56" text-anchor="middle" fill="#1f2937" font-weight="bold">30</text><circle cx="180" cy="132" r="48" fill="none" stroke="#dc2626" stroke-width="6"/>
+<text x="125" y="235" font-size="26" text-anchor="middle" fill="#92400e">Archiving rounds</text></g>
+<text x="800" y="850" font-size="40" text-anchor="middle" fill="#92400e" font-weight="bold">Install and upload by 31 March 2027</text></svg>
