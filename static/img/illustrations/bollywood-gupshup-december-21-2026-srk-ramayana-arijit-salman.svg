@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="'Trebuchet MS', Arial, sans-serif">
+<defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#be185d"/><stop offset="1" stop-color="#f59e0b"/></linearGradient></defs>
+<rect width="1600" height="900" fill="url(#b)"/>
+<g fill="#fff" opacity="0.15"><circle cx="1450" cy="120" r="160"/><circle cx="120" cy="820" r="180"/></g>
+<g transform="translate(260 520)"><rect x="-110" y="0" width="220" height="30" fill="#7c2d12"/><rect x="-110" y="-120" width="220" height="30" fill="#7c2d12"/><g stroke="#7c2d12" stroke-width="14"><line x1="-100" y1="30" x2="-130" y2="230"/><line x1="100" y1="30" x2="130" y2="230"/><line x1="-100" y1="-120" x2="-100" y2="0"/><line x1="100" y1="-120" x2="100" y2="0"/></g>
+<path d="M-70 -200 L-40 -150 L0 -210 L40 -150 L70 -200 L60 -130 L-60 -130Z" fill="#fde047" stroke="#a16207" stroke-width="5"/></g>
+<g transform="translate(590 470)"><path d="M-20 -170 Q90 0 -20 170" stroke="#78350f" stroke-width="14" fill="none"/><line x1="-20" y1="-170" x2="-20" y2="170" stroke="#fef3c7" stroke-width="4"/><line x1="-60" y1="0" x2="140" y2="0" stroke="#1f2937" stroke-width="8"/><path d="M140 0 l-30 -18 v36z" fill="#1f2937"/>
+<circle cx="-110" cy="160" r="70" fill="#1f2937"/><circle cx="-110" cy="160" r="22" fill="#9ca3af"/></g>
+<g transform="translate(900 470)"><path d="M-90 20 a90 90 0 0 1 180 0" stroke="#111827" stroke-width="18" fill="none"/><rect x="-115" y="10" width="50" height="90" rx="20" fill="#111827"/><rect x="65" y="10" width="50" height="90" rx="20" fill="#111827"/><text x="-40" y="-40" font-size="80" fill="#fff">♪</text></g>
+<rect x="760" y="610" width="290" height="90" rx="14" fill="#111827"/><text x="782" y="672" font-size="50" font-weight="bold" fill="#4ade80">200 MN</text>
+<g transform="translate(1250 470) rotate(-8)"><rect x="-150" y="-70" width="300" height="140" rx="14" fill="#fef3c7" stroke="#7c2d12" stroke-width="5" stroke-dasharray="12 8"/><text x="0" y="14" font-size="36" font-weight="bold" fill="#be123c" text-anchor="middle">CORPORATE?</text></g>
+<g transform="translate(1340 720)"><path d="M-60 -60 h120 l-15 120 h-90z" fill="#fff"/><path d="M-60 -60 h120 l-6 40 h-108z" fill="#92400e"/><path d="M60 -30 a30 30 0 0 1 0 50" stroke="#fff" stroke-width="12" fill="none"/></g>
+<g transform="translate(180 760)"><path d="M0 0 h150 a30 30 0 0 1 30 30 v20 h-210 v-20 a30 30 0 0 1 30 -30z" fill="#fff"/><path d="M30 60 l30 40 h60 l30 -40" fill="#fff"/></g>
+<text x="80" y="140" font-size="96" font-weight="bold" fill="#fff">Bollywood Gupshup</text>
+<text x="80" y="210" font-size="44" fill="#fef3c7">Chatpati baatein, 21 December</text>
+</svg>

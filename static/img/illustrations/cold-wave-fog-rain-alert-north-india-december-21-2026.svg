@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="'Trebuchet MS', Arial, sans-serif">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#94a3b8"/><stop offset="1" stop-color="#e2e8f0"/></linearGradient></defs>
+<rect width="1600" height="900" fill="url(#g)"/>
+<path d="M0 520 L260 300 L420 420 L600 240 L820 470 L0 470Z" fill="#64748b"/>
+<path d="M200 350 L260 300 L320 350 L290 345 L260 360 L230 345Z M540 300 L600 240 L660 300 L630 292 L600 310 L570 292Z" fill="#fff"/>
+<g fill="#475569"><ellipse cx="1150" cy="170" rx="170" ry="60"/><ellipse cx="1260" cy="140" rx="120" ry="60"/><ellipse cx="1040" cy="150" rx="100" ry="50"/></g>
+<g stroke="#1d4ed8" stroke-width="6" stroke-linecap="round"><line x1="1050" y1="240" x2="1035" y2="290"/><line x1="1120" y1="240" x2="1105" y2="290"/><line x1="1190" y1="240" x2="1175" y2="290"/><line x1="1260" y1="240" x2="1245" y2="290"/><line x1="1330" y1="230" x2="1315" y2="280"/></g>
+<path d="M0 900 L700 520 L900 520 L1600 900Z" fill="#334155"/>
+<g fill="#fde68a"><rect x="790" y="560" width="14" height="40"/><rect x="785" y="650" width="22" height="60"/><rect x="775" y="780" width="40" height="90"/></g>
+<rect x="0" y="420" width="1600" height="480" fill="#f1f5f9" opacity="0.55"/>
+<g><circle cx="740" cy="560" r="22" fill="#fef9c3" opacity="0.9"/><circle cx="860" cy="560" r="22" fill="#fef9c3" opacity="0.9"/><rect x="715" y="565" width="170" height="60" rx="14" fill="#1e293b" opacity="0.7"/></g>
+<g transform="translate(1340 380)"><rect x="-30" y="0" width="60" height="330" rx="30" fill="#fff" stroke="#0f172a" stroke-width="6"/><circle cx="0" cy="360" r="55" fill="#2563eb" stroke="#0f172a" stroke-width="6"/><rect x="-14" y="190" width="28" height="170" fill="#2563eb"/>
+<text x="-210" y="200" font-size="72" font-weight="bold" fill="#1e3a8a">4.5°C</text></g>
+<rect x="60" y="40" width="760" height="190" rx="20" fill="#0f172a" opacity="0.85"/>
+<text x="95" y="120" font-size="62" font-weight="bold" fill="#fff">Fog, cold, snow, rain</text>
+<text x="95" y="190" font-size="40" fill="#bae6fd">North India, 21 to 25 December</text>
+</svg>

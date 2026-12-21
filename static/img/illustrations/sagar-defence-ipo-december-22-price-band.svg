@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="'Trebuchet MS', Arial, sans-serif">
+<defs><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0c4a6e"/><stop offset="1" stop-color="#0369a1"/></linearGradient></defs>
+<rect width="1600" height="900" fill="url(#s)"/>
+<rect y="560" width="1600" height="340" fill="#075985"/>
+<g stroke="#7dd3fc" stroke-width="4" fill="none" opacity="0.6"><path d="M0 620 q50 -20 100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0"/><path d="M0 720 q50 -20 100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0"/></g>
+<g transform="translate(150 520)"><path d="M0 60 L420 60 L380 120 L30 120Z" fill="#e2e8f0"/><rect x="130" y="10" width="160" height="50" rx="8" fill="#94a3b8"/><rect x="170" y="-30" width="20" height="40" fill="#334155"/><circle cx="180" cy="-36" r="12" fill="#ef4444"/></g>
+<g transform="translate(470 290)"><rect x="-70" y="-14" width="140" height="28" rx="14" fill="#cbd5e1"/><g stroke="#cbd5e1" stroke-width="10"><line x1="-60" y1="0" x2="-110" y2="-30"/><line x1="60" y1="0" x2="110" y2="-30"/><line x1="-60" y1="0" x2="-110" y2="30"/><line x1="60" y1="0" x2="110" y2="30"/></g><g fill="#1e293b"><ellipse cx="-110" cy="-30" rx="40" ry="8"/><ellipse cx="110" cy="-30" rx="40" ry="8"/><ellipse cx="-110" cy="30" rx="40" ry="8"/><ellipse cx="110" cy="30" rx="40" ry="8"/></g></g>
+<rect x="900" y="250" width="600" height="420" rx="24" fill="#020617"/>
+<text x="940" y="320" font-size="36" fill="#94a3b8">PRICE BAND</text>
+<text x="940" y="420" font-size="96" font-weight="bold" fill="#4ade80">₹93 – 98</text>
+<polyline points="940,600 1020,560 1100,580 1180,520 1260,540 1340,470 1460,450" fill="none" stroke="#4ade80" stroke-width="8"/>
+<rect x="1240" y="160" width="260" height="70" rx="10" fill="#f59e0b"/><text x="1265" y="208" font-size="36" font-weight="bold" fill="#020617">22–24 Dec</text>
+<text x="80" y="130" font-size="80" font-weight="bold" fill="#fff">Sagar Defence IPO</text>
+<text x="80" y="195" font-size="42" fill="#bae6fd">₹3,409.50 crore issue, plus 5 more this week</text>
+</svg>

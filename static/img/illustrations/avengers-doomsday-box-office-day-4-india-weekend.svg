@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="'Trebuchet MS', Arial, sans-serif">
+<rect width="1600" height="900" fill="#1a0b2e"/>
+<rect x="120" y="230" width="1000" height="520" rx="16" fill="#4c1d95"/><rect x="150" y="260" width="940" height="460" rx="8" fill="#2e1065"/>
+<g fill="#a855f7"><rect x="230" y="560" width="140" height="130"/><rect x="450" y="610" width="140" height="80"/><rect x="670" y="590" width="140" height="100"/><rect x="890" y="585" width="140" height="105"/></g>
+<rect x="230" y="380" width="140" height="310" fill="#c084fc"/><rect x="450" y="520" width="140" height="170" fill="#c084fc"/><rect x="670" y="495" width="140" height="195" fill="#c084fc"/><rect x="890" y="490" width="140" height="200" fill="#e9d5ff"/>
+<g font-size="30" fill="#f5f3ff"><text x="260" y="370">Day 1</text><text x="480" y="510">Day 2</text><text x="700" y="485">Day 3</text><text x="920" y="480">Day 4</text></g>
+<rect x="1180" y="240" width="340" height="170" rx="18" fill="#020617" stroke="#facc15" stroke-width="4"/><text x="1205" y="320" font-size="64" font-weight="bold" fill="#facc15">₹358 Cr</text><text x="1205" y="380" font-size="30" fill="#e2e8f0">4-day India net</text>
+<g transform="translate(1300 560)"><path d="M-90 0 L90 0 L65 220 L-65 220Z" fill="#ef4444"/><g fill="#fff"><path d="M-55 0 L-35 220 L-15 220 L-25 0Z M15 0 L25 220 L45 220 L55 0Z"/></g><g fill="#fef3c7"><circle cx="-60" cy="-10" r="32"/><circle cx="-10" cy="-30" r="36"/><circle cx="45" cy="-12" r="32"/><circle cx="10" cy="5" r="28"/></g></g>
+<g transform="translate(160 800)"><rect width="260" height="60" rx="30" fill="#0ea5e9"/><circle cx="70" cy="30" r="20" fill="#020617"/><circle cx="190" cy="30" r="20" fill="#020617"/></g>
+<rect x="460" y="790" width="300" height="80" rx="10" fill="#f8fafc"/><text x="480" y="845" font-size="38" font-weight="bold" fill="#1a0b2e">Next: 24 Dec</text>
+<text x="120" y="130" font-size="76" font-weight="bold" fill="#fff">Doomsday's big weekend</text>
+<text x="120" y="195" font-size="40" fill="#d8b4fe">Sunday beat Saturday at the India box office</text>
+</svg>
