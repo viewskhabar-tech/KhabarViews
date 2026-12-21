@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="'Comic Sans MS', 'Trebuchet MS', sans-serif">
+<rect width="1600" height="900" fill="#fde68a"/>
+<g fill="#fff" opacity="0.5"><circle cx="160" cy="140" r="90"/><circle cx="1460" cy="760" r="120"/><circle cx="1450" cy="130" r="60"/></g>
+<!-- phone -->
+<g transform="translate(530,30)">
+<rect width="560" height="850" rx="50" fill="#111"/>
+<rect x="22" y="22" width="516" height="806" rx="34" fill="#efe7dd"/>
+<rect x="22" y="22" width="516" height="110" rx="34" fill="#075e54"/><rect x="22" y="80" width="516" height="52" fill="#075e54"/>
+<text x="60" y="86" font-size="34" fill="#fff" font-weight="bold">Sharma Parivaar 🙏🌹</text>
+<text x="60" y="120" font-size="20" fill="#d1fae5">Papa, Mummy, Dadi, Mama ji, Fufa ji...</text>
+<rect x="44" y="160" width="470" height="150" rx="14" fill="#fff"/>
+<text x="62" y="196" font-size="22" fill="#b45309" font-weight="bold">Dadi</text>
+<text x="62" y="236" font-size="27" fill="#111">"AI companion"</text>
+<text x="62" y="276" font-size="27" fill="#111">kya hota hai?</text>
+<rect x="100" y="330" width="414" height="150" rx="14" fill="#d9fdd3"/>
+<text x="118" y="366" font-size="22" fill="#075e54" font-weight="bold">Chintu</text>
+<text x="118" y="406" font-size="25" fill="#111">Jo hamesha reply kare,</text>
+<text x="118" y="446" font-size="25" fill="#111">kabhi naraaz na ho.</text>
+<rect x="44" y="500" width="470" height="150" rx="14" fill="#fff"/>
+<text x="62" y="536" font-size="22" fill="#b45309" font-weight="bold">Dadi</text>
+<text x="62" y="580" font-size="30" fill="#111" font-weight="bold">Achha. Matlab</text>
+<text x="62" y="624" font-size="30" fill="#111" font-weight="bold">Fufa ji ka ulta.</text>
+<rect x="44" y="672" width="300" height="60" rx="14" fill="#fff"/>
+<text x="62" y="710" font-size="26" fill="#111">😂😂😂 (Papa)</text>
+<rect x="160" y="752" width="250" height="42" rx="21" fill="#e2f0fb"/>
+<text x="285" y="780" font-size="20" fill="#334155" text-anchor="middle">Fufa ji is typing...</text>
+</g>
+<!-- Dadi left -->
+<g transform="translate(270,360)">
+<rect x="-80" y="170" width="160" height="300" rx="50" fill="#a855f7"/>
+<path d="M-80 220 Q0 160 80 220 L80 300 L-80 300Z" fill="#f3e8ff" opacity="0.6"/>
+<circle cx="0" cy="100" r="72" fill="#f2c094"/>
+<path d="M-74 92 Q0 0 74 92 Q70 40 0 30 Q-70 40 -74 92Z" fill="#e5e7eb"/>
+<circle cx="0" cy="30" r="26" fill="#e5e7eb"/>
+<g fill="none" stroke="#111" stroke-width="5"><circle cx="-26" cy="100" r="18"/><circle cx="26" cy="100" r="18"/><line x1="-8" y1="100" x2="8" y2="100"/></g>
+<circle cx="-26" cy="100" r="5"/><circle cx="26" cy="100" r="5"/>
+<path d="M-22 140 Q0 158 22 140" stroke="#7c2d12" stroke-width="5" fill="none"/>
+<rect x="40" y="230" width="60" height="100" rx="10" fill="#111"/>
+<rect x="46" y="238" width="48" height="80" rx="6" fill="#93c5fd"/>
+<text x="0" y="520" font-size="34" fill="#111" text-anchor="middle" font-weight="bold">Dadi</text>
+</g>
+<!-- Fufa right -->
+<g transform="translate(1330,330)">
+<rect x="-90" y="180" width="180" height="300" rx="50" fill="#64748b"/>
+<circle cx="0" cy="110" r="74" fill="#e0ac7d"/>
+<path d="M-74 92 Q0 20 74 92 Q60 50 0 44 Q-60 50 -74 92Z" fill="#334155"/>
+<g stroke="#111" stroke-width="7" stroke-linecap="round"><line x1="-44" y1="86" x2="-12" y2="98"/><line x1="44" y1="86" x2="12" y2="98"/></g>
+<circle cx="-26" cy="112" r="6"/><circle cx="26" cy="112" r="6"/>
+<path d="M-34 140 Q0 128 34 140" stroke="#334155" stroke-width="12" fill="none" stroke-linecap="round"/>
+<path d="M-24 162 Q0 148 24 162" stroke="#7c2d12" stroke-width="5" fill="none"/>
+<path d="M-90 280 L90 260 L90 300 L-90 320Z" fill="#475569"/>
+<text x="0" y="530" font-size="34" fill="#111" text-anchor="middle" font-weight="bold">Fufa ji</text>
+<!-- chatbot -->
+<g transform="translate(-200,-240)">
+<rect x="0" y="0" width="210" height="160" rx="22" fill="#fff" stroke="#111" stroke-width="5"/>
+<circle cx="70" cy="62" r="12" fill="#111"/><circle cx="140" cy="62" r="12" fill="#111"/>
+<path d="M60 96 Q105 130 150 96" stroke="#111" stroke-width="6" fill="none"/>
+<text x="105" y="200" font-size="32" fill="#16a34a" text-anchor="middle" font-weight="bold">"Sorry 🙏"</text>
+</g>
+</g>
+</svg>
