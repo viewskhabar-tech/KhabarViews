@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="'Trebuchet MS', Arial, sans-serif">
+<rect width="1600" height="900" fill="#2a0a12"/><circle cx="430" cy="520" r="330" fill="#4a1220"/>
+<text x="90" y="130" font-size="76" font-weight="bold" fill="#fde68a" text-anchor="start">King: ₹33 crore in advance</text>
+<text x="90" y="195" font-size="40" font-weight="normal" fill="#fca5a5" text-anchor="start">Opening-day advance vs earlier SRK films</text>
+<g transform="translate(412 700) rotate(-4)"><rect x="-220" y="-45" width="440" height="90" rx="12" fill="#fbbf24" stroke="#7c2d12" stroke-width="5"/><line x1="120" y1="-45" x2="120" y2="45" stroke="#7c2d12" stroke-width="5" stroke-dasharray="10 8"/></g>
+<g transform="translate(430 638) rotate(0)"><rect x="-220" y="-45" width="440" height="90" rx="12" fill="#fde68a" stroke="#7c2d12" stroke-width="5"/><line x1="120" y1="-45" x2="120" y2="45" stroke="#7c2d12" stroke-width="5" stroke-dasharray="10 8"/></g>
+<g transform="translate(448 576) rotate(4)"><rect x="-220" y="-45" width="440" height="90" rx="12" fill="#f59e0b" stroke="#7c2d12" stroke-width="5"/><line x1="120" y1="-45" x2="120" y2="45" stroke="#7c2d12" stroke-width="5" stroke-dasharray="10 8"/><text x="-50" y="14" font-size="40" font-weight="bold" fill="#7c2d12" text-anchor="middle">24 DECEMBER</text>
+</g>
+<path d="M250 500 L220 300 L330 400 L430 260 L530 400 L640 300 L610 500z" fill="#fcd34d" stroke="#b45309" stroke-width="8" stroke-linejoin="round"/><rect x="246" y="488" width="368" height="40" rx="10" fill="#f59e0b"/><g fill="#dc2626"><circle cx="430" cy="430" r="24"/><circle cx="320" cy="450" r="16"/><circle cx="540" cy="450" r="16"/></g>
+<line x1="860" y1="780" x2="1510" y2="780" stroke="#fca5a5" stroke-width="5"/>
+<rect x="890" y="610" width="115" height="170" rx="6" fill="#9f6b76"/><text x="947" y="595.49" font-size="36" font-weight="bold" fill="#fff" text-anchor="middle">₹15.4</text>
+<text x="947" y="825" font-size="34" font-weight="bold" fill="#fff" text-anchor="middle">Dunki</text>
+<rect x="1045" y="600" width="115" height="180" rx="6" fill="#fbbf24"/><text x="1102" y="584.93" font-size="36" font-weight="bold" fill="#fff" text-anchor="middle">₹16.4</text>
+<text x="1102" y="825" font-size="34" font-weight="bold" fill="#fde68a" text-anchor="middle">King</text>
+<rect x="1200" y="428" width="115" height="352" rx="6" fill="#9f6b76"/><text x="1257" y="412.89000000000004" font-size="36" font-weight="bold" fill="#fff" text-anchor="middle">₹32.0</text>
+<text x="1257" y="825" font-size="34" font-weight="bold" fill="#fff" text-anchor="middle">Pathaan</text>
+<rect x="1355" y="332" width="115" height="448" rx="6" fill="#9f6b76"/><text x="1412" y="316.75" font-size="36" font-weight="bold" fill="#fff" text-anchor="middle">₹40.8</text>
+<text x="1412" y="825" font-size="34" font-weight="bold" fill="#fff" text-anchor="middle">Jawan</text>
+<text x="1190" y="875" font-size="28" font-weight="normal" fill="#fca5a5" text-anchor="middle">₹ crore. King so far, two days left</text>
+</svg>

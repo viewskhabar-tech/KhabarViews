@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="'Trebuchet MS', Arial, sans-serif">
+<rect width="1600" height="900" fill="#e6f4f1"/>
+<text x="90" y="130" font-size="78" font-weight="bold" fill="#0f3d3e" text-anchor="start">Ebola in DR Congo</text>
+<text x="90" y="195" font-size="40" font-weight="normal" fill="#1d7874" text-anchor="start">WHO seeks a truce as vaccine trials expand</text>
+<g transform="translate(430 560)"><circle r="270" fill="#8ecae6"/><path d="M-60 -200 L40 -205 L95 -150 L125 -80 L175 -65 L120 20 L95 90 L70 160 L20 205 L-15 160 L-30 70 L-55 10 L-130 0 L-165 -60 L-140 -140z" fill="#52796f"/><circle cx="35" cy="5" r="28" fill="#dc2626"/><circle cx="35" cy="5" r="52" fill="none" stroke="#dc2626" stroke-width="6"/></g>
+<g transform="translate(830 330)"><rect x="40" y="0" width="140" height="50" rx="8" fill="#1d7874"/><rect x="60" y="50" width="100" height="30" fill="#94a3b8"/><path d="M60 80 H160 L210 140 V440 a24 24 0 0 1 -24 24 H34 a24 24 0 0 1 -24 -24 V140z" fill="#fff" stroke="#0f3d3e" stroke-width="6"/><rect x="13" y="200" width="194" height="150" fill="#ffd166"/><text x="110" y="265" font-size="34" font-weight="bold" fill="#0f3d3e" text-anchor="middle">VACCINE</text>
+<text x="110" y="315" font-size="28" font-weight="normal" fill="#0f3d3e" text-anchor="middle">trial stage</text>
+</g>
+<g transform="translate(1190 640) rotate(-35)"><rect x="-120" y="-34" width="260" height="68" rx="10" fill="#fff" stroke="#0f3d3e" stroke-width="6"/><rect x="-116" y="-30" width="140" height="60" fill="#5eead4"/><rect x="140" y="-8" width="70" height="16" fill="#0f3d3e"/><rect x="205" y="-40" width="16" height="80" rx="6" fill="#0f3d3e"/><line x1="-120" y1="0" x2="-230" y2="0" stroke="#64748b" stroke-width="7"/></g>
+<g transform="translate(1370 320)"><circle r="105" fill="#fff"/><path d="M-22 -65 h44 v43 h43 v44 h-43 v43 h-44 v-43 h-43 v-44 h43z" fill="#1d7874"/></g>
+<text x="1390" y="820" font-size="36" font-weight="bold" fill="#1d7874" text-anchor="middle">Doses made in India</text>
+</svg>
