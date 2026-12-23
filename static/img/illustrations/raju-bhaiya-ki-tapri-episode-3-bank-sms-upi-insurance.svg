@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="DejaVu Sans, Arial, sans-serif"><defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#475569"/><stop offset="1" stop-color="#cbd5e1"/></linearGradient></defs>
+<rect width="1600" height="900" fill="url(#sky)"/>
+<circle cx="1420" cy="560" r="90" fill="#fef3c7" opacity=".8"/>
+<rect x="0" y="640" width="1600" height="260" fill="#78716c"/>
+<rect x="30" y="250" width="40" height="420" fill="#57534e"/><rect x="330" y="250" width="40" height="420" fill="#57534e"/>
+<rect x="10" y="215" width="380" height="70" rx="8" fill="#1e3a8a"/><text x="200" y="262" font-size="34" text-anchor="middle" fill="#fde68a" font-weight="bold">SHANTI KUNJ CHS</text>
+<path d="M70 640 V330 M110 640 V330 M150 640 V330 M190 640 V330 M230 640 V330 M270 640 V330 M310 640 V330" stroke="#a8a29e" stroke-width="8"/>
+<g>
+<path d="M690 520 Q690 400 760 400 Q830 400 830 520Z" fill="#f8fafc"/>
+<circle cx="760" cy="330" r="56" fill="#f5c6a0" stroke="#7c2d12" stroke-width="4"/>
+<path d="M704 324 Q760 235 816 324 Q800 280 760 280 Q720 280 704 324Z" fill="#111827"/>
+<circle cx="740" cy="330" r="6" fill="#1f2937"/><circle cx="780" cy="330" r="6" fill="#1f2937"/>
+<path d="M742 352 q18 16 36 0" stroke="#7c2d12" stroke-width="5" fill="none"/><path d="M735 352 q25 -14 50 0 q-25 8 -50 0Z" fill="#111827"/><path d="M704 268 Q730 200 850 222 Q800 232 816 268Z" fill="#dc2626"/><circle cx="856" cy="226" r="15" fill="#fff"/><rect x="694" y="256" width="132" height="26" rx="13" fill="#fff"/>
+<text x="760" y="556" font-size="25" text-anchor="middle" fill="#fff" font-weight="bold"></text>
+</g><rect x="430" y="480" width="660" height="240" rx="14" fill="#b45309"/><rect x="430" y="480" width="660" height="30" fill="#92400e"/>
+<rect x="470" y="545" width="580" height="120" rx="10" fill="#fef3c7" stroke="#92400e" stroke-width="5"/>
+<text x="760" y="598" font-size="44" text-anchor="middle" fill="#7c2d12" font-weight="bold">RAJU BHAIYA KI TAPRI</text>
+<text x="760" y="645" font-size="32" text-anchor="middle" fill="#7c2d12">Cutting ₹15 · Gyaan free</text>
+<circle cx="500" cy="760" r="40" fill="#1f2937"/><circle cx="1020" cy="760" r="40" fill="#1f2937"/>
+<!-- kettle -->
+<path d="M880 480 q0 -70 60 -70 q60 0 60 70Z" fill="#9ca3af" stroke="#374151" stroke-width="5"/><path d="M1000 445 l50 -30" stroke="#374151" stroke-width="12"/>
+<path d="M920 395 q-20 -30 0 -60 q20 -30 0 -60 M960 395 q-20 -30 0 -60 q20 -30 0 -60" stroke="#fff" stroke-width="6" fill="none" opacity=".8"/>
+<g fill="#fff" stroke="#78350f" stroke-width="3"><rect x="680" y="445" width="30" height="36" rx="4"/><rect x="720" y="445" width="30" height="36" rx="4"/><rect x="760" y="445" width="30" height="36" rx="4"/></g>
+<rect x="60" y="390" width="290" height="190" rx="8" fill="#fff" stroke="#b91c1c" stroke-width="6"/><text x="205" y="434" font-size="34" text-anchor="middle" fill="#b91c1c" font-weight="bold">NOTICE</text><text x="205" y="482" font-size="30" text-anchor="middle" fill="#111" font-weight="bold">Santa:</text><text x="205" y="522" font-size="27" text-anchor="middle" fill="#111" font-weight="bold">visitor parking</text><text x="205" y="562" font-size="32" text-anchor="middle" fill="#b91c1c" font-weight="bold">₹200</text><g transform="translate(-40 0)">
+<path d="M1190 660 Q1190 540 1260 540 Q1330 540 1330 660Z" fill="#7c3aed"/>
+<circle cx="1260" cy="470" r="54" fill="#f5c6a0" stroke="#7c2d12" stroke-width="4"/>
+<path d="M1204 462 Q1210 400 1260 405 Q1320 400 1318 465 Q1300 430 1270 440 Q1240 425 1204 462Z" fill="#111827"/>
+<circle cx="1240" cy="472" r="6" fill="#1f2937"/><circle cx="1280" cy="472" r="6" fill="#1f2937"/>
+<path d="M1244 494 q16 8 32 0" stroke="#7c2d12" stroke-width="5" fill="none"/>
+<rect x="1150" y="560" width="46" height="80" rx="8" fill="#111827"/><rect x="1156" y="568" width="34" height="56" fill="#38bdf8"/>
+<text x="1260" y="696" font-size="27" text-anchor="middle" fill="#fff" font-weight="bold">Chintu</text>
+<rect x="1086" y="520" width="116" height="140" rx="12" fill="#111827"/><rect x="1096" y="532" width="96" height="112" fill="#e0f2fe"/><text x="1144" y="578" font-size="28" text-anchor="middle" fill="#111" font-weight="bold">SMS</text><text x="1144" y="626" font-size="44" text-anchor="middle" fill="#16a34a" font-weight="bold">0</text></g><g><path d="M1385 700 Q1385 530 1465 530 Q1545 530 1545 700Z" fill="#be185d"/><path d="M1415 545 Q1470 640 1540 690" stroke="#fde047" stroke-width="16" fill="none"/><circle cx="1465" cy="455" r="58" fill="#f5c6a0" stroke="#7c2d12" stroke-width="4"/><circle cx="1465" cy="392" r="28" fill="#111827"/><path d="M1406 450 Q1410 392 1465 392 Q1522 392 1524 450 Q1490 418 1465 418 Q1438 418 1406 450Z" fill="#111827"/><circle cx="1465" cy="430" r="6" fill="#dc2626"/><path d="M1428 440 l24 8 M1502 440 l-24 8" stroke="#111827" stroke-width="6"/><circle cx="1443" cy="460" r="6" fill="#1f2937"/><circle cx="1487" cy="460" r="6" fill="#1f2937"/><path d="M1448 488 h34" stroke="#7c2d12" stroke-width="6"/><path d="M1398 610 Q1465 655 1532 600 M1398 630 Q1465 590 1532 630" stroke="#f5c6a0" stroke-width="20" fill="none" stroke-linecap="round"/><text x="1465" y="736" font-size="27" text-anchor="middle" fill="#fff" font-weight="bold">Mummy</text></g><g fill="#f1f5f9"><rect y="655" width="1600" height="26" opacity=".25"/><rect y="800" width="1600" height="30" opacity=".25"/></g><rect x="690" y="14" width="890" height="186" rx="30" fill="#fff" stroke="#111" stroke-width="5"/><path d="M880 197 L845 250 L960 197Z" fill="#fff" stroke="#111" stroke-width="5"/><rect x="883" y="188" width="74" height="12" fill="#fff"/><text x="1135" y="88" font-size="46" text-anchor="middle" fill="#111" font-weight="bold">Bank ne SMS band kiya hai beta,</text><text x="1135" y="160" font-size="54" text-anchor="middle" fill="#b91c1c" font-weight="bold">Mummy ne nahi.</text><rect x="0" y="840" width="1600" height="60" fill="#1c1917"/><text x="40" y="881" font-size="30" fill="#fde68a">Raju Bhaiya ki Tapri · Episode 3 · Har Thursday · Satire</text></svg>
