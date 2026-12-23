@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="'Trebuchet MS', Arial, sans-serif">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1e40af"/><stop offset="1" stop-color="#0891b2"/></linearGradient></defs><rect width="1600" height="900" fill="url(#g)"/><g fill="#fff" opacity="0.08"><circle cx="1480" cy="110" r="200"/><circle cx="90" cy="850" r="210"/></g>
+<text x="80" y="130" font-size="84" font-weight="bold" fill="#fff" text-anchor="start">India Women sweep it 3-0</text>
+<text x="80" y="195" font-size="42" font-weight="bold" fill="#fde68a" text-anchor="start">3rd ODI, Bloemfontein</text>
+<g transform="translate(380 560)"><g transform="rotate(-32)"><rect x="-16" y="-290" width="32" height="150" rx="12" fill="#1f2937"/><path d="M-48 -140 H48 V200 Q48 240 0 240 Q-48 240 -48 200z" fill="#fcd34d" stroke="#92400e" stroke-width="6"/></g><g transform="rotate(32)"><rect x="-16" y="-290" width="32" height="150" rx="12" fill="#1f2937"/><path d="M-48 -140 H48 V200 Q48 240 0 240 Q-48 240 -48 200z" fill="#fcd34d" stroke="#92400e" stroke-width="6"/></g></g><g transform="translate(380 330)"><circle r="58" fill="#f8fafc" stroke="#cbd5e1" stroke-width="4"/><path d="M-16 -55 Q14 0 -16 55 M16 -55 Q46 0 16 55" transform="translate(-15 0)" fill="none" stroke="#dc2626" stroke-width="5" stroke-dasharray="9 6"/></g>
+<g transform="translate(760 270)"><rect width="740" height="500" rx="26" fill="#0f172a" stroke="#fde68a" stroke-width="8"/><text x="50" y="110" font-size="58" font-weight="bold" fill="#fff" text-anchor="start">INDIA</text>
+<text x="690" y="110" font-size="74" font-weight="bold" fill="#4ade80" text-anchor="end">378/5</text>
+<text x="50" y="215" font-size="58" font-weight="bold" fill="#fff" text-anchor="start">S AFRICA</text>
+<text x="690" y="215" font-size="74" font-weight="bold" fill="#f87171" text-anchor="end">224</text>
+<rect x="50" y="255" width="640" height="4" fill="#475569"/><text x="370" y="345" font-size="60" font-weight="bold" fill="#fde68a" text-anchor="middle">Won by 154 runs</text>
+<text x="370" y="425" font-size="37" font-weight="bold" fill="#fff" text-anchor="middle">Mandhana 137  |  Shafali 131 &amp; 4/31</text>
+</g>
+</svg>

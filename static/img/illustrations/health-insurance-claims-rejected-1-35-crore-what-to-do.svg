@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="'Trebuchet MS', Arial, sans-serif">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9f1239"/><stop offset="1" stop-color="#e11d48"/></linearGradient></defs><rect width="1600" height="900" fill="url(#g)"/><g fill="#fff" opacity="0.08"><circle cx="1480" cy="110" r="200"/><circle cx="90" cy="850" r="210"/></g>
+<text x="80" y="130" font-size="80" font-weight="bold" fill="#fff" text-anchor="start">Health claim rejected?</text>
+<text x="80" y="195" font-size="42" font-weight="bold" fill="#fecdd3" text-anchor="start">1.35 crore were, in five years</text>
+<g transform="translate(130 280) rotate(-3)"><rect width="560" height="540" rx="18" fill="#fff"/><text x="40" y="75" font-size="42" font-weight="bold" fill="#1f2937" text-anchor="start">CLAIM FORM</text>
+<rect x="440" y="28" width="80" height="80" rx="12" fill="#dc2626"/><path d="M470 44 h20 v18 h18 v20 h-18 v18 h-20 v-18 h-18 v-20 h18z" fill="#fff"/><g fill="#cbd5e1"><rect x="40" y="130" width="400" height="20" rx="8"/><rect x="40" y="182" width="470" height="20" rx="8"/><rect x="40" y="234" width="360" height="20" rx="8"/><rect x="40" y="286" width="440" height="20" rx="8"/><rect x="40" y="338" width="300" height="20" rx="8"/><rect x="40" y="390" width="460" height="20" rx="8"/></g><g transform="translate(290 300) rotate(-14)"><rect x="-215" y="-60" width="430" height="120" rx="14" fill="#fff" stroke="#dc2626" stroke-width="12"/><text x="0" y="26" font-size="72" font-weight="bold" fill="#dc2626" text-anchor="middle">REJECTED</text>
+</g></g>
+<g transform="translate(1160 540)"><path d="M0 -250 L210 -180 V20 Q210 190 0 270 Q-210 190 -210 20 V-180 Z" fill="#16a34a" stroke="#fff" stroke-width="12"/><text x="0" y="90" font-size="250" font-weight="bold" fill="#fff" text-anchor="middle">₹</text>
+</g>
+<text x="1160" y="865" font-size="40" font-weight="bold" fill="#fff" text-anchor="middle">You can appeal, free</text>
+<g fill="none" stroke="#1f2937" stroke-width="16" stroke-linecap="round" transform="translate(790 330)"><path d="M0 0 V120 Q0 200 60 200 Q120 200 120 120 V0 M60 200 V330 Q60 400 120 400"/></g><circle cx="935" cy="730" r="36" fill="#d1d5db" stroke="#1f2937" stroke-width="12"/></svg>
