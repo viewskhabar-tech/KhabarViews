@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="'Trebuchet MS', Arial, sans-serif">
+<rect x="0" y="0" width="1600" height="900" rx="0" fill="#f0f9ff" />
+<text x="80" y="125" font-size="72" font-weight="bold" fill="#0c4a6e" text-anchor="start">How much of your income</text>
+<text x="80" y="205" font-size="72" font-weight="bold" fill="#0c4a6e" text-anchor="start">goes to the home EMI?</text>
+<rect x="100" y="328" width="130" height="462" rx="10" fill="#dc2626" />
+<text x="165" y="312" font-size="46" font-weight="bold" fill="#0c4a6e" text-anchor="middle">70%</text>
+<text x="165" y="835" font-size="31" font-weight="bold" fill="#0c4a6e" text-anchor="middle">Mumbai</text>
+<rect x="282" y="335" width="130" height="455" rx="10" fill="#dc2626" />
+<text x="347" y="319" font-size="46" font-weight="bold" fill="#0c4a6e" text-anchor="middle">69%</text>
+<text x="347" y="835" font-size="31" font-weight="bold" fill="#0c4a6e" text-anchor="middle">NCR</text>
+<rect x="464" y="519" width="130" height="271" rx="10" fill="#0284c7" />
+<text x="529" y="503" font-size="46" font-weight="bold" fill="#0c4a6e" text-anchor="middle">41%</text>
+<text x="529" y="835" font-size="31" font-weight="bold" fill="#0c4a6e" text-anchor="middle">Hyderabad</text>
+<rect x="646" y="539" width="130" height="251" rx="10" fill="#0284c7" />
+<text x="711" y="523" font-size="46" font-weight="bold" fill="#0c4a6e" text-anchor="middle">38%</text>
+<text x="711" y="835" font-size="31" font-weight="bold" fill="#0c4a6e" text-anchor="middle">Bengaluru</text>
+<rect x="828" y="599" width="130" height="191" rx="10" fill="#0284c7" />
+<text x="893" y="583" font-size="46" font-weight="bold" fill="#0c4a6e" text-anchor="middle">29%</text>
+<text x="893" y="835" font-size="31" font-weight="bold" fill="#0c4a6e" text-anchor="middle">Chennai</text>
+<rect x="1010" y="605" width="130" height="185" rx="10" fill="#0284c7" />
+<text x="1075" y="589" font-size="46" font-weight="bold" fill="#0c4a6e" text-anchor="middle">28%</text>
+<text x="1075" y="835" font-size="31" font-weight="bold" fill="#0c4a6e" text-anchor="middle">Pune</text>
+<rect x="1192" y="625" width="130" height="165" rx="10" fill="#0284c7" />
+<text x="1257" y="609" font-size="46" font-weight="bold" fill="#0c4a6e" text-anchor="middle">25%</text>
+<text x="1257" y="835" font-size="31" font-weight="bold" fill="#0c4a6e" text-anchor="middle">Kolkata</text>
+<rect x="1374" y="638" width="130" height="152" rx="10" fill="#0284c7" />
+<text x="1439" y="622" font-size="46" font-weight="bold" fill="#0c4a6e" text-anchor="middle">23%</text>
+<text x="1439" y="835" font-size="31" font-weight="bold" fill="#0c4a6e" text-anchor="middle">Ahmedabad</text>
+<path d="M70 790 H1530" fill="none" stroke="#0c4a6e" stroke-width="5"/>
+<path d="M70 460 H1530" fill="none" stroke="#f59e0b" stroke-width="6" stroke-dasharray="18 12"/>
+<text x="1530" y="444" font-size="36" font-weight="bold" fill="#b45309" text-anchor="end">50% limit</text>
+<g transform="translate(1270 60) "><path d="M0 130 L130 20 L260 130z" fill="#ea580c" />
+<rect x="35" y="125" width="190" height="130" rx="0" fill="#fed7aa" />
+<rect x="105" y="170" width="50" height="85" rx="0" fill="#7c2d12" />
+</g>
+<text x="80" y="880" font-size="28" font-weight="normal" fill="#475569" text-anchor="start">Source: Knight Frank Affordability Index 2026</text>
+</svg>

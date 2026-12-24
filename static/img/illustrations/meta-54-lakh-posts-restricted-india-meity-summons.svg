@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="'Trebuchet MS', Arial, sans-serif">
+<rect x="0" y="0" width="1600" height="900" rx="0" fill="#1e1b4b" />
+<text x="620" y="130" font-size="70" font-weight="bold" fill="#fff" text-anchor="start">Posts restricted in India</text>
+<text x="620" y="195" font-size="42" font-weight="normal" fill="#c7d2fe" text-anchor="start">Facebook and Instagram, every six months</text>
+<g transform="translate(130 80) "><rect x="0" y="0" width="390" height="740" rx="50" fill="#0f172a" stroke="#6366f1" stroke-width="6"/>
+<rect x="22" y="60" width="346" height="610" rx="18" fill="#fff" />
+<circle cx="70" cy="115" r="28" fill="#a5b4fc" />
+<rect x="115" y="92" width="170" height="18" rx="9" fill="#cbd5e1" />
+<rect x="115" y="122" width="110" height="16" rx="8" fill="#e2e8f0" />
+<rect x="42" y="165" width="306" height="300" rx="14" fill="#e2e8f0" />
+<circle cx="195" cy="275" r="58" fill="none" stroke="#dc2626" stroke-width="16"/>
+<path d="M155 316 L236 234" fill="none" stroke="#dc2626" stroke-width="16"/>
+<text x="195" y="385" font-size="31" font-weight="bold" fill="#1e1b4b" text-anchor="middle">Not available</text>
+<text x="195" y="428" font-size="31" font-weight="bold" fill="#1e1b4b" text-anchor="middle">in India</text>
+<rect x="42" y="495" width="306" height="18" rx="9" fill="#e2e8f0" />
+<rect x="42" y="530" width="240" height="18" rx="9" fill="#e2e8f0" />
+<rect x="42" y="600" width="130" height="44" rx="22" fill="#6366f1" />
+<text x="107" y="632" font-size="28" font-weight="bold" fill="#fff" text-anchor="middle">Why?</text>
+</g>
+<path d="M640 780 H1500" fill="none" stroke="#c7d2fe" stroke-width="5"/>
+<rect x="730" y="774" width="220" height="6" rx="0" fill="#fbbf24" />
+<text x="840" y="745" font-size="54" font-weight="bold" fill="#fbbf24" text-anchor="middle">41,357</text>
+<text x="840" y="835" font-size="36" font-weight="bold" fill="#fff" text-anchor="middle">Jul to Dec 2025</text>
+<rect x="1170" y="350" width="220" height="430" rx="12" fill="#f43f5e" />
+<text x="1280" y="325" font-size="64" font-weight="bold" fill="#fda4af" text-anchor="middle">54.4 lakh</text>
+<text x="1280" y="835" font-size="36" font-weight="bold" fill="#fff" text-anchor="middle">Jan to Jun 2026</text>
+<text x="1280" y="580" font-size="54" font-weight="bold" fill="#fff" text-anchor="middle">131x</text>
+</svg>

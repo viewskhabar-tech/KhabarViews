@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="'Trebuchet MS', Arial, sans-serif">
+<rect x="0" y="0" width="1600" height="900" rx="0" fill="#fff7ed" />
+<rect x="0" y="700" width="1600" height="200" rx="0" fill="#0e7490" />
+<text x="80" y="130" font-size="74" font-weight="bold" fill="#431407" text-anchor="start">Oil falls. Will petrol follow?</text>
+<text x="80" y="195" font-size="42" font-weight="normal" fill="#c2410c" text-anchor="start">Trump: no immediate plan to strike Iran</text>
+<g transform="translate(130 290) "><rect x="0" y="0" width="300" height="380" rx="24" fill="#1f2937" />
+<rect x="-12" y="40" width="324" height="24" rx="10" fill="#374151" />
+<rect x="-12" y="180" width="324" height="24" rx="10" fill="#374151" />
+<rect x="-12" y="320" width="324" height="24" rx="10" fill="#374151" />
+<text x="150" y="142" font-size="52" font-weight="bold" fill="#fff" text-anchor="middle">BRENT</text>
+<text x="150" y="282" font-size="58" font-weight="bold" fill="#fbbf24" text-anchor="middle">$90.65</text>
+</g>
+<path d="M540 330 L660 300 L760 380 L860 420 L980 560" fill="none" stroke="#dc2626" stroke-width="14" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1000 585 L940 560 L992 512z" fill="#dc2626" />
+<text x="660" y="275" font-size="40" font-weight="bold" fill="#431407" text-anchor="middle">$93.90</text>
+<text x="840" y="620" font-size="46" font-weight="bold" fill="#dc2626" text-anchor="middle">down 3.46%</text>
+<g transform="translate(640 690) "><path d="M-120 60 H360 L320 130 H-80z" fill="#7f1d1d" />
+<rect x="-90" y="20" width="60" height="42" rx="0" fill="#f8fafc" />
+<rect x="-20" y="34" width="320" height="28" rx="8" fill="#b45309" />
+</g>
+<g transform="translate(1150 280) "><rect x="0" y="0" width="310" height="440" rx="24" fill="#16a34a" />
+<rect x="35" y="40" width="240" height="130" rx="12" fill="#f0fdf4" />
+<text x="155" y="95" font-size="34" font-weight="bold" fill="#14532d" text-anchor="middle">Petrol, Delhi</text>
+<text x="155" y="150" font-size="50" font-weight="bold" fill="#14532d" text-anchor="middle">₹102.12</text>
+<text x="155" y="260" font-size="40" font-weight="bold" fill="#fff" text-anchor="middle">Unchanged</text>
+<text x="155" y="310" font-size="40" font-weight="bold" fill="#fff" text-anchor="middle">since 25 May</text>
+<path d="M310 90 h40 q30 0 30 40 v190 q0 36 -32 36" fill="none" stroke="#1f2937" stroke-width="14"/>
+<rect x="-20" y="430" width="350" height="30" rx="8" fill="#1f2937" />
+</g>
+</svg>

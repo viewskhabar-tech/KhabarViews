@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="'Trebuchet MS', Arial, sans-serif">
+<rect x="0" y="0" width="1600" height="900" rx="0" fill="#1c0a2e" />
+<rect x="80" y="70" width="1440" height="330" rx="26" fill="#7f1d1d" stroke="#fbbf24" stroke-width="10"/>
+<circle cx="120" cy="96" r="9" fill="#fde68a" />
+<circle cx="120" cy="374" r="9" fill="#fde68a" />
+<circle cx="188" cy="96" r="9" fill="#fde68a" />
+<circle cx="188" cy="374" r="9" fill="#fde68a" />
+<circle cx="256" cy="96" r="9" fill="#fde68a" />
+<circle cx="256" cy="374" r="9" fill="#fde68a" />
+<circle cx="324" cy="96" r="9" fill="#fde68a" />
+<circle cx="324" cy="374" r="9" fill="#fde68a" />
+<circle cx="392" cy="96" r="9" fill="#fde68a" />
+<circle cx="392" cy="374" r="9" fill="#fde68a" />
+<circle cx="460" cy="96" r="9" fill="#fde68a" />
+<circle cx="460" cy="374" r="9" fill="#fde68a" />
+<circle cx="528" cy="96" r="9" fill="#fde68a" />
+<circle cx="528" cy="374" r="9" fill="#fde68a" />
+<circle cx="596" cy="96" r="9" fill="#fde68a" />
+<circle cx="596" cy="374" r="9" fill="#fde68a" />
+<circle cx="664" cy="96" r="9" fill="#fde68a" />
+<circle cx="664" cy="374" r="9" fill="#fde68a" />
+<circle cx="732" cy="96" r="9" fill="#fde68a" />
+<circle cx="732" cy="374" r="9" fill="#fde68a" />
+<circle cx="800" cy="96" r="9" fill="#fde68a" />
+<circle cx="800" cy="374" r="9" fill="#fde68a" />
+<circle cx="868" cy="96" r="9" fill="#fde68a" />
+<circle cx="868" cy="374" r="9" fill="#fde68a" />
+<circle cx="936" cy="96" r="9" fill="#fde68a" />
+<circle cx="936" cy="374" r="9" fill="#fde68a" />
+<circle cx="1004" cy="96" r="9" fill="#fde68a" />
+<circle cx="1004" cy="374" r="9" fill="#fde68a" />
+<circle cx="1072" cy="96" r="9" fill="#fde68a" />
+<circle cx="1072" cy="374" r="9" fill="#fde68a" />
+<circle cx="1140" cy="96" r="9" fill="#fde68a" />
+<circle cx="1140" cy="374" r="9" fill="#fde68a" />
+<circle cx="1208" cy="96" r="9" fill="#fde68a" />
+<circle cx="1208" cy="374" r="9" fill="#fde68a" />
+<circle cx="1276" cy="96" r="9" fill="#fde68a" />
+<circle cx="1276" cy="374" r="9" fill="#fde68a" />
+<circle cx="1344" cy="96" r="9" fill="#fde68a" />
+<circle cx="1344" cy="374" r="9" fill="#fde68a" />
+<circle cx="1412" cy="96" r="9" fill="#fde68a" />
+<circle cx="1412" cy="374" r="9" fill="#fde68a" />
+<circle cx="1480" cy="96" r="9" fill="#fde68a" />
+<circle cx="1480" cy="374" r="9" fill="#fde68a" />
+<rect x="130" y="125" width="1340" height="220" rx="12" fill="#fff7ed" />
+<text x="480" y="225" font-size="82" font-weight="bold" fill="#7f1d1d" text-anchor="start">KING OPENS TODAY</text>
+<text x="480" y="300" font-size="46" font-weight="bold" fill="#1c0a2e" text-anchor="start">₹30 crore booked for day 1</text>
+<g transform="translate(300 225) "><path d="M-110 75 L-130 -55 L-60 5 L0 -75 L60 5 L130 -55 L110 75z" fill="#f59e0b" stroke="#92400e" stroke-width="6" stroke-linejoin="round"/>
+<circle cx="0" cy="38" r="15" fill="#dc2626" />
+<circle cx="-60" cy="42" r="11" fill="#dc2626" />
+<circle cx="60" cy="42" r="11" fill="#dc2626" />
+</g>
+<g transform="translate(290 630) "><circle cx="0" cy="0" r="140" fill="#fff" stroke="#fbbf24" stroke-width="12"/>
+<path d="M0 0 V-88 M0 0 L62 38" fill="none" stroke="#1c0a2e" stroke-width="13" stroke-linecap="round"/>
+<circle cx="0" cy="0" r="12" fill="#dc2626" />
+</g>
+<text x="290" y="835" font-size="46" font-weight="bold" fill="#fde68a" text-anchor="middle">3 hr 17 min</text>
+<text x="560" y="490" font-size="44" font-weight="bold" fill="#fde68a" text-anchor="start">Hindi net opening, ₹ crore</text>
+<text x="730" y="569" font-size="42" font-weight="bold" fill="#fff" text-anchor="end">Dunki</text>
+<rect x="755" y="525" width="204" height="60" rx="8" fill="#a78bfa" />
+<text x="979" y="569" font-size="40" font-weight="bold" fill="#fff" text-anchor="start">29.2</text>
+<text x="730" y="651" font-size="42" font-weight="bold" fill="#fff" text-anchor="end">Pathaan</text>
+<rect x="755" y="607" width="385" height="60" rx="8" fill="#a78bfa" />
+<text x="1160" y="651" font-size="40" font-weight="bold" fill="#fff" text-anchor="start">55</text>
+<text x="730" y="733" font-size="42" font-weight="bold" fill="#fff" text-anchor="end">Jawan</text>
+<rect x="755" y="689" width="458" height="60" rx="8" fill="#a78bfa" />
+<text x="1233" y="733" font-size="40" font-weight="bold" fill="#fff" text-anchor="start">65.5</text>
+<text x="730" y="815" font-size="42" font-weight="bold" fill="#fff" text-anchor="end">King</text>
+<rect x="755" y="771" width="368" height="60" rx="8" fill="#f59e0b" />
+<text x="1143" y="815" font-size="40" font-weight="bold" fill="#fff" text-anchor="start">50 to 55 (forecast)</text>
+</svg>

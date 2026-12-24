@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="'Trebuchet MS', Arial, sans-serif">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#be185d"/><stop offset="1" stop-color="#f59e0b"/></linearGradient></defs><rect x="0" y="0" width="1600" height="900" rx="0" fill="url(#g)" />
+<circle cx="1480" cy="110" r="200" fill="#fff" opacity="0.08"/>
+<circle cx="90" cy="850" r="210" fill="#fff" opacity="0.08"/>
+<text x="80" y="140" font-size="96" font-weight="bold" fill="#fff" text-anchor="start">Bollywood Gupshup</text>
+<text x="80" y="210" font-size="44" font-weight="bold" fill="#fef3c7" text-anchor="start">Chatpati baatein, 24 December</text>
+<g transform="translate(230 370) "><rect x="-155" y="-32" width="310" height="170" rx="30" fill="#7f1d1d" />
+<circle cx="-120" cy="0" r="22" fill="#fbbf24" stroke="#92400e" stroke-width="4"/>
+<path d="M-120 4 v14" fill="none" stroke="#92400e" stroke-width="5"/>
+<circle cx="-72" cy="0" r="22" fill="#fbbf24" stroke="#92400e" stroke-width="4"/>
+<path d="M-72 4 v14" fill="none" stroke="#92400e" stroke-width="5"/>
+<circle cx="-24" cy="0" r="22" fill="#fbbf24" stroke="#92400e" stroke-width="4"/>
+<path d="M-24 4 v14" fill="none" stroke="#92400e" stroke-width="5"/>
+<circle cx="24" cy="0" r="22" fill="#fbbf24" stroke="#92400e" stroke-width="4"/>
+<path d="M24 4 v14" fill="none" stroke="#92400e" stroke-width="5"/>
+<circle cx="72" cy="0" r="22" fill="#fbbf24" stroke="#92400e" stroke-width="4"/>
+<path d="M72 4 v14" fill="none" stroke="#92400e" stroke-width="5"/>
+<circle cx="120" cy="0" r="22" fill="#fbbf24" stroke="#92400e" stroke-width="4"/>
+<path d="M120 4 v14" fill="none" stroke="#92400e" stroke-width="5"/>
+<circle cx="-120" cy="52" r="22" fill="#fbbf24" stroke="#92400e" stroke-width="4"/>
+<path d="M-120 56 v14" fill="none" stroke="#92400e" stroke-width="5"/>
+<circle cx="-72" cy="52" r="22" fill="#fbbf24" stroke="#92400e" stroke-width="4"/>
+<path d="M-72 56 v14" fill="none" stroke="#92400e" stroke-width="5"/>
+<circle cx="-24" cy="52" r="22" fill="#fbbf24" stroke="#92400e" stroke-width="4"/>
+<path d="M-24 56 v14" fill="none" stroke="#92400e" stroke-width="5"/>
+<circle cx="24" cy="52" r="22" fill="#fbbf24" stroke="#92400e" stroke-width="4"/>
+<path d="M24 56 v14" fill="none" stroke="#92400e" stroke-width="5"/>
+<circle cx="72" cy="52" r="22" fill="#fbbf24" stroke="#92400e" stroke-width="4"/>
+<path d="M72 56 v14" fill="none" stroke="#92400e" stroke-width="5"/>
+<circle cx="120" cy="52" r="22" fill="#fbbf24" stroke="#92400e" stroke-width="4"/>
+<path d="M120 56 v14" fill="none" stroke="#92400e" stroke-width="5"/>
+<circle cx="-120" cy="104" r="22" fill="#fbbf24" stroke="#92400e" stroke-width="4"/>
+<path d="M-120 108 v14" fill="none" stroke="#92400e" stroke-width="5"/>
+<circle cx="-72" cy="104" r="22" fill="#fbbf24" stroke="#92400e" stroke-width="4"/>
+<path d="M-72 108 v14" fill="none" stroke="#92400e" stroke-width="5"/>
+<circle cx="-24" cy="104" r="22" fill="#fbbf24" stroke="#92400e" stroke-width="4"/>
+<path d="M-24 108 v14" fill="none" stroke="#92400e" stroke-width="5"/>
+<circle cx="24" cy="104" r="22" fill="#fbbf24" stroke="#92400e" stroke-width="4"/>
+<path d="M24 108 v14" fill="none" stroke="#92400e" stroke-width="5"/>
+<circle cx="72" cy="104" r="22" fill="#fbbf24" stroke="#92400e" stroke-width="4"/>
+<path d="M72 108 v14" fill="none" stroke="#92400e" stroke-width="5"/>
+<circle cx="120" cy="104" r="22" fill="#fbbf24" stroke="#92400e" stroke-width="4"/>
+<path d="M120 108 v14" fill="none" stroke="#92400e" stroke-width="5"/>
+</g>
+<g transform="translate(250 650) rotate(-18)"><rect x="-120" y="-45" width="170" height="90" rx="12" fill="#78350f" />
+<rect x="-135" y="-55" width="22" height="110" rx="6" fill="#451a03" />
+<rect x="43" y="-55" width="22" height="110" rx="6" fill="#451a03" />
+<rect x="60" y="-12" width="170" height="24" rx="10" fill="#92400e" />
+</g>
+<rect x="110" y="770" width="270" height="34" rx="10" fill="#451a03" />
+<g transform="translate(640 480) "><path d="M-110 -130 H110 V-40 Q110 70 0 90 Q-110 70 -110 -40z" fill="#fde047" stroke="#a16207" stroke-width="6"/>
+<path d="M-110 -100 h-50 q0 110 70 110 M110 -100 h50 q0 110 -70 110" fill="none" stroke="#fde047" stroke-width="18"/>
+<rect x="-18" y="88" width="36" height="80" rx="0" fill="#facc15" />
+<rect x="-90" y="165" width="180" height="50" rx="10" fill="#78350f" />
+<text x="0" y="-10" font-size="70" font-weight="bold" fill="#7f1d1d" text-anchor="middle">No. 1</text>
+</g>
+<text x="640" y="755" font-size="40" font-weight="bold" fill="#fff" text-anchor="middle">Ally No. 1</text>
+<g transform="translate(910 300) "><rect x="0" y="0" width="270" height="470" rx="36" fill="#111827" />
+<rect x="16" y="40" width="238" height="390" rx="14" fill="#fff" />
+<circle cx="135" cy="130" r="50" fill="#94a3b8" />
+<path d="M65 240 q70 -80 140 0z" fill="#94a3b8" />
+<rect x="35" y="265" width="200" height="70" rx="12" fill="#dc2626" />
+<text x="135" y="315" font-size="44" font-weight="bold" fill="#fff" text-anchor="middle">FAKE</text>
+<text x="135" y="390" font-size="32" font-weight="bold" fill="#111827" text-anchor="middle">profile</text>
+</g>
+<g transform="translate(1330 350) "><path d="M0 0 V170 M110 -30 V140" fill="none" stroke="#fff" stroke-width="16"/>
+<path d="M-8 0 L118 -36 V6 L-8 42z" fill="#fff" />
+<circle cx="-28" cy="172" r="36" fill="#fff" />
+<circle cx="82" cy="142" r="36" fill="#fff" />
+</g>
+<g transform="translate(1360 690) "><path d="M-90 -70 H90 L70 90 H-70z" fill="#fef3c7" />
+<path d="M-84 -30 H84 L70 80 H-70z" fill="#b45309" />
+<path d="M-40 -100 q-20 -30 0 -55 M10 -100 q-20 -30 0 -55 M55 -100 q-20 -30 0 -55" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" opacity="0.8"/>
+</g>
+<text x="1360" y="835" font-size="40" font-weight="bold" fill="#fff" text-anchor="middle">Chai garam!</text>
+</svg>
