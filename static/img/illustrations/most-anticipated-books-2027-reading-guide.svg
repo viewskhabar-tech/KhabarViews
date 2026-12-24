@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900"><rect x="0" y="0" width="1600" height="900" rx="0" fill="#fdf3e3" />
+<rect x="0" y="770" width="1600" height="130" rx="0" fill="#c89f6d" />
+<rect x="0" y="0" width="1600" height="130" rx="0" fill="#7a1f3d" />
+<text x="800" y="88" font-family="Arial, Helvetica, sans-serif" font-size="64" font-weight="700" fill="#fff" text-anchor="middle" >9 books to wait for in 2027</text>
+<rect x="80" y="175" width="930" height="560" rx="16" fill="#fff" stroke="#7a1f3d" stroke-width="8"/>
+<rect x="80" y="175" width="930" height="80" rx="16" fill="#7a1f3d" />
+<text x="545" y="232" font-family="Arial, Helvetica, sans-serif" font-size="56" font-weight="700" fill="#fff" text-anchor="middle" >2027</text>
+<rect x="105" y="275" width="212" height="210" rx="8" fill="#fbf7f0" stroke="#d6c3a5" stroke-width="3"/>
+<text x="211" y="323" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="700" fill="#7a1f3d" text-anchor="middle" >JAN</text>
+<rect x="188.0" y="345" width="46" height="118" rx="5" fill="#2a9d8f" />
+<rect x="196.0" y="361" width="30" height="8" rx="3" fill="#fff" />
+<rect x="196.0" y="375" width="30" height="6" rx="3" fill="#fff" />
+<rect x="327" y="275" width="212" height="210" rx="8" fill="#fbf7f0" stroke="#d6c3a5" stroke-width="3"/>
+<text x="433" y="323" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="700" fill="#7a1f3d" text-anchor="middle" >FEB</text>
+<rect x="549" y="275" width="212" height="210" rx="8" fill="#fbf7f0" stroke="#d6c3a5" stroke-width="3"/>
+<text x="655" y="323" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="700" fill="#7a1f3d" text-anchor="middle" >MAR</text>
+<rect x="578.0" y="345" width="46" height="118" rx="5" fill="#e76f51" />
+<rect x="586.0" y="361" width="30" height="8" rx="3" fill="#fff" />
+<rect x="586.0" y="375" width="30" height="6" rx="3" fill="#fff" />
+<rect x="632.0" y="345" width="46" height="118" rx="5" fill="#457b9d" />
+<rect x="640.0" y="361" width="30" height="8" rx="3" fill="#fff" />
+<rect x="640.0" y="375" width="30" height="6" rx="3" fill="#fff" />
+<rect x="686.0" y="345" width="46" height="118" rx="5" fill="#f4a261" />
+<rect x="694.0" y="361" width="30" height="8" rx="3" fill="#fff" />
+<rect x="694.0" y="375" width="30" height="6" rx="3" fill="#fff" />
+<rect x="771" y="275" width="212" height="210" rx="8" fill="#fbf7f0" stroke="#d6c3a5" stroke-width="3"/>
+<text x="877" y="323" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="700" fill="#7a1f3d" text-anchor="middle" >APR</text>
+<rect x="827.0" y="345" width="46" height="118" rx="5" fill="#7c3aed" />
+<rect x="835.0" y="361" width="30" height="8" rx="3" fill="#fff" />
+<rect x="835.0" y="375" width="30" height="6" rx="3" fill="#fff" />
+<rect x="881.0" y="345" width="46" height="118" rx="5" fill="#15803d" />
+<rect x="889.0" y="361" width="30" height="8" rx="3" fill="#fff" />
+<rect x="889.0" y="375" width="30" height="6" rx="3" fill="#fff" />
+<rect x="105" y="500" width="212" height="210" rx="8" fill="#fbf7f0" stroke="#d6c3a5" stroke-width="3"/>
+<text x="211" y="548" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="700" fill="#7a1f3d" text-anchor="middle" >MAY</text>
+<rect x="188.0" y="570" width="46" height="118" rx="5" fill="#2a9d8f" />
+<rect x="196.0" y="586" width="30" height="8" rx="3" fill="#fff" />
+<rect x="196.0" y="600" width="30" height="6" rx="3" fill="#fff" />
+<rect x="327" y="500" width="212" height="210" rx="8" fill="#fbf7f0" stroke="#d6c3a5" stroke-width="3"/>
+<text x="433" y="548" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="700" fill="#7a1f3d" text-anchor="middle" >JUN</text>
+<rect x="549" y="500" width="212" height="210" rx="8" fill="#fbf7f0" stroke="#d6c3a5" stroke-width="3"/>
+<text x="655" y="548" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="700" fill="#7a1f3d" text-anchor="middle" >JUL</text>
+<rect x="632.0" y="570" width="46" height="118" rx="5" fill="#e76f51" />
+<rect x="640.0" y="586" width="30" height="8" rx="3" fill="#fff" />
+<rect x="640.0" y="600" width="30" height="6" rx="3" fill="#fff" />
+<rect x="771" y="500" width="212" height="210" rx="8" fill="#fbf7f0" stroke="#d6c3a5" stroke-width="3"/>
+<text x="877" y="548" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="700" fill="#7a1f3d" text-anchor="middle" >AUG</text>
+<path d="M1470 250 L1540 380 L1400 380Z" fill="#f4a261"/>
+<rect x="1464" y="380" width="12" height="390" rx="0" fill="#555" />
+<rect x="1420" y="762" width="100" height="14" rx="6" fill="#555" />
+<path d="M1400 384 L1540 384 L1590 600 L1300 600Z" fill="#ffe8a3" opacity="0.5"/>
+<rect x="1110" y="400" width="250" height="260" rx="40" fill="#2f6f62" />
+<rect x="1080" y="560" width="310" height="150" rx="34" fill="#3c8d7d" />
+<rect x="1060" y="520" width="62" height="200" rx="28" fill="#2f6f62" />
+<rect x="1348" y="520" width="62" height="200" rx="28" fill="#2f6f62" />
+<rect x="1095" y="710" width="22" height="64" rx="0" fill="#5b3a1e" />
+<rect x="1353" y="710" width="22" height="64" rx="0" fill="#5b3a1e" />
+<g transform="rotate(-8 1235 540)"><path d="M1160 520 Q1200 500 1235 522 Q1270 500 1310 520 L1310 582 Q1270 562 1235 584 Q1200 562 1160 582Z" fill="#fff" stroke="#7a1f3d" stroke-width="6"/><path d="M1235 522 L1235 584" stroke="#7a1f3d" stroke-width="5"/></g>
+<path d="M960 800 L1060 800 L1045 862 L975 862Z" fill="#fff" stroke="#7a1f3d" stroke-width="5"/><path d="M1056 812 q34 6 -6 34" stroke="#7a1f3d" stroke-width="6" fill="none"/><path d="M990 785 q-12 -16 0 -30 M1025 785 q-12 -16 0 -30" stroke="#8b7355" stroke-width="5" fill="none"/></svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900"><rect x="0" y="0" width="1600" height="900" rx="0" fill="#eaf2fb" />
+<rect x="0" y="0" width="1600" height="130" rx="0" fill="#12355b" />
+<text x="800" y="86" font-family="Arial, Helvetica, sans-serif" font-size="58" font-weight="700" fill="#fff" text-anchor="middle" >CBSE Class 10: two exams, one marksheet</text>
+<rect x="90" y="200" width="400" height="560" rx="14" fill="#c5d3e3" />
+<rect x="80" y="190" width="400" height="560" rx="14" fill="#fff" stroke="#c2410c" stroke-width="7"/>
+<rect x="80" y="190" width="400" height="90" rx="14" fill="#c2410c" />
+<text x="280" y="252" font-family="Arial, Helvetica, sans-serif" font-size="50" font-weight="700" fill="#fff" text-anchor="middle" >Exam 1</text>
+<text x="280" y="350" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="700" fill="#12355b" text-anchor="middle" >February</text>
+<circle cx="140" cy="415" r="11" fill="#c2410c"/>
+<rect x="170" y="408" width="250" height="14" rx="7" fill="#cbd5e1" />
+<circle cx="140" cy="457" r="11" fill="#c2410c"/>
+<rect x="170" y="450" width="200" height="14" rx="7" fill="#cbd5e1" />
+<circle cx="140" cy="499" r="11" fill="#c2410c"/>
+<rect x="170" y="492" width="250" height="14" rx="7" fill="#cbd5e1" />
+<circle cx="140" cy="541" r="11" fill="#c2410c"/>
+<rect x="170" y="534" width="200" height="14" rx="7" fill="#cbd5e1" />
+<circle cx="140" cy="583" r="11" fill="#c2410c"/>
+<rect x="170" y="576" width="250" height="14" rx="7" fill="#cbd5e1" />
+<rect x="120" y="640" width="320" height="76" rx="38" fill="#c2410c" />
+<text x="280" y="692" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" fill="#fff" text-anchor="middle" >Compulsory</text>
+<rect x="570" y="200" width="400" height="560" rx="14" fill="#c5d3e3" />
+<rect x="560" y="190" width="400" height="560" rx="14" fill="#fff" stroke="#15803d" stroke-width="7"/>
+<rect x="560" y="190" width="400" height="90" rx="14" fill="#15803d" />
+<text x="760" y="252" font-family="Arial, Helvetica, sans-serif" font-size="50" font-weight="700" fill="#fff" text-anchor="middle" >Exam 2</text>
+<text x="760" y="350" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="700" fill="#12355b" text-anchor="middle" >May</text>
+<circle cx="620" cy="415" r="11" fill="#15803d"/>
+<rect x="650" y="408" width="250" height="14" rx="7" fill="#cbd5e1" />
+<circle cx="620" cy="457" r="11" fill="#15803d"/>
+<rect x="650" y="450" width="200" height="14" rx="7" fill="#cbd5e1" />
+<circle cx="620" cy="499" r="11" fill="#15803d"/>
+<rect x="650" y="492" width="250" height="14" rx="7" fill="#cbd5e1" />
+<circle cx="620" cy="541" r="11" fill="#15803d"/>
+<rect x="650" y="534" width="200" height="14" rx="7" fill="#cbd5e1" />
+<circle cx="620" cy="583" r="11" fill="#15803d"/>
+<rect x="650" y="576" width="250" height="14" rx="7" fill="#cbd5e1" />
+<rect x="600" y="640" width="320" height="76" rx="38" fill="#15803d" />
+<text x="760" y="692" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" fill="#fff" text-anchor="middle" >Optional</text>
+<path d="M985 470 L1085 470" stroke="#12355b" stroke-width="16"/><polygon points="1080,435 1140,470 1080,505" fill="#12355b"/>
+<rect x="1165" y="260" width="360" height="420" rx="14" fill="#fffbeb" stroke="#b45309" stroke-width="8"/>
+<text x="1345" y="330" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="700" fill="#b45309" text-anchor="middle" >MARKSHEET</text>
+<path d="M1200 355 L1490 355" stroke="#b45309" stroke-width="4"/>
+<text x="1345" y="435" font-family="Arial, Helvetica, sans-serif" font-size="50" font-weight="700" fill="#12355b" text-anchor="middle" >Better score</text>
+<text x="1345" y="495" font-family="Arial, Helvetica, sans-serif" font-size="50" font-weight="700" fill="#12355b" text-anchor="middle" >counts</text>
+<circle cx="1345" cy="590" r="58" fill="#15803d"/><path d="M1316 592 L1338 615 L1378 566" stroke="#fff" stroke-width="14" fill="none" stroke-linecap="round"/>
+<text x="800" y="845" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="700" fill="#12355b" text-anchor="middle" >Theory exams start 16 February 2027</text></svg>
