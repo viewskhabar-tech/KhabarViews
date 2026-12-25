@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="'Trebuchet MS', Arial, sans-serif">
+<rect x="0" y="0" width="1600" height="900" rx="0" fill="#3b0a18" />
+<text x="80" y="130" font-size="76" font-weight="bold" fill="#fff" text-anchor="start">King: opening day</text>
+<text x="80" y="190" font-size="38" font-weight="bold" fill="#fecaca" text-anchor="start">India net, first day, in ₹ crore (King: estimate)</text>
+<rect x="130" y="330" width="160" height="450" rx="10" fill="#94a3b8" />
+<text x="210" y="310" font-size="52" font-weight="bold" fill="#fff" text-anchor="middle">75</text>
+<text x="210" y="832" font-size="40" font-weight="bold" fill="#fff" text-anchor="middle">Jawan</text>
+<rect x="370" y="438" width="160" height="342" rx="10" fill="#94a3b8" />
+<text x="450" y="418" font-size="52" font-weight="bold" fill="#fff" text-anchor="middle">57</text>
+<text x="450" y="832" font-size="40" font-weight="bold" fill="#fff" text-anchor="middle">Pathaan</text>
+<rect x="610" y="484.5" width="160" height="295.5" rx="10" fill="#fbbf24" />
+<text x="690" y="464.5" font-size="52" font-weight="bold" fill="#fff" text-anchor="middle">49.25</text>
+<text x="690" y="832" font-size="40" font-weight="bold" fill="#fff" text-anchor="middle">King</text>
+<rect x="850" y="524.28" width="160" height="255.71999999999997" rx="10" fill="#94a3b8" />
+<text x="930" y="504.28000000000003" font-size="52" font-weight="bold" fill="#fff" text-anchor="middle">42.62</text>
+<text x="930" y="832" font-size="32" font-weight="bold" fill="#fff" text-anchor="middle">Happy New Year</text>
+<path d="M100 780 H1060" fill="none" stroke="#fecaca" stroke-width="6"/>
+<g transform="translate(1330 330) "><path d="M-150 70 L-170 -70 L-80 0 L0 -110 L80 0 L170 -70 L150 70z" fill="#fbbf24" />
+<rect x="-150" y="85" width="300" height="36" rx="8" fill="#f59e0b" />
+<circle cx="0" cy="-120" r="18" fill="#ef4444" />
+<circle cx="-170" cy="-80" r="15" fill="#ef4444" />
+<circle cx="170" cy="-80" r="15" fill="#ef4444" />
+</g>
+<circle cx="1330" cy="660" r="140" fill="#1f2937" stroke="#e5e7eb" stroke-width="10"/>
+<circle cx="1330" cy="660" r="22" fill="#e5e7eb" />
+<circle cx="1330" cy="580" r="34" fill="#e5e7eb" />
+<circle cx="1406" cy="635" r="34" fill="#e5e7eb" />
+<circle cx="1377" cy="725" r="34" fill="#e5e7eb" />
+<circle cx="1283" cy="725" r="34" fill="#e5e7eb" />
+<circle cx="1254" cy="635" r="34" fill="#e5e7eb" />
+</svg>

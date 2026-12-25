@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="'Trebuchet MS', Arial, sans-serif">
+<rect x="0" y="0" width="1600" height="900" rx="0" fill="#0f2a43" />
+<rect x="0" y="560" width="1600" height="340" rx="0" fill="#14532d" />
+<path d="M560 900 L730 560 H870 L1040 900z" fill="#374151" />
+<path d="M800 580 V640 M800 680 V760 M800 800 V890" fill="none" stroke="#fde68a" stroke-width="12"/>
+<text x="800" y="115" font-size="74" font-weight="bold" fill="#fff" text-anchor="middle">A return, or a stand-off?</text>
+<text x="800" y="175" font-size="38" font-weight="bold" fill="#bae6fd" text-anchor="middle">India-Bangladesh border, Petrapole-Benapole</text>
+<rect x="470" y="360" width="60" height="300" rx="6" fill="#e5e7eb" />
+<rect x="1070" y="360" width="60" height="300" rx="6" fill="#e5e7eb" />
+<rect x="500" y="470" width="600" height="46" rx="8" fill="#fff" />
+<path d="M530 470 h55 l-24 46 h-55z" fill="#dc2626" />
+<path d="M650 470 h55 l-24 46 h-55z" fill="#dc2626" />
+<path d="M770 470 h55 l-24 46 h-55z" fill="#dc2626" />
+<path d="M890 470 h55 l-24 46 h-55z" fill="#dc2626" />
+<path d="M1010 470 h55 l-24 46 h-55z" fill="#dc2626" />
+<circle cx="800" cy="493" r="58" fill="#dc2626" stroke="#fff" stroke-width="8"/>
+<text x="800" y="507" font-size="34" font-weight="bold" fill="#fff" text-anchor="middle">STOP</text>
+<rect x="405" y="280" width="190" height="66" rx="10" fill="#1d4ed8" />
+<text x="500" y="326" font-size="38" font-weight="bold" fill="#fff" text-anchor="middle">INDIA</text>
+<rect x="960" y="280" width="290" height="66" rx="10" fill="#047857" />
+<text x="1105" y="326" font-size="36" font-weight="bold" fill="#fff" text-anchor="middle">BANGLADESH</text>
+<g transform="translate(100 330) "><rect x="0" y="0" width="240" height="250" rx="20" fill="#fff" />
+<rect x="0" y="0" width="240" height="70" rx="20" fill="#dc2626" />
+<text x="120" y="50" font-size="38" font-weight="bold" fill="#fff" text-anchor="middle">DECEMBER</text>
+<text x="120" y="180" font-size="110" font-weight="bold" fill="#111827" text-anchor="middle">26</text>
+<text x="120" y="228" font-size="30" font-weight="bold" fill="#475569" text-anchor="middle">2026</text>
+</g>
+<g transform="translate(1290 390) "><rect x="0" y="0" width="220" height="300" rx="18" fill="#7f1d1d" />
+<circle cx="110" cy="120" r="55" fill="none" stroke="#fcd34d" stroke-width="8"/>
+<path d="M55 120 H165 M110 65 V175" fill="none" stroke="#fcd34d" stroke-width="6"/>
+<text x="110" y="230" font-size="32" font-weight="bold" fill="#fcd34d" text-anchor="middle">PASSPORT</text>
+<rect x="-15" y="245" width="250" height="50" rx="8" fill="#fff" />
+<text x="110" y="282" font-size="32" font-weight="bold" fill="#dc2626" text-anchor="middle">NOT VALID</text>
+</g>
+</svg>

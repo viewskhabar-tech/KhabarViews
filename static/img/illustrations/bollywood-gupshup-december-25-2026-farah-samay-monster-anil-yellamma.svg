@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="'Trebuchet MS', Arial, sans-serif">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#b91c1c"/><stop offset="1" stop-color="#047857"/></linearGradient></defs><rect x="0" y="0" width="1600" height="900" rx="0" fill="url(#g)" />
+<circle cx="1480" cy="110" r="200" fill="#fff" opacity="0.08"/>
+<text x="80" y="140" font-size="96" font-weight="bold" fill="#fff" text-anchor="start">Bollywood Gupshup</text>
+<text x="80" y="210" font-size="44" font-weight="bold" fill="#fef3c7" text-anchor="start">Chatpati baatein, 25 December</text>
+<g transform="translate(110 560) "><rect x="0" y="0" width="210" height="200" rx="26" fill="#fff" />
+<path d="M210 40 q90 0 90 60 t-90 60" fill="none" stroke="#fff" stroke-width="24"/>
+<rect x="0" y="0" width="210" height="36" rx="18" fill="#78350f" />
+<text x="105" y="130" font-size="42" font-weight="bold" fill="#b91c1c" text-anchor="middle">Koffee</text>
+<path d="M60 -20 q-20 -30 0 -55 M110 -20 q-20 -30 0 -55 M160 -20 q-20 -30 0 -55" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round"/>
+</g>
+<g transform="translate(100 290) "><rect x="0" y="0" width="390" height="120" rx="36" fill="#fff" />
+<path d="M90 115 l-10 55 l70 -55z" fill="#fff" />
+<text x="195" y="77" font-size="46" font-weight="bold" fill="#b91c1c" text-anchor="middle">No fools, please!</text>
+</g>
+<g transform="translate(560 480) "><rect x="0" y="60" width="260" height="220" rx="12" fill="#1d4ed8" />
+<rect x="-15" y="20" width="290" height="60" rx="10" fill="#2563eb" />
+<rect x="110" y="20" width="40" height="260" rx="0" fill="#fde047" />
+<path d="M130 20 q-90 -90 -100 -20 q10 40 100 20 q90 -90 100 -20 q-10 40 -100 20" fill="none" stroke="#fde047" stroke-width="16"/>
+</g>
+<text x="690" y="815" font-size="42" font-weight="bold" fill="#fff" text-anchor="middle">27 December</text>
+<g transform="translate(910 470) "><rect x="0" y="140" width="280" height="140" rx="14" fill="#f9a8d4" />
+<rect x="30" y="60" width="220" height="90" rx="12" fill="#fce7f3" />
+<path d="M0 170 q23 40 46 0 t47 0 t47 0 t47 0 t47 0 t46 0 V140 H0z" fill="#fff" />
+<text x="140" y="128" font-size="64" font-weight="bold" fill="#be185d" text-anchor="middle">70</text>
+<rect x="75" y="0" width="14" height="60" rx="0" fill="#fde047" />
+<rect x="190" y="0" width="14" height="60" rx="0" fill="#fde047" />
+<circle cx="82" cy="-14" r="13" fill="#fb923c" />
+<circle cx="197" cy="-14" r="13" fill="#fb923c" />
+</g>
+<text x="1050" y="815" font-size="42" font-weight="bold" fill="#fff" text-anchor="middle">Jhakaas at 70</text>
+<g transform="translate(1390 610) "><rect x="-130" y="-100" width="260" height="200" rx="10" fill="#92400e" />
+<ellipse cx="-130" cy="0" rx="38" ry="100" fill="#fef3c7" stroke="#451a03" stroke-width="8"/><ellipse cx="130" cy="0" rx="38" ry="100" fill="#fef3c7" stroke="#451a03" stroke-width="8"/><path d="M-100 -95 L-50 95 L0 -95 L50 95 L95 -95" fill="none" stroke="#fde047" stroke-width="8"/>
+<path d="M-20 -230 L90 -130 M70 -240 L130 -130" fill="none" stroke="#fcd34d" stroke-width="14" stroke-linecap="round"/>
+</g>
+<text x="1390" y="815" font-size="42" font-weight="bold" fill="#fff" text-anchor="middle">100 folk artists</text>
+<text x="215" y="815" font-size="42" font-weight="bold" fill="#fff" text-anchor="middle">Kadak coffee</text>
+</svg>
