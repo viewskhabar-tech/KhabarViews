@@ -1,0 +1,35 @@
+/* Comedy section only: the game, inline stories and the scene formats (notice board, strip, chat photos). */
+@font-face{font-family:"Baloo 2";font-weight:500 600;font-display:swap;src:url(fonts/baloo-2-latin-ext-500-normal.woff2) format("woff2");unicode-range:U+0100-02FF,U+1E00-1EFF,U+20A0-20CF}
+@font-face{font-family:"Baloo 2";font-weight:500 600;font-display:swap;src:url(fonts/baloo-2-latin-500-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F}
+@font-face{font-family:"Baloo 2";font-weight:700 900;font-display:swap;src:url(fonts/baloo-2-latin-ext-800-normal.woff2) format("woff2");unicode-range:U+0100-02FF,U+1E00-1EFF,U+20A0-20CF}
+@font-face{font-family:"Baloo 2";font-weight:700 900;font-display:swap;src:url(fonts/baloo-2-latin-800-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F}
+.game,.cstory,.scene{font-family:"Baloo 2",var(--sans);--k:#1a1530;--pk:#e3226f}
+.game{background:#ffcf1f;color:var(--k);border-radius:18px;padding:20px 16px;margin:0 0 24px;scroll-margin-top:16px}
+.game>div{max-width:560px;margin:auto}
+.game h2{font:800 34px/1.05 "Baloo 2",var(--sans);margin:0 0 6px}.game p{margin:0 0 8px;font-size:17px;line-height:1.4}
+.game .gface{display:block;width:210px;height:175px;margin:0 auto -4px}
+.game .gcard{background:#fff;border:3px solid var(--k);border-radius:18px;padding:16px;margin-bottom:12px}
+.game .gbar{height:22px;border:3px solid var(--k);border-radius:12px;overflow:hidden;margin:4px 0 12px}.game .gbar i{display:block;height:100%;background:var(--pk);transition:width .4s}
+.game .gsay{font-size:22px;font-weight:700;line-height:1.25;margin:0}
+.game button,.cbtn{display:block;width:100%;min-height:48px;margin-top:10px;padding:10px 16px;border:2px solid #1a1530;border-radius:12px;background:#fff;color:#1a1530;font:700 17px/1.25 "Baloo 2",var(--sans);text-align:left;cursor:pointer}
+.game button:hover,.cbtn:hover{background:#fff3bd}
+.cwa{display:inline-flex;align-items:center;min-height:48px;margin-top:12px;padding:8px 18px;border-radius:12px;background:#0b7a4b;color:#fff!important;font:700 17px/1.25 "Baloo 2",var(--sans);text-decoration:none!important}
+.game .cwa{display:flex}
+.cstory{margin:0 0 34px;padding-bottom:26px;border-bottom:1px solid var(--line)}
+.cstory h2{font:800 32px/1.08 "Baloo 2",var(--sans);margin:0 0 6px;text-wrap:balance}.cstory h2 a{color:inherit}
+.cstory .meta{margin:0 0 4px}
+.scene .board{background:#b9783f;border:10px solid #6f3f18;border-radius:8px;padding:18px 14px;display:grid;gap:14px;margin:16px 0}
+.prose .scene .board p{margin:0;background:#fffdf2;color:var(--k);padding:14px 16px 12px;box-shadow:0 3px 0 #5c3414;position:relative;font:500 18px/1.35 "Baloo 2",var(--sans)}
+.scene .board p:nth-child(odd){transform:rotate(-.7deg)}.scene .board p:nth-child(even){transform:rotate(.6deg)}
+.scene .board p::before{content:"";position:absolute;top:-6px;left:50%;width:14px;height:14px;border-radius:50%;background:var(--pk)}
+.scene .board b{display:block;color:#b01050;font-weight:800}
+.scene [hidden]{display:none!important}
+.scene .cbtn{display:inline-block;width:auto;margin-right:8px}
+.scene .strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:10px;margin:16px 0}
+.scene .strip img{width:100%;height:auto;aspect-ratio:1;border:4px solid #1a1530;border-radius:6px;margin:0}
+.scene .wa-chat{font-family:"Baloo 2",var(--sans);font-size:17px}
+.scene .wa-chat .msg.ph{padding:6px}.scene .wa-chat .msg.ph img{width:200px;height:auto;border-radius:7px;margin:0}
+.ctable{margin:0 0 28px}.ctable h2{font:800 24px/1.2 "Baloo 2",var(--sans);margin:0 0 8px}
+.ctable ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.ctable a{display:block;padding:9px 14px;border:1px solid var(--line);border-radius:12px;background:var(--bg2);font:600 15px/1.3 var(--sans)}
+@media(prefers-reduced-motion:reduce){.game .gbar i{transition:none}}
