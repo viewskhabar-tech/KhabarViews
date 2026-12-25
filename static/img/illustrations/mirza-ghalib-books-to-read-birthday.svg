@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900"><rect x="0" y="0" width="1600" height="900" rx="0" fill="#3b2a4a" />
+<rect x="0" y="740" width="1600" height="160" rx="0" fill="#7a4a2b" />
+<rect x="0" y="740" width="1600" height="14" rx="0" fill="#a0683f" />
+<path d="M860 740 V400 Q860 250 1010 215 Q1100 190 1160 150 Q1220 190 1310 215 Q1460 250 1460 400 V740 Z" fill="#d9a066" stroke="#1d1d2b" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M910 740 V420 Q910 300 1030 265 Q1110 242 1160 205 Q1210 242 1290 265 Q1410 300 1410 420 V740 Z" fill="#152046" stroke="#1d1d2b" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1290 330 a62 62 0 1 0 44 104 a52 52 0 1 1 -44 -104" fill="#ffe9a8"/>
+<circle cx="980" cy="380" r="5" fill="#fff"/>
+<circle cx="1050" cy="310" r="5" fill="#fff"/>
+<circle cx="1160" cy="290" r="5" fill="#fff"/>
+<circle cx="1120" cy="420" r="5" fill="#fff"/>
+<circle cx="1230" cy="470" r="5" fill="#fff"/>
+<circle cx="1360" cy="520" r="5" fill="#fff"/>
+<circle cx="1000" cy="500" r="5" fill="#fff"/>
+<path d="M910 640 h90 v-60 q35 -55 70 0 v60 h80 v-90 h40 v90 h70 v-40 q30 -45 60 0 v40 h90 V740 H910 Z" fill="#0b1230"/>
+<rect x="130" y="686" width="520" height="54" rx="8" fill="#b23a48" stroke="#1d1d2b" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="590" y="695" width="53" height="36" rx="3" fill="#fff7e6" />
+<rect x="170" y="708" width="150" height="9" rx="4" fill="#ffffffaa" />
+<rect x="167" y="632" width="484" height="54" rx="8" fill="#2a9d8f" stroke="#1d1d2b" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="591" y="641" width="53" height="36" rx="3" fill="#fff7e6" />
+<rect x="207" y="654" width="150" height="9" rx="4" fill="#ffffffaa" />
+<rect x="144" y="578" width="448" height="54" rx="8" fill="#e9b44c" stroke="#1d1d2b" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="532" y="587" width="53" height="36" rx="3" fill="#fff7e6" />
+<rect x="184" y="600" width="150" height="9" rx="4" fill="#ffffffaa" />
+<rect x="181" y="524" width="520" height="54" rx="8" fill="#457b9d" stroke="#1d1d2b" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="641" y="533" width="53" height="36" rx="3" fill="#fff7e6" />
+<rect x="221" y="546" width="150" height="9" rx="4" fill="#ffffffaa" />
+<rect x="158" y="470" width="484" height="54" rx="8" fill="#e76f51" stroke="#1d1d2b" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="582" y="479" width="53" height="36" rx="3" fill="#fff7e6" />
+<rect x="198" y="492" width="150" height="9" rx="4" fill="#ffffffaa" />
+<rect x="135" y="416" width="448" height="54" rx="8" fill="#6a994e" stroke="#1d1d2b" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="523" y="425" width="53" height="36" rx="3" fill="#fff7e6" />
+<rect x="175" y="438" width="150" height="9" rx="4" fill="#ffffffaa" />
+<rect x="172" y="362" width="520" height="54" rx="8" fill="#8e5aa8" stroke="#1d1d2b" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="632" y="371" width="53" height="36" rx="3" fill="#fff7e6" />
+<rect x="212" y="384" width="150" height="9" rx="4" fill="#ffffffaa" />
+<circle cx="780" cy="560" r="150" fill="#ffd166" opacity=".16"/><circle cx="780" cy="560" r="90" fill="#ffd166" opacity=".25"/>
+<path d="M780 500 q46 62 0 108 q-46 -46 0 -108" fill="#ffb703" stroke="#1d1d2b" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M700 640 q80 60 170 -10 q-10 80 -60 90 h-60 q-40 -10 -50 -80 Z" fill="#c9893a" stroke="#1d1d2b" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="735" y="716" width="90" height="24" rx="6" fill="#c9893a" stroke="#1d1d2b" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M930 846 L1010 768 H1330 L1290 846 Z" fill="#fff7e6" stroke="#1d1d2b" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1010 795 h240 M995 815 h220" stroke="#7d6a55" stroke-width="7"/>
+<path d="M1385 830 q-20 -70 20 -80 h50 q40 10 20 80 Z" fill="#26547c" stroke="#1d1d2b" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1430 750 Q1450 590 1545 520 Q1560 630 1440 740" fill="#fff" stroke="#1d1d2b" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="0" y="0" width="1600" height="130" rx="0" fill="#241833" />
+<text x="800" y="90" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="68" fill="#fff" text-anchor="middle" >Ghalib at 229: 7 books, in order</text></svg>
