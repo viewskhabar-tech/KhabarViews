@@ -8,6 +8,7 @@ Edit site.json for your name, domain, AdSense ID and categories.
 Add an article by creating a file in content/articles/ (copy _TEMPLATE.html).
 """
 import html, json, math, os, re, shutil
+from urllib.parse import quote
 from datetime import datetime, timedelta, timezone
 from email.utils import format_datetime
 
@@ -445,8 +446,11 @@ def build_home(arts):
     # Old "featured: yes" stories must not pin the big slot for days.
     fresh = [a for a in arts if a["date"] >= arts[0]["date"] - timedelta(hours=24)]
     lead = next((a for a in fresh if a["featured"]), None) or \
-        next((a for a in fresh if a["trending"]), None) or arts[0]
-    side = [a for a in arts if a is not lead][:3]
+        next((a for a in fresh if a["trending"]), None) or \
+        next((a for a in arts if a["category"] != "comedy"), arts[0])
+    # Comedy never takes the lead by being newest, and gets at most one of the three side slots.
+    joke = next((a for a in arts if a["category"] == "comedy"), None)
+    side = [a for a in arts if a is not lead and (a["category"] != "comedy" or a is joke)][:3]
     used = {lead["slug"], *[a["slug"] for a in side]}
     latest = [a for a in arts if a["slug"] not in used][:10]
     rows = ""
@@ -557,34 +561,41 @@ def column_box(col, arts, limit=4):
 </section>'''
 
 
+COMEDY_HEAD = '<link rel="stylesheet" href="/static/comedy.css"><script src="/static/comedy.js" defer></script>'
+
+
+def comedy_share(a):
+    txt = quote(f'{a["title"]}\n{BASE}{a["url"]}')
+    return f'<a class="cwa" href="https://wa.me/?text={txt}" target="_blank" rel="noopener">Family group mein bhejo</a>'
+
+
 def comedy_hub(arts):
-    """Top of the Comedy page: today's Fufa ji gag, its history, and the weekly series timetable."""
-    out = ""
-    fl = fufa_latest(arts, 7)
-    if fl:
-        t, rest = fl[0], fl[1:]
-        hist = "".join(f'<li><span>Day {a["fufa_day"]}</span> <a href="{a["url"]}">{esc(a["fufa"])}</a></li>' for a in rest)
-        out += f'''<section class="fufa-hub" id="fufa" aria-labelledby="fufa-h">
-  <p class="fk">Roz ka running gag · Naraazgi Meter Day {t["fufa_day"]} 😤</p>
-  <h2 id="fufa-h">Aaj Fufa ji naraaz kyun hain?</h2>
-  <p class="fnow">{esc(t["fufa"])} <a href="{t["url"]}">Aaj ka episode →</a></p>
-  {f'<details><summary>Pichhle dinon ki naraazgi</summary><ul>{hist}</ul></details>' if hist else ""}
-</section>'''
+    """Top of the Comedy page: the Fufa ji game, then the newest scenes readable in place, then the weekly formats.
+    A comedy story is shown in place when its body has a <!--more--> line; everything above that line is the scene."""
+    fl = fufa_latest(arts)
+    today = (f'<p><b>Aaj Fufa ji naraaz kyun hain?</b> {esc(fl[0]["fufa"])}</p>') if fl else ""
+    out = f'''<section class="game" id="fufa" aria-labelledby="fufa-h"><div>
+  <h2 id="fufa-h">Fufa ji ko manao</h2>
+  <div class="gplay" hidden><p>Shaadi hai. Fufa ji gate pe hain. Aapke paas 4 mauke hain.</p>
+  <svg class="gface" viewBox="0 0 240 200" role="img" aria-label="Fufa ji ka chehra"></svg>
+  <div class="gcard"><div class="glab"></div><div class="gbar"><i></i></div><p class="gsay" aria-live="polite"></p><div class="gopt"></div></div></div>
+  {today}
+</div></section>'''
+    scenes = [a for a in arts if a["category"] == "comedy" and "<!--more-->" in a["body"]][:3]
+    for i, a in enumerate(scenes):
+        scene = a["body"].split("<!--more-->")[0]
+        out += f'''<section class="cstory"><h2><a href="{a["url"]}">{esc(a["title"])}</a></h2>
+  <p class="meta"><time datetime="{iso(a["date"])}" data-ago>{fdate(a["date"])}</time></p>
+  <div class="prose">{scene}</div>{comedy_share(a)}</section>'''
+        if i == 0:
+            out += ad("header", "ad-leader")
     cols = [c for c in COLS.values() if c["category"] == "comedy"]
     if cols:
-        rows = ""
-        for col in cols:
-            eps = [a for a in arts if a["column"] == col["slug"]]
-            latest = (f'<a class="ep" href="{eps[0]["url"]}">{esc(eps[0]["title"])}</a>' if eps
-                      else '<span class="ep soon">Pehla episode jald aa raha hai</span>')
-            rows += (f'<li><span class="day">{esc(col.get("day", ""))}</span><div><h3><a href="/column/{col["slug"]}.html">'
-                     f'{esc(col["name"])}</a></h3><p>{esc(col["tagline"])}</p>{latest}</div></li>')
+        rows = "".join(f'<li><a href="/column/{c["slug"]}.html">{esc(c.get("day", ""))}: {esc(c["name"])}</a></li>' for c in cols)
         cast = SITE.get("comedy_cast_url", "")
-        out += f'''<section class="series" aria-labelledby="series-h">
-  <div class="colhead"><h2 id="series-h">Hafte ka comedy timetable</h2><p>Har din ek series, wahi kirdaar, nayi khabar.</p>
-  {f'<a class="more" href="{cast}">Kirdaaron se miliye →</a>' if cast else ""}</div>
-  <ul>{rows}</ul>
-</section>'''
+        if cast:
+            rows += f'<li><a href="{cast}">Kirdaaron se miliye</a></li>'
+        out += f'<section class="ctable"><h2>Kis din kya aata hai</h2><ul>{rows}</ul></section>'
     return out
 
 
@@ -626,7 +637,7 @@ def build_category(c, arts):
             else:
                 boxes = "".join(column_box(col, arts) for col in COLS.values() if col["category"] == c["slug"])
             if boxes:
-                inner = boxes + '<div class="sh"><h2>Latest stories</h2></div>' + inner
+                inner = boxes + f'<div class="sh"><h2>{"Aur comedy" if c["slug"] == "comedy" else "Latest stories"}</h2></div>' + inner
             if c["slug"] == "books":
                 # Stories go first so new posts are visible without scrolling past every shelf
                 inner = '<div class="sh"><h2>Latest book stories and Authors Speak</h2></div>' + inner + pager(base, n, pages) + books_hub()
@@ -635,9 +646,10 @@ def build_category(c, arts):
         path = f"{base}.html" if n == 1 else f"{base}-page-{n}.html"
         body = f'''<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › <span>{esc(c["name"])}</span></nav>
 <header class="cathead"><h1>{esc(name)}</h1><p>{esc(c["desc"])}</p></header>
-{ad("header", "ad-leader")}
+{"" if c["slug"] == "comedy" and n == 1 else ad("header", "ad-leader")}
 <div class="cols"><div class="maincol"><div class="list">{inner}</div>{pg}</div>{sidebar(arts)}</div>'''
-        out[path] = page(name, body, desc=c["desc"], path=path, active=c["slug"])
+        out[path] = page(name, body, desc=c["desc"], path=path, active=c["slug"],
+                         extra_head=COMEDY_HEAD if c["slug"] == "comedy" else "")
     return out
 
 
@@ -646,7 +658,7 @@ def fufa_box(a):
         return ""
     return (f'<aside class="fufa-box"><p class="fk">Naraazgi Meter · Day {a["fufa_day"]} 😤</p>'
             f'<p><b>Aaj Fufa ji naraaz kyun hain?</b> {esc(a["fufa"])}</p>'
-            f'<p class="fmore">Kal phir naraaz honge. <a href="/category/comedy.html#fufa">Poori naraazgi history →</a></p></aside>')
+            f'<p class="fmore">Aap mana sakte ho? <a href="/category/comedy.html#fufa">Fufa ji ko manao →</a></p></aside>')
 
 
 def episode_nav(a, arts):
@@ -829,6 +841,7 @@ def build_article(a, arts):
   {hero}
   {sample}
   <div class="prose">{body_html}</div>
+  {comedy_share(a) if a["category"] == "comedy" else ""}
   {pdf_box}
   {episode_nav(a, arts)}
   {fufa_box(a)}
@@ -858,6 +871,7 @@ def build_article(a, arts):
             f'<meta property="article:modified_time" content="{iso(a["updated"] or a["date"])}">'
             f'<meta property="article:section" content="{esc(c["name"])}">'
             + "".join(f'<meta property="article:tag" content="{esc(t)}">' for t in a["tags"]) +
+            (COMEDY_HEAD if a["category"] == "comedy" else "") +
             f'<script type="application/ld+json">{json.dumps(ld)}</script>'
             f'<script type="application/ld+json">{json.dumps(crumbs)}</script>')
     return page(a["title"], body, desc=a["meta_description"] or a["summary"], path=a["url"], active=a["category"],
