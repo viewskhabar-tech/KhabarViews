@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="'Trebuchet MS', Arial, sans-serif">
+<rect x="0" y="0" width="1600" height="900" rx="0" fill="#fbbf24" />
+<circle cx="1370" cy="190" r="110" fill="#fff7ed" />
+<rect x="0" y="560" width="1600" height="340" rx="0" fill="#92400e" />
+<path d="M0 620 L180 660 L300 600 L460 690 L640 610 L820 700 L1010 610 L1180 690 L1380 620 L1600 680 M180 660 L140 790 L260 900 M460 690 L420 800 L520 900 M820 700 L760 810 L860 900 M1180 690 L1140 800 L1250 900 M140 790 L0 820 M420 800 L260 830 M760 810 L560 800 M1140 800 L940 820 M1380 620 L1440 780 L1600 810 M1440 780 L1390 900" fill="none" stroke="#451a03" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
+<text x="80" y="130" font-size="76" font-weight="bold" fill="#431407" text-anchor="start">175 days of guaranteed work</text>
+<text x="80" y="195" font-size="42" font-weight="bold" fill="#7c2d12" text-anchor="start">Notified drought areas in 5 states, 2026-27</text>
+<g transform="translate(420 270) "><rect x="60" y="250" width="26" height="330" rx="0" fill="#451a03" />
+<rect x="674" y="250" width="26" height="330" rx="0" fill="#451a03" />
+<rect x="0" y="0" width="760" height="290" rx="22" fill="#fffbeb" stroke="#451a03" stroke-width="10"/>
+<text x="140" y="150" font-size="120" font-weight="bold" fill="#431407" text-anchor="middle">125</text>
+<text x="280" y="145" font-size="90" font-weight="bold" fill="#b45309" text-anchor="middle">+</text>
+<text x="385" y="150" font-size="120" font-weight="bold" fill="#15803d" text-anchor="middle">50</text>
+<text x="500" y="145" font-size="90" font-weight="bold" fill="#b45309" text-anchor="middle">=</text>
+<text x="635" y="150" font-size="120" font-weight="bold" fill="#b91c1c" text-anchor="middle">175</text>
+<text x="380" y="240" font-size="42" font-weight="bold" fill="#431407" text-anchor="middle">days per rural household</text>
+</g>
+<g transform="translate(210 430) "><path d="M0 0 V230" fill="none" stroke="#fde68a" stroke-width="24" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-45 0 H45" fill="none" stroke="#fde68a" stroke-width="24" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-65 225 H65 V320 Q0 420 -65 320Z" fill="#cbd5e1" stroke="#64748b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<g transform="translate(1370 650) "><path d="M-120 0 Q0 -110 120 0Z" fill="#78350f" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-140 0 H140 L95 120 H-95Z" fill="#d97706" stroke="#451a03" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-120 40 H120 M-108 80 H108" fill="none" stroke="#451a03" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+</svg>

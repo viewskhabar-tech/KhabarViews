@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="'Trebuchet MS', Arial, sans-serif">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7e22ce"/><stop offset="1" stop-color="#db2777"/></linearGradient></defs><rect x="0" y="0" width="1600" height="900" rx="0" fill="url(#g)" />
+<circle cx="1480" cy="110" r="200" fill="#fff" opacity="0.08"/>
+<text x="80" y="140" font-size="96" font-weight="bold" fill="#fff" text-anchor="start">Bollywood Gupshup</text>
+<text x="80" y="210" font-size="44" font-weight="bold" fill="#fef3c7" text-anchor="start">Chatpati baatein, 26 December</text>
+<g transform="translate(90 330) rotate(-5)"><rect x="0" y="0" width="290" height="380" rx="10" fill="#fffbeb" />
+<path d="M35 130 H250 M35 180 H230 M35 230 H250" fill="none" stroke="#93c5fd" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="145" y="85" font-size="40" font-weight="bold" fill="#b91c1c" text-anchor="middle">Dear Amma</text>
+<path d="M145 340 C70 290 95 245 145 280 C195 245 220 290 145 340Z" fill="#ef4444" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<g transform="translate(590 320) "><path d="M0 40 V10 A22 22 0 1 0 -22 -12" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 40 L-120 95 H120Z" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-105 95 H105 L150 380 Q110 345 75 380 Q35 345 0 380 Q-35 345 -75 380 Q-110 345 -150 380Z" fill="#dc2626" stroke="#fde047" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="0" cy="205" r="54" fill="#fde047" />
+<text x="0" y="232" font-size="76" font-weight="bold" fill="#b91c1c" text-anchor="middle">?</text>
+</g>
+<g transform="translate(880 520) "><circle cx="-42" cy="-62" r="24" fill="#b45309" />
+<circle cx="42" cy="-62" r="24" fill="#b45309" />
+<ellipse cx="0" cy="105" rx="82" ry="92" fill="#b45309"/><circle cx="0" cy="0" r="70" fill="#b45309" />
+<ellipse cx="0" cy="22" rx="30" ry="22" fill="#fde68a"/><circle cx="-24" cy="-14" r="8" fill="#1f2937" />
+<circle cx="24" cy="-14" r="8" fill="#1f2937" />
+<circle cx="0" cy="14" r="8" fill="#1f2937" />
+<path d="M-50 78 H50" fill="none" stroke="#16a34a" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<g transform="translate(1080 520) "><circle cx="-42" cy="-62" r="24" fill="#d97706" />
+<circle cx="42" cy="-62" r="24" fill="#d97706" />
+<ellipse cx="0" cy="105" rx="82" ry="92" fill="#d97706"/><circle cx="0" cy="0" r="70" fill="#d97706" />
+<ellipse cx="0" cy="22" rx="30" ry="22" fill="#fde68a"/><circle cx="-24" cy="-14" r="8" fill="#1f2937" />
+<circle cx="24" cy="-14" r="8" fill="#1f2937" />
+<circle cx="0" cy="14" r="8" fill="#1f2937" />
+<path d="M-50 78 H50" fill="none" stroke="#16a34a" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<rect x="935" y="610" width="90" height="85" rx="8" fill="#2563eb" />
+<rect x="973" y="610" width="14" height="85" rx="0" fill="#fde047" />
+<g transform="translate(1250 440) "><rect x="0" y="60" width="280" height="210" rx="10" fill="#111827" />
+<rect x="0" y="0" width="280" height="55" rx="6" fill="#111827" transform="rotate(-8 0 55)"/>
+<path d="M20 10 l40 35 M90 2 l40 35 M160 -8 l40 35 M225 -16 l40 35" fill="none" stroke="#fff" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" />
+<text x="140" y="150" font-size="42" font-weight="bold" fill="#fde047" text-anchor="middle">Beparwah</text>
+<text x="140" y="215" font-size="36" font-weight="bold" fill="#fff" text-anchor="middle">26 March</text>
+</g>
+<text x="235" y="810" font-size="40" font-weight="bold" fill="#fff" text-anchor="middle">Pyaari chitthi</text>
+<text x="590" y="810" font-size="40" font-weight="bold" fill="#fff" text-anchor="middle">Superhero?</text>
+<text x="980" y="810" font-size="40" font-weight="bold" fill="#fff" text-anchor="middle">Hum teeno</text>
+<text x="1390" y="810" font-size="40" font-weight="bold" fill="#fff" text-anchor="middle">Naya poster</text>
+</svg>

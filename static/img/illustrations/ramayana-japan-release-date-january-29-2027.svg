@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="'Trebuchet MS', Arial, sans-serif">
+<rect x="0" y="0" width="1600" height="900" rx="0" fill="#fff7ed" />
+<circle cx="440" cy="520" r="250" fill="#dc2626" />
+<path d="M0 900 L260 620 L400 740 L560 560 L900 900Z" fill="#1e3a8a" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M500 628 L560 560 L625 625 L590 612 L560 640 L530 612Z" fill="#fff" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" />
+<text x="80" y="130" font-size="76" font-weight="bold" fill="#7f1d1d" text-anchor="start">Ramayana goes to Japan</text>
+<text x="80" y="195" font-size="42" font-weight="bold" fill="#9a3412" text-anchor="start">In cinemas there from 29 January 2027</text>
+<path d="M330 290 Q590 460 330 660" fill="none" stroke="#f59e0b" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M330 290 L240 475 L330 660" fill="none" stroke="#fef3c7" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M240 475 H640" fill="none" stroke="#fef3c7" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M690 475 L630 445 V505Z" fill="#fef3c7" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(870 270) "><rect x="0" y="0" width="650" height="560" rx="22" fill="#fff" stroke="#fdba74" stroke-width="6"/>
+<text x="325" y="65" font-size="40" font-weight="bold" fill="#7f1d1d" text-anchor="middle">Indian films in Japan (yen)</text>
+<text x="35" y="140" font-size="38" font-weight="bold" fill="#1f2937" text-anchor="start">RRR</text>
+<rect x="35" y="155" width="580" height="34" rx="6" fill="#dc2626" />
+<text x="615" y="140" font-size="38" font-weight="bold" fill="#1f2937" text-anchor="end">2,420 million</text>
+<text x="35" y="240" font-size="38" font-weight="bold" fill="#1f2937" text-anchor="start">Muthu</text>
+<rect x="35" y="255" width="97" height="34" rx="6" fill="#f59e0b" />
+<text x="615" y="240" font-size="38" font-weight="bold" fill="#1f2937" text-anchor="end">405 million</text>
+<text x="35" y="340" font-size="38" font-weight="bold" fill="#1f2937" text-anchor="start">Baahubali 2</text>
+<rect x="35" y="355" width="73" height="34" rx="6" fill="#f59e0b" />
+<text x="615" y="340" font-size="38" font-weight="bold" fill="#1f2937" text-anchor="end">305 million</text>
+<text x="35" y="440" font-size="38" font-weight="bold" fill="#1f2937" text-anchor="start">Ramayana</text>
+<rect x="35" y="455" width="0" height="34" rx="6" fill="#1e3a8a" />
+<text x="615" y="440" font-size="38" font-weight="bold" fill="#1f2937" text-anchor="end">29 January</text>
+<text x="325" y="540" font-size="30" font-weight="bold" fill="#6b7280" text-anchor="middle">Source: Sacnilk</text>
+</g>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="'Trebuchet MS', Arial, sans-serif">
+<rect x="0" y="0" width="1600" height="900" rx="0" fill="#065f46" />
+<path d="M0 700 Q800 560 1600 700 V900 H0Z" fill="#16a34a" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" />
+<text x="80" y="130" font-size="76" font-weight="bold" fill="#fff" text-anchor="start">31 runs in one over</text>
+<text x="80" y="195" font-size="42" font-weight="bold" fill="#a7f3d0" text-anchor="start">Shreyanka Patil: a new women's List A world record</text>
+<g transform="translate(210 250) "><rect x="0" y="0" width="1180" height="330" rx="24" fill="#0f172a" stroke="#fbbf24" stroke-width="10"/>
+<text x="590" y="70" font-size="42" font-weight="bold" fill="#fde68a" text-anchor="middle">48th over, Karnataka v Tripura</text>
+<circle cx="130" cy="195" r="72" fill="#dc2626" />
+<text x="130" y="225" font-size="86" font-weight="bold" fill="#fff" text-anchor="middle">6</text>
+<circle cx="314" cy="195" r="72" fill="#dc2626" />
+<text x="314" y="225" font-size="86" font-weight="bold" fill="#fff" text-anchor="middle">6</text>
+<circle cx="498" cy="195" r="72" fill="#dc2626" />
+<text x="498" y="225" font-size="86" font-weight="bold" fill="#fff" text-anchor="middle">6</text>
+<circle cx="682" cy="195" r="72" fill="#dc2626" />
+<text x="682" y="225" font-size="86" font-weight="bold" fill="#fff" text-anchor="middle">6</text>
+<circle cx="866" cy="195" r="72" fill="#dc2626" />
+<text x="866" y="225" font-size="86" font-weight="bold" fill="#fff" text-anchor="middle">6</text>
+<circle cx="1050" cy="195" r="72" fill="#334155" />
+<text x="1050" y="225" font-size="86" font-weight="bold" fill="#fff" text-anchor="middle">1</text>
+<text x="590" y="310" font-size="36" font-weight="bold" fill="#cbd5e1" text-anchor="middle">Old record: 29</text>
+</g>
+<g transform="translate(360 740) rotate(62)"><rect x="-32" y="-110" width="64" height="250" rx="14" fill="#f5d0a0" stroke="#92400e" stroke-width="6"/>
+<rect x="-11" y="-210" width="22" height="105" rx="8" fill="#1d4ed8" />
+</g>
+<circle cx="690" cy="690" r="46" fill="#b91c1c" />
+<path d="M660 660 Q695 690 665 725 M680 655 Q715 690 685 728" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="1120" y="730" font-size="120" font-weight="bold" fill="#fde047" text-anchor="middle">124</text>
+<text x="1120" y="790" font-size="46" font-weight="bold" fill="#fff" text-anchor="middle">off 59 balls, from No. 7</text>
+</svg>
