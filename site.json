@@ -34,10 +34,10 @@
     {
       "slug": "upsc",
       "name": "UPSC Current Affairs",
+      "nav": "UPSC",
       "desc": "Daily current affairs for UPSC and state PSC aspirants, sorted by GS paper, with prelims facts, mains angles, practice questions and a free PDF.",
       "color": "#a21caf",
-      "pdf": true,
-      "highlight": true
+      "pdf": true
     },
     {
       "slug": "world",
