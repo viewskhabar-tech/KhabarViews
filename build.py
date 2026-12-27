@@ -452,14 +452,14 @@ def page(title, body, desc="", path="/", active="", og_type="website", image="",
 
 # ---------------------------------------------------------------- pages
 def build_home(arts):
-    # Lead story: a featured (else trending) news story from the last 24 hours, else the newest news story.
+    # Lead story, from the last 24 hours: featured, else trending in India/World/Business, else the newest of those.
     # Old "featured: yes" stories must not pin the big slot for days. Opinion, comedy, books, UPSC notes and
     # the gossip column have their own rows further down and never open the page.
     news = [a for a in arts if a["category"] in NEWS_CATS and not a["column"]] or arts
     fresh = [a for a in news if a["date"] >= arts[0]["date"] - timedelta(hours=24)]
     lead = next((a for a in fresh if a["featured"]), None) or \
         next((a for a in fresh if a["trending"] and a["category"] in ("india", "world", "business")), None) or \
-        next((a for a in fresh if a["trending"]), None) or news[0]
+        next((a for a in fresh if a["category"] in ("india", "world", "business")), None) or news[0]
     # Side slots: the newest story of three other sections, so the top of the page shows the range of the day.
     side, seen = [], {lead["category"]}
     for a in news:
