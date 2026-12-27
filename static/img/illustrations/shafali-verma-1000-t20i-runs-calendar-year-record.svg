@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="'Trebuchet MS', Arial, sans-serif">
+<rect x="0" y="0" width="1600" height="900" rx="0" fill="#0c4a6e" />
+<text x="80" y="130" font-size="72" font-weight="bold" fill="#fff" text-anchor="start">1,000 runs in one year</text>
+<text x="80" y="198" font-size="42" font-weight="bold" fill="#bae6fd" text-anchor="start">Women's T20Is in 2026, a record for Shafali Verma</text>
+<text x="80" y="310" font-size="34" font-weight="bold" fill="#e0f2fe" text-anchor="start">Shafali Verma</text>
+<rect x="80" y="322" width="757.4399999999999" height="54" rx="8" fill="#f59e0b" />
+<text x="760" y="363" font-size="42" font-weight="bold" fill="#0f172a" text-anchor="end">1,052</text>
+<text x="80" y="435" font-size="34" font-weight="bold" fill="#e0f2fe" text-anchor="start">N. Koncharoenkai</text>
+<rect x="80" y="447" width="596.88" height="54" rx="8" fill="#60a5fa" />
+<text x="656.88" y="488" font-size="42" font-weight="bold" fill="#0f172a" text-anchor="end">829</text>
+<text x="80" y="560" font-size="34" font-weight="bold" fill="#e0f2fe" text-anchor="start">Laura Wolvaardt</text>
+<rect x="80" y="572" width="593.28" height="54" rx="8" fill="#60a5fa" />
+<text x="653.28" y="613" font-size="42" font-weight="bold" fill="#0f172a" text-anchor="end">824</text>
+<text x="80" y="685" font-size="34" font-weight="bold" fill="#e0f2fe" text-anchor="start">Smriti Mandhana</text>
+<rect x="80" y="697" width="591.12" height="54" rx="8" fill="#60a5fa" />
+<text x="651.12" y="738" font-size="42" font-weight="bold" fill="#0f172a" text-anchor="end">821</text>
+<path d="M800 262 V775" fill="none" stroke="#fde047" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"stroke-dasharray="14 14"/>
+<text x="815" y="770" font-size="36" font-weight="bold" fill="#fde047" text-anchor="start">1,000</text>
+<g transform="translate(1290 520) rotate(28)"><rect x="-55" y="-120" width="110" height="370" rx="26" fill="#d6a25e" />
+<rect x="-18" y="-265" width="36" height="155" rx="12" fill="#7c2d12" />
+</g><circle cx="1080" cy="690" r="58" fill="#b91c1c" />
+<path d="M1040 655 Q1080 690 1040 728 M1120 655 Q1080 690 1120 728" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

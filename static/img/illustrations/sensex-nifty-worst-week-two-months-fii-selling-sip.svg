@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="'Trebuchet MS', Arial, sans-serif">
+<rect x="0" y="0" width="1600" height="900" rx="0" fill="#1e293b" />
+<text x="80" y="130" font-size="72" font-weight="bold" fill="#fff" text-anchor="start">Worst week in 2 months</text>
+<text x="80" y="198" font-size="42" font-weight="bold" fill="#cbd5e1" text-anchor="start">Sensex and Nifty, week ended 24 December 2026</text>
+<rect x="80" y="260" width="700" height="540" rx="24" fill="#0f172a" />
+<path d="M110 360 H750" fill="none" stroke="#334155" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M110 460 H750" fill="none" stroke="#334155" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M110 560 H750" fill="none" stroke="#334155" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M110 660 H750" fill="none" stroke="#334155" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M120 340 L210 380 L280 350 L360 470 L440 440 L520 560 L590 530 L700 690" fill="none" stroke="#f87171" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M640 690 H700 V628" fill="none" stroke="#f87171" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="120" y="765" font-size="46" font-weight="bold" fill="#fecaca" text-anchor="start">Sensex: down 1,475 points</text>
+<text x="1190" y="310" font-size="42" font-weight="bold" fill="#fff" text-anchor="middle">Shares bought and sold, ₹ crore</text>
+<rect x="920" y="370" width="210" height="322" rx="10" fill="#dc2626" />
+<rect x="1230" y="380" width="210" height="312" rx="10" fill="#16a34a" />
+<text x="1025" y="540" font-size="46" font-weight="bold" fill="#fff" text-anchor="middle">13,804</text>
+<text x="1335" y="540" font-size="46" font-weight="bold" fill="#fff" text-anchor="middle">13,357</text>
+<path d="M860 692 H1500" fill="none" stroke="#94a3b8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1025" y="745" font-size="36" font-weight="bold" fill="#fecaca" text-anchor="middle">Foreigners</text>
+<text x="1025" y="790" font-size="36" font-weight="bold" fill="#fecaca" text-anchor="middle">sold</text>
+<text x="1335" y="745" font-size="36" font-weight="bold" fill="#bbf7d0" text-anchor="middle">Indian funds</text>
+<text x="1335" y="790" font-size="36" font-weight="bold" fill="#bbf7d0" text-anchor="middle">bought</text>
+</svg>

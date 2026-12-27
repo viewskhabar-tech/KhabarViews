@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="'Trebuchet MS', Arial, sans-serif">
+<rect x="0" y="0" width="1600" height="900" rx="0" fill="#4c0519" />
+<text x="80" y="130" font-size="72" font-weight="bold" fill="#fff" text-anchor="start">King: day 3 and a shorter cut</text>
+<text x="80" y="198" font-size="42" font-weight="bold" fill="#fecdd3" text-anchor="start">Box office to Saturday, 26 December 2026</text>
+<rect x="110" y="336.0" width="165" height="394.0" rx="10" fill="#facc15" />
+<text x="192" y="316.0" font-size="42" font-weight="bold" fill="#fff" text-anchor="middle">₹49.25</text>
+<text x="192" y="785" font-size="42" font-weight="bold" fill="#fef3c7" text-anchor="middle">Thu</text>
+<rect x="325" y="364.0" width="165" height="366.0" rx="10" fill="#facc15" />
+<text x="407" y="344.0" font-size="42" font-weight="bold" fill="#fff" text-anchor="middle">₹45.75</text>
+<text x="407" y="785" font-size="42" font-weight="bold" fill="#fef3c7" text-anchor="middle">Fri</text>
+<rect x="540" y="445.6" width="165" height="284.4" rx="10" fill="#fb923c" />
+<text x="622" y="425.6" font-size="42" font-weight="bold" fill="#fff" text-anchor="middle">₹35.55</text>
+<text x="622" y="785" font-size="42" font-weight="bold" fill="#fef3c7" text-anchor="middle">Sat</text>
+<text x="400" y="838" font-size="34" font-weight="bold" fill="#fde68a" text-anchor="middle">₹ crore net, India</text>
+<path d="M800 270 V830" fill="none" stroke="#7f1d1d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="860" y="400" width="270" height="190" rx="6" fill="#111827" />
+<rect x="874" y="412" width="24" height="20" rx="4" fill="#f8fafc" />
+<rect x="874" y="558" width="24" height="20" rx="4" fill="#f8fafc" />
+<rect x="918" y="412" width="24" height="20" rx="4" fill="#f8fafc" />
+<rect x="918" y="558" width="24" height="20" rx="4" fill="#f8fafc" />
+<rect x="962" y="412" width="24" height="20" rx="4" fill="#f8fafc" />
+<rect x="962" y="558" width="24" height="20" rx="4" fill="#f8fafc" />
+<rect x="1006" y="412" width="24" height="20" rx="4" fill="#f8fafc" />
+<rect x="1006" y="558" width="24" height="20" rx="4" fill="#f8fafc" />
+<rect x="1050" y="412" width="24" height="20" rx="4" fill="#f8fafc" />
+<rect x="1050" y="558" width="24" height="20" rx="4" fill="#f8fafc" />
+<rect x="874" y="446" width="242" height="98" rx="6" fill="#94a3b8" />
+<rect x="1260" y="400" width="270" height="190" rx="6" fill="#111827" />
+<rect x="1274" y="412" width="24" height="20" rx="4" fill="#f8fafc" />
+<rect x="1274" y="558" width="24" height="20" rx="4" fill="#f8fafc" />
+<rect x="1318" y="412" width="24" height="20" rx="4" fill="#f8fafc" />
+<rect x="1318" y="558" width="24" height="20" rx="4" fill="#f8fafc" />
+<rect x="1362" y="412" width="24" height="20" rx="4" fill="#f8fafc" />
+<rect x="1362" y="558" width="24" height="20" rx="4" fill="#f8fafc" />
+<rect x="1406" y="412" width="24" height="20" rx="4" fill="#f8fafc" />
+<rect x="1406" y="558" width="24" height="20" rx="4" fill="#f8fafc" />
+<rect x="1450" y="412" width="24" height="20" rx="4" fill="#f8fafc" />
+<rect x="1450" y="558" width="24" height="20" rx="4" fill="#f8fafc" />
+<rect x="1274" y="446" width="242" height="98" rx="6" fill="#94a3b8" />
+<g transform="translate(1195 500)"><path d="M-34 -170 L20 60 M34 -170 L-20 60" fill="none" stroke="#e5e7eb" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="-34" cy="96" r="36" fill="none" stroke="#f87171" stroke-width="16"/>
+<circle cx="34" cy="96" r="36" fill="none" stroke="#f87171" stroke-width="16"/>
+</g><text x="1195" y="730" font-size="56" font-weight="bold" fill="#fff" text-anchor="middle">9 minutes shorter</text>
+<text x="1195" y="790" font-size="42" font-weight="bold" fill="#fde68a" text-anchor="middle">3 hr 17 min to 3 hr 8 min</text>
+</svg>

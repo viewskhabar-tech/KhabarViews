@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="'Trebuchet MS', Arial, sans-serif">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7e22ce"/><stop offset="1" stop-color="#db2777"/></linearGradient></defs>
+<rect x="0" y="0" width="1600" height="900" rx="0" fill="url(#g)" />
+<text x="80" y="130" font-size="72" font-weight="bold" fill="#fff" text-anchor="start">Bollywood Gupshup</text>
+<text x="80" y="198" font-size="42" font-weight="bold" fill="#fef3c7" text-anchor="start">Chatpati baatein, 27 December</text>
+<circle cx="1480" cy="110" r="200" fill="#fff" opacity="0.08"/>
+<g transform="translate(90 390)"><rect x="0" y="150" width="300" height="170" rx="16" fill="#f472b6" />
+<rect x="40" y="60" width="220" height="100" rx="14" fill="#fde68a" />
+<path d="M0 190 Q37 230 75 190 T150 190 T225 190 T300 190" fill="none" stroke="#fff" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="80" y="0" width="14" height="60" rx="4" fill="#60a5fa" />
+<path d="M87 -30 q16 22 0 30 q-16 -8 0 -30" fill="#fbbf24" stroke="#f59e0b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="145" y="0" width="14" height="60" rx="4" fill="#60a5fa" />
+<path d="M152 -30 q16 22 0 30 q-16 -8 0 -30" fill="#fbbf24" stroke="#f59e0b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="210" y="0" width="14" height="60" rx="4" fill="#60a5fa" />
+<path d="M217 -30 q16 22 0 30 q-16 -8 0 -30" fill="#fbbf24" stroke="#f59e0b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="150" y="290" font-size="60" font-weight="bold" fill="#831843" text-anchor="middle">61</text>
+</g><g transform="translate(480 360)"><rect x="0" y="0" width="14" height="360" rx="6" fill="#e5e7eb" />
+<rect x="14" y="0" width="44" height="40" rx="0" fill="#fff" />
+<rect x="58" y="0" width="44" height="40" rx="0" fill="#111827" />
+<rect x="102" y="0" width="44" height="40" rx="0" fill="#fff" />
+<rect x="146" y="0" width="44" height="40" rx="0" fill="#111827" />
+<rect x="190" y="0" width="44" height="40" rx="0" fill="#fff" />
+<rect x="234" y="0" width="44" height="40" rx="0" fill="#111827" />
+<rect x="14" y="40" width="44" height="40" rx="0" fill="#111827" />
+<rect x="58" y="40" width="44" height="40" rx="0" fill="#fff" />
+<rect x="102" y="40" width="44" height="40" rx="0" fill="#111827" />
+<rect x="146" y="40" width="44" height="40" rx="0" fill="#fff" />
+<rect x="190" y="40" width="44" height="40" rx="0" fill="#111827" />
+<rect x="234" y="40" width="44" height="40" rx="0" fill="#fff" />
+<rect x="14" y="80" width="44" height="40" rx="0" fill="#fff" />
+<rect x="58" y="80" width="44" height="40" rx="0" fill="#111827" />
+<rect x="102" y="80" width="44" height="40" rx="0" fill="#fff" />
+<rect x="146" y="80" width="44" height="40" rx="0" fill="#111827" />
+<rect x="190" y="80" width="44" height="40" rx="0" fill="#fff" />
+<rect x="234" y="80" width="44" height="40" rx="0" fill="#111827" />
+<rect x="14" y="120" width="44" height="40" rx="0" fill="#111827" />
+<rect x="58" y="120" width="44" height="40" rx="0" fill="#fff" />
+<rect x="102" y="120" width="44" height="40" rx="0" fill="#111827" />
+<rect x="146" y="120" width="44" height="40" rx="0" fill="#fff" />
+<rect x="190" y="120" width="44" height="40" rx="0" fill="#111827" />
+<rect x="234" y="120" width="44" height="40" rx="0" fill="#fff" />
+<rect x="14" y="160" width="44" height="40" rx="0" fill="#fff" />
+<rect x="58" y="160" width="44" height="40" rx="0" fill="#111827" />
+<rect x="102" y="160" width="44" height="40" rx="0" fill="#fff" />
+<rect x="146" y="160" width="44" height="40" rx="0" fill="#111827" />
+<rect x="190" y="160" width="44" height="40" rx="0" fill="#fff" />
+<rect x="234" y="160" width="44" height="40" rx="0" fill="#111827" />
+</g><circle cx="630" cy="640" r="70" fill="#dc2626" />
+<text x="630" y="668" font-size="80" font-weight="bold" fill="#fff" text-anchor="middle">4</text>
+<g transform="translate(985 540) rotate(20)"><ellipse cx="0" cy="90" rx="105" ry="95" fill="#d97706"/><ellipse cx="0" cy="-20" rx="75" ry="65" fill="#d97706"/><circle cx="0" cy="55" r="34" fill="#451a03" />
+<rect x="-14" y="-245" width="28" height="280" rx="6" fill="#78350f" />
+<rect x="-26" y="-290" width="52" height="55" rx="8" fill="#451a03" />
+<path d="M-6 -240 V120 M6 -240 V120" fill="none" stroke="#fef3c7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</g><path d="M850 400 V330 L900 318 V388" fill="none" stroke="#fde047" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="836" cy="402" r="16" fill="#fde047" />
+<circle cx="886" cy="390" r="16" fill="#fde047" />
+<path d="M1370 330 L1450 460 H1290Z" fill="#16a34a" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1370 410 L1480 570 H1260Z" fill="#16a34a" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1370 510 L1510 680 H1230Z" fill="#16a34a" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="1345" y="680" width="50" height="50" rx="0" fill="#78350f" />
+<circle cx="1340" cy="440" r="13" fill="#fde047" />
+<circle cx="1405" cy="520" r="13" fill="#f87171" />
+<circle cx="1320" cy="560" r="13" fill="#60a5fa" />
+<circle cx="1300" cy="650" r="13" fill="#fde047" />
+<circle cx="1390" cy="630" r="13" fill="#f472b6" />
+<circle cx="1450" cy="655" r="13" fill="#f87171" />
+<circle cx="1370" cy="322" r="22" fill="#fde047" />
+<text x="240" y="810" font-size="40" font-weight="bold" fill="#fff" text-anchor="middle">Bhai ka cake</text>
+<text x="610" y="810" font-size="40" font-weight="bold" fill="#fff" text-anchor="middle">Race 4 kab?</text>
+<text x="980" y="810" font-size="40" font-weight="bold" fill="#fff" text-anchor="middle">Virus ka gaana</text>
+<text x="1370" y="810" font-size="40" font-weight="bold" fill="#fff" text-anchor="middle">SRK ka gift</text>
+</svg>
