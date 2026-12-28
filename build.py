@@ -30,6 +30,7 @@ PREFIX = re.sub(r"^https?://[^/]+", "", BASE)   # e.g. "/khabarbrief" on GitHub 
 CATS = {c["slug"]: c for c in SITE["categories"]}
 COLS = {c["slug"]: c for c in SITE.get("columns", [])}
 YEAR = datetime.now().year
+NEWS_CATS = {"india", "world", "business", "tech", "sports", "entertainment"}   # hard news, for the homepage lead
 IST = timezone(timedelta(hours=5, minutes=30))   # story dates in content/ are India time
 PER_PAGE = 20                                     # stories per section page before "Older stories"
 CAT_CSS = "".join(f'.k-{c["slug"]}{{color:{c.get("color", "#c8102e")}}}.ph-{c["slug"]}{{--pc:{c.get("color", "#334")}}}'
@@ -272,13 +273,11 @@ def pager(base, n, pages):
 
 # ---------------------------------------------------------------- pieces
 def ad(slot_name, size_class="ad-box"):
-    """Ad container. No AdSense ID -> visible placeholder (for design).
-    AdSense ID + slot ID -> real ad unit. AdSense ID only -> hidden (Auto ads fills the page)."""
+    """Ad container. AdSense ID + slot ID -> real ad unit. Otherwise nothing: an empty box marked
+    "Advertisement" makes the site look unfinished (and Auto ads places its own units)."""
     client = SITE.get("adsense_client", "").strip()
     slot = SITE.get("ad_slots", {}).get(slot_name, "").strip()
-    if not client:
-        return f'<div class="ad {size_class}" aria-hidden="true"><span>Advertisement</span></div>'
-    if not slot:
+    if not client or not slot:
         return ""
     return (f'<div class="ad {size_class} live"><ins class="adsbygoogle" style="display:block" '
             f'data-ad-client="{esc(client)}" data-ad-slot="{esc(slot)}" data-ad-format="auto" '
@@ -317,13 +316,32 @@ def nav(active=""):
     for c in SITE["categories"]:
         cls = " ".join(x for x in ("on" if active == c["slug"] else "", "hl" if c.get("highlight") else "") if x)
         on = f' class="{cls}"' if cls else ""
-        items.append(f'<li><a href="/category/{c["slug"]}.html"{on}>{esc(c["name"])}</a></li>')
+        items.append(f'<li><a href="/category/{c["slug"]}.html"{on}>{esc(c.get("nav", c["name"]))}</a></li>')
     return "\n".join(items)
 
 
-def sidebar(arts, exclude=None):
-    pool = [a for a in arts if a["slug"] != exclude]
-    trend = [a for a in pool if a["trending"]] or pool
+def newsletter_box():
+    """Only when a real sign-up service is set in site.json: a form that goes nowhere loses readers' trust."""
+    action = SITE.get("newsletter_action", "").strip()
+    if not action:
+        return ""
+    return f'''<section class="widget news-letter">
+    <h2 class="wt">Get the weekly brief</h2>
+    <p>The week's biggest stories and sharpest views, in one email.</p>
+    <form action="{esc(action)}" method="post" class="nl">
+      <label class="sr" for="nl-email">Email address</label>
+      <input id="nl-email" type="email" name="email" placeholder="you@example.com" required>
+      <button type="submit">Subscribe</button>
+    </form>
+  </section>'''
+
+
+def sidebar(arts, exclude=None, comedy=False):
+    """comedy=True (Comedy pages only) adds the Fufa ji box; news pages stay free of jokes."""
+    pool = [a for a in arts if a["slug"] != exclude and (comedy or a["category"] != "comedy")]
+    recent = [a for a in pool if a["date"] >= arts[0]["date"] - timedelta(days=3)]
+    trend = [a for a in recent if a["trending"] and a["category"] in NEWS_CATS and not a["column"]]
+    trend += [a for a in pool if a not in trend and a["category"] in NEWS_CATS and not a["column"]]
     li = "".join(
         f'<li><span class="n">{i}</span><a href="{a["url"]}">{esc(a["title"])}</a></li>'
         for i, a in enumerate(trend[:5], 1))
@@ -338,18 +356,10 @@ def sidebar(arts, exclude=None):
         for c in SITE["categories"])
     return f'''<aside class="sidebar">
   {ad("sidebar", "ad-rect")}
-  <section class="widget"><h2 class="wt">Trending</h2><ol class="trend">{li}</ol></section>
-  {fufa_widget(arts)}
+  <section class="widget"><h2 class="wt">Top stories</h2><ol class="trend">{li}</ol></section>
+  {fufa_widget(arts) if comedy else ""}
   <section class="widget"><h2 class="wt">Just in</h2><ul class="justin">{latest}</ul></section>
-  <section class="widget news-letter">
-    <h2 class="wt">Get the weekly brief</h2>
-    <p>The week's biggest stories and sharpest views, in one email.</p>
-    <form action="{esc(SITE.get("newsletter_action", "") or "/contact.html")}" method="post" class="nl">
-      <label class="sr" for="nl-email">Email address</label>
-      <input id="nl-email" type="email" name="email" placeholder="you@example.com" required>
-      <button type="submit">Subscribe</button>
-    </form>
-  </section>
+  {newsletter_box()}
   <section class="widget"><h2 class="wt">Sections</h2><ul class="catlist">{cats}</ul></section>
   {ad("sidebar2", "ad-tall")}
 </aside>'''
@@ -428,7 +438,7 @@ def page(title, body, desc="", path="/", active="", og_type="website", image="",
 </main>
 <footer class="footer"><div class="wrap">
   <div class="fcol"><a class="logo" href="/"><img src="/static/logo/logo-dark.svg" alt="{esc(SITE["name"])}" width="180" height="40"></a>
-    <p>{esc(SITE["tagline"])}. Independent reporting and explainers for engineers, students and the curious.</p></div>
+    <p>{esc(SITE["tagline"])}. News, explainers and opinion for readers in India.</p></div>
   <div class="fcol"><h3>Sections</h3><ul>{"".join(f'<li><a href="/category/{c["slug"]}.html">{esc(c["name"])}</a></li>' for c in SITE["categories"])}</ul></div>
   <div class="fcol"><h3>Company</h3><ul>
     <li><a href="/about.html">About us</a></li><li><a href="/editorial-policy.html">Editorial policy</a></li>
@@ -442,17 +452,24 @@ def page(title, body, desc="", path="/", active="", og_type="website", image="",
 
 # ---------------------------------------------------------------- pages
 def build_home(arts):
-    # Lead story: a featured (else trending) story from the last 24 hours, else the newest story.
-    # Old "featured: yes" stories must not pin the big slot for days.
-    fresh = [a for a in arts if a["date"] >= arts[0]["date"] - timedelta(hours=24)]
+    # Lead story, from the last 24 hours: featured, else trending in India/World/Business, else the newest of those.
+    # Old "featured: yes" stories must not pin the big slot for days. Opinion, comedy, books, UPSC notes and
+    # the gossip column have their own rows further down and never open the page.
+    news = [a for a in arts if a["category"] in NEWS_CATS and not a["column"]] or arts
+    fresh = [a for a in news if a["date"] >= arts[0]["date"] - timedelta(hours=24)]
     lead = next((a for a in fresh if a["featured"]), None) or \
-        next((a for a in fresh if a["trending"]), None) or \
-        next((a for a in arts if a["category"] != "comedy"), arts[0])
-    # Comedy never takes the lead by being newest, and gets at most one of the three side slots.
-    joke = next((a for a in arts if a["category"] == "comedy"), None)
-    side = [a for a in arts if a is not lead and (a["category"] != "comedy" or a is joke)][:3]
+        next((a for a in fresh if a["trending"] and a["category"] in ("india", "world", "business")), None) or \
+        next((a for a in fresh if a["category"] in ("india", "world", "business")), None) or news[0]
+    # Side slots: the newest story of three other sections, so the top of the page shows the range of the day.
+    side, seen = [], {lead["category"]}
+    for a in news:
+        if a is not lead and a["category"] not in seen:
+            side.append(a)
+            seen.add(a["category"])
+        if len(side) == 3:
+            break
     used = {lead["slug"], *[a["slug"] for a in side]}
-    latest = [a for a in arts if a["slug"] not in used][:10]
+    latest = [a for a in arts if a["slug"] not in used and a["category"] != "comedy"][:10]
     rows = ""
     for c in SITE["categories"]:
         ca = [a for a in arts if a["category"] == c["slug"]][:3]
@@ -614,7 +631,7 @@ def build_column(col, arts):
         body = f'''<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/category/{c["slug"]}.html">{esc(c["name"])}</a> › <span>{esc(col["name"])}</span></nav>
 <header class="cathead colpage"><h1>{esc(name)}</h1><p>{esc(col["desc"])}</p></header>
 {ad("header", "ad-leader")}
-<div class="cols"><div class="maincol"><div class="list">{inner}</div>{pager(base, n, pages)}</div>{sidebar(arts)}</div>'''
+<div class="cols"><div class="maincol"><div class="list">{inner}</div>{pager(base, n, pages)}</div>{sidebar(arts, comedy=c["slug"] == "comedy")}</div>'''
         out[path] = page(name, body, desc=col["desc"], path=path, active=c["slug"])
     return out
 
@@ -647,7 +664,7 @@ def build_category(c, arts):
         body = f'''<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › <span>{esc(c["name"])}</span></nav>
 <header class="cathead"><h1>{esc(name)}</h1><p>{esc(c["desc"])}</p></header>
 {"" if c["slug"] == "comedy" and n == 1 else ad("header", "ad-leader")}
-<div class="cols"><div class="maincol"><div class="list">{inner}</div>{pg}</div>{sidebar(arts)}</div>'''
+<div class="cols"><div class="maincol"><div class="list">{inner}</div>{pg}</div>{sidebar(arts, comedy=c["slug"] == "comedy")}</div>'''
         out[path] = page(name, body, desc=c["desc"], path=path, active=c["slug"],
                          extra_head=COMEDY_HEAD if c["slug"] == "comedy" else "")
     return out
@@ -847,11 +864,12 @@ def build_article(a, arts):
   {fufa_box(a)}
   {f'<ul class="tags">{tags}</ul>' if tags else ""}
   <div class="authorbox"><span class="avatar lg">{esc(a["author"][0])}</span><div><b>{esc(a["author"])}</b>
-    <p>Writes for {esc(SITE["name"])}. Spotted an error? <a href="/contact.html">Tell us</a> and we will correct it.</p></div></div>
+    <p>{"This is satire. The characters and events are made up." if a["category"] == "comedy" else 'Prepared with the help of AI tools from the sources linked in the story. <a href="/editorial-policy.html">How we work</a>.'}
+    Spotted an error? <a href="/contact.html">Tell us</a> and we will correct it.</p></div></div>
   {ad("after_article", "ad-leader")}
   <section class="related"><div class="sh"><h2>Read next</h2><a class="more" href="/category/{c["slug"]}.html">More {esc(c["name"])} →</a></div><div class="grid3">{rel}</div></section>
 </article>
-{sidebar(arts, a["slug"])}
+{sidebar(arts, a["slug"], comedy=a["category"] == "comedy")}
 </div>'''
     ld = {"@context": "https://schema.org", "@type": "NewsArticle", "headline": a["title"][:110],
           "description": a["summary"], "datePublished": iso(a["date"]),

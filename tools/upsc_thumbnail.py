@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Make the daily thumbnail for a UPSC Current Affairs edition (original artwork, 1600x900 PNG).
+Make the daily thumbnail for a UPSC Current Affairs edition (a plain title card, 1600x900 PNG).
 
     python3 tools/upsc_thumbnail.py 2026-12-10 "GS2|Polity|Delimitation ratification" "GS3|Economy|Sagarmala 2.0" ...
 
@@ -15,9 +15,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 W, H = 1600, 900
-INK, BRAND, PAPER, CREAM = "#1f2937", "#a21caf", "#fffdf7", "#f5efe0"
-PAPER_COLORS = {"GS1": "#b45309", "GS2": "#1d4ed8", "GS3": "#047857", "GS4": "#7c3aed",
-                "Essay": "#be123c", "Report": "#0e7490", "Prelims": "#0e7490"}
+NAVY, BRAND = "#0f1b2d", "#c8102e"
 FONT_DIRS = ["/usr/share/fonts/truetype/dejavu", "/usr/share/fonts/dejavu", "/usr/share/fonts/TTF"]
 
 
@@ -37,52 +35,29 @@ def main():
     label = f"{d.day} {d.strftime('%B %Y')}"
     slug = f"upsc-current-affairs-{d.day}-{d.strftime('%B').lower()}-{d.year}"
 
-    im = Image.new("RGB", (W, H), CREAM)
+    # A plain typographic cover: no drawn props, so it sits quietly beside the news photos.
+    im = Image.new("RGB", (W, H), NAVY)
     dr = ImageDraw.Draw(im)
-    # desk shadow and notebook
-    dr.rounded_rectangle((70, 70, W - 70, H - 50), 26, fill="#e2d8c3")
-    dr.rounded_rectangle((60, 55, W - 80, H - 65), 26, fill=PAPER, outline="#d6cbb3", width=3)
-    # ruled lines and margin
-    for y in range(235, H - 80, 52):
-        dr.line((90, y, W - 110, y), fill="#dbe7f5", width=2)
-    dr.line((250, 70, 250, H - 80), fill="#f3b4c4", width=3)
-    # spiral rings
-    for y in range(110, H - 100, 70):
-        dr.ellipse((38, y, 82, y + 30), outline="#6b7280", width=5)
-    # header band
-    dr.rounded_rectangle((280, 85, 1000, 150), 14, fill=BRAND)
-    dr.text((305, 96), "UPSC CURRENT AFFAIRS", font=font(True, 40), fill="white")
-    dr.text((280, 162), label, font=font(True, 58), fill=INK)
-    # topic tabs
-    y = 262
+    dr.rectangle((0, 0, 18, H), fill=BRAND)
+    dr.text((90, 72), "UPSC CURRENT AFFAIRS", font=font(True, 34), fill="#cbd5e1")
+    dr.text((90, 122), label, font=font(True, 84), fill="white")
+    dr.line((90, 252, W - 90, 252), fill="#475569", width=3)
+    y, step = 278, min(96, 560 // max(1, len(topics)))
     for paper, subject, head in topics:
-        col = PAPER_COLORS.get(paper.strip(), "#334155")
-        dr.rounded_rectangle((280, y, 470, y + 62), 12, fill=col)
-        tw = dr.textlength(paper.strip(), font=font(True, 30))
-        dr.text((375 - tw / 2, y + 13), paper.strip(), font=font(True, 30), fill="white")
-        dr.text((495, y + 2), subject.strip(), font=font(True, 22), fill=col)
-        dr.text((495, y + 27), head.strip(), font=font(False, 30), fill=INK)
-        y += 84
-    # pen
-    dr.polygon([(1250, 760), (1480, 170), (1510, 182), (1282, 772)], fill="#334155")
-    dr.polygon([(1250, 760), (1282, 772), (1255, 800)], fill="#fcd34d")
-    dr.rectangle((1458, 210, 1478, 226), fill=BRAND)
-    # sticky note
-    dr.polygon([(1130, 120), (1390, 100), (1410, 330), (1150, 350)], fill="#fde68a")
-    dr.text((1165, 150), "Prelims facts", font=font(True, 28), fill=INK)
-    dr.text((1165, 195), "Mains angles", font=font(True, 28), fill=INK)
-    dr.text((1165, 240), "Practice Qs", font=font(True, 28), fill=INK)
-    dr.text((1165, 285), "Free PDF", font=font(True, 28), fill=BRAND)
-    # footer
-    dr.text((280, H - 116), "KhabarViews · daily notes for UPSC and state PSC aspirants",
-            font=font(False, 26), fill="#4b5563")
+        dr.text((90, y + 14), paper.strip(), font=font(True, 34), fill="#fbbf24")
+        size = 40
+        while size > 24 and dr.textlength(head.strip(), font=font(False, size)) > W - 90 - 270:
+            size -= 1
+        dr.text((270, y + 10 + (40 - size) // 2), head.strip(), font=font(False, size), fill="white")
+        dr.line((90, y + step - 8, W - 90, y + step - 8), fill="#263449", width=2)
+        y += step
+    dr.text((90, H - 58), "KhabarViews  |  Notes, practice questions and free PDF", font=font(False, 26), fill="#94a3b8")
 
     out = os.path.join(ROOT, "static", "img", "illustrations", slug + ".png")
     im.save(out, optimize=True)
-    alt = (f'Illustration of an open ruled notebook headed "UPSC Current Affairs, {label}" with coloured '
-           "tabs listing today's topics by GS paper: " + "; ".join(f"{p.strip()} {s.strip()}" for p, s, _ in topics)
-           + ", beside a pen and a sticky note")
-    print(f"image: /static/img/illustrations/{slug}.png\nimage_alt: {alt}\nimage_credit: Illustration: KhabarViews")
+    alt = (f'Title card reading "UPSC Current Affairs, {label}" with the day\'s topics by GS paper: '
+           + "; ".join(f"{p.strip()} {h.strip()}" for p, _, h in topics))
+    print(f"image: /static/img/illustrations/{slug}.png\nimage_alt: {alt}\nimage_credit: Graphic: KhabarViews")
 
 
 if __name__ == "__main__":
