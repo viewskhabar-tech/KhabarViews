@@ -22,7 +22,7 @@ from urllib.parse import quote, unquote, urlencode
 from urllib.request import Request, urlopen
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-AGENT = "image-picker/1.0 (manual editorial photo search)"
+AGENT = "KhabarViewsPhotoFinder/1.0 (https://www.khabarviews.in; viewskhabar@gmail.com)"  # Commons asks tools to say who runs them
 SITE = "https://commons.wikimedia.org"
 OK_LICENCE = re.compile(r"^(CC0|Public domain|PDM?\b|CC BY(-SA)? \d|GODL)", re.I)
 SKIP = re.compile(r"\b(map|logo|diagram|chart|graph|poster|cartoon)\b", re.I)
@@ -134,9 +134,12 @@ def details(titles):
             if not OK_LICENCE.match(lic):
                 out[p["title"]] = f"licence not accepted: {lic or 'none given'}"
                 continue
+            who = re.sub(r"^No machine-readable author provided\. (.+?) assumed.*$", r"\1", who)
+            who = re.sub(r"^The original uploader was (.+?) at .*$", r"\1", who)
+            who = re.sub(r"^This Photo was taken by (.+?) ?\. Feel.*$", r"\1", who, flags=re.I)
             if len(who) > 80:
                 who = who[:80].rsplit(" ", 1)[0] + "…"
-            thumb = info.get("thumburl", info["url"]).split("?")[0]
+            thumb = info.get("thumburl", info["url"]).split("?")[0].replace("//thumb.wikimedia.org/", "//upload.wikimedia.org/")
             out[p["title"]] = {
                 "image": thumb, "image_credit": f"File photo: {who or 'Unknown author'} / Wikimedia Commons ({lic})",
                 "image_source": f"{SITE}/wiki/{quote(p['title'].replace(' ', '_'))}",

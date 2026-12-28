@@ -60,7 +60,7 @@ The local preview works at the domain root, so for a local test set `url` in `si
 
 ## Thumbnails (every story must have one)
 `build.py` stops with an error if a published story has no `image:`, no `image_alt:` or no `image_credit:`, or if a local image file is missing. That keeps homepage cards, section pages and social share previews (`og:image`) from ever showing a blank box.
-- **Every section except Comedy and UPSC needs a real photo, not a drawing.** Drawn pictures on hard news made the site look fake.
+- **Every section except Comedy and UPSC needs a real photo, not a drawing.** Drawn pictures on hard news made the site look fake, so `build.py` stops if a story dated 31 December 2026 or later uses one.
 - **How to find one:** `python3 tools/find_photo.py category "Person or place name"` lists free-licence photos from Wikimedia Commons and saves a preview sheet to look at. `python3 tools/find_photo.py use "File:Name.jpg"` checks the licence and prints the `image`, `image_credit` and `image_source` lines. If Commons is busy, `python3 tools/find_photo.py library cricket` lists photos already used here that can be used again.
 - **Pick an honest picture:** the main person, place, building or object in the story. It must not suggest something that is not true: no photo of a different disaster, no recognisable private person beside a story about crime, illness, debt or fraud. Old or general pictures say "File photo" in the credit, and `image_alt` describes what the photo really shows.
 - **Bollywood Gupshup:** a free-licence photo of a star named in that day's column, taken at a public event. Never pair a star's photo with a court case, illness or another negative item.

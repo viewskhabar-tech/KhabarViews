@@ -7,7 +7,7 @@ Static news-site generator. No libraries needed, only Python 3.8+.
 Edit site.json for your name, domain, AdSense ID and categories.
 Add an article by creating a file in content/articles/ (copy _TEMPLATE.html).
 """
-import html, json, math, os, re, shutil
+import hashlib, html, json, math, os, re, shutil
 from urllib.parse import quote
 from datetime import datetime, timedelta, timezone
 from email.utils import format_datetime
@@ -32,8 +32,11 @@ COLS = {c["slug"]: c for c in SITE.get("columns", [])}
 YEAR = datetime.now().year
 NEWS_CATS = {"india", "world", "business", "tech", "sports", "entertainment"}   # hard news, for the homepage lead
 IST = timezone(timedelta(hours=5, minutes=30))   # story dates in content/ are India time
+# Changes whenever the CSS or JS changes, so returning readers never see a new page with old styles.
+ASSET_V = hashlib.md5(b"".join(open(os.path.join(ROOT, "static", f), "rb").read()
+                               for f in ("style.css", "comedy.css", "main.js", "comedy.js"))).hexdigest()[:8]
 PER_PAGE = 20                                     # stories per section page before "Older stories"
-CAT_CSS = "".join(f'.k-{c["slug"]}{{color:{c.get("color", "#c8102e")}}}.ph-{c["slug"]}{{--pc:{c.get("color", "#334")}}}'
+CAT_CSS = "".join(f'.ph-{c["slug"]}{{--pc:{c.get("color", "#334")}}}'
                   for c in SITE["categories"])
 esc = html.escape
 
@@ -97,6 +100,10 @@ def add_article_covers(body):
 
 
 # ---------------------------------------------------------------- content
+DRAWN_CATS = {"comedy", "upsc"}  # only these may use drawn pictures
+PHOTOS_FROM = "2026-12-31"        # stories dated from this day must carry a real photo
+
+
 def check_thumbnail(fn, meta):
     """Every published story must have a thumbnail with alt text and a credit, or the build stops."""
     img = meta.get("image", "").strip()
@@ -112,6 +119,9 @@ def check_thumbnail(fn, meta):
         problems.append("no 'image_alt:' line (describe the picture)")
     if img and not meta.get("image_credit", "").strip():
         problems.append("no 'image_credit:' line (say who made or licensed the picture)")
+    drawn = re.search(r"/(illustrations|cartoons)/", img) or meta.get("image_credit", "").startswith(("Illustration", "Graphic"))
+    if drawn and meta.get("category", "").strip() not in DRAWN_CATS and meta.get("date", "") >= PHOTOS_FROM:
+        problems.append("a drawing on a news story: use a real free-licence photo (python3 tools/find_photo.py)")
     if problems:
         raise SystemExit(f"{fn}: " + "; ".join(problems) + ". See 'Thumbnails' in README.md.")
 
@@ -241,6 +251,7 @@ def responsive(src):
 
 SIZES = {
     "lg": "(max-width:980px) 100vw, 680px",
+    "top": "(max-width:720px) 100vw, 460px",
     "row": "130px",
     "list": "(max-width:720px) 120px, 240px",
     "sm": "(max-width:720px) 100vw, 300px",
@@ -337,9 +348,10 @@ def newsletter_box():
   </section>'''
 
 
-def sidebar(arts, exclude=None, comedy=False):
-    """comedy=True (Comedy pages only) adds the Fufa ji box; news pages stay free of jokes."""
-    pool = [a for a in arts if a["slug"] != exclude and (comedy or a["category"] != "comedy")]
+def sidebar(arts, exclude=(), comedy=False, just_in=True):
+    """exclude: slugs already on the page. comedy=True (Comedy pages only) adds the Fufa ji box; news pages
+    stay free of jokes. just_in=False on the homepage, where the main column is already the latest list."""
+    pool = [a for a in arts if a["slug"] not in exclude and (comedy or a["category"] != "comedy")]
     recent = [a for a in pool if a["date"] >= arts[0]["date"] - timedelta(days=3)]
     trend = [a for a in recent if a["trending"] and a["category"] in NEWS_CATS and not a["column"]]
     trend += [a for a in pool if a not in trend and a["category"] in NEWS_CATS and not a["column"]]
@@ -351,17 +363,13 @@ def sidebar(arts, exclude=None, comedy=False):
         f'<li><a href="{a["url"]}">{esc(a["title"])}</a>'
         f'<time datetime="{iso(a["date"])}" data-ago>{fdate(a["date"])}</time></li>'
         for a in [x for x in pool if x["slug"] not in shown][:5])
-    cats = "".join(
-        f'<li><a href="/category/{c["slug"]}.html">{esc(c["name"])}</a>'
-        f'<span>{sum(1 for a in arts if a["category"] == c["slug"])}</span></li>'
-        for c in SITE["categories"])
+    just = f'<section class="widget"><h2 class="wt">Just in</h2><ul class="justin">{latest}</ul></section>' if just_in else ""
     return f'''<aside class="sidebar">
   {ad("sidebar", "ad-rect")}
   <section class="widget"><h2 class="wt">Top stories</h2><ol class="trend">{li}</ol></section>
   {fufa_widget(arts) if comedy else ""}
-  <section class="widget"><h2 class="wt">Just in</h2><ul class="justin">{latest}</ul></section>
+  {just}
   {newsletter_box()}
-  <section class="widget"><h2 class="wt">Sections</h2><ul class="catlist">{cats}</ul></section>
   {ad("sidebar2", "ad-tall")}
 </aside>'''
 
@@ -390,8 +398,8 @@ def page(title, body, desc="", path="/", active="", og_type="website", image="",
                   if f"//{h}/" in body)
     tick = ""
     if ticker:
-        items = "".join(f'<a href="{a["url"]}">{esc(a["title"])}</a>' for a in ticker[:6])
-        tick = f'<div class="ticker"><div class="wrap"><b>Latest</b><div class="tk"><div class="tk-in">{items}{items}</div></div></div></div>'
+        items = "".join(f'<a href="{a["url"]}">{esc(a["title"])}</a>' for a in ticker)
+        tick = f'<div class="ticker"><div class="wrap"><b>Latest</b><div class="tk">{items}</div></div></div>'
     today = datetime.now().strftime("%A, %d %B %Y")
     return f'''<!DOCTYPE html>
 <html lang="{SITE["language"]}" data-base="{PREFIX}">
@@ -415,8 +423,9 @@ def page(title, body, desc="", path="/", active="", og_type="website", image="",
 <meta name="twitter:image" content="{img}">{pre}
 <link rel="alternate" type="application/rss+xml" title="{esc(SITE["name"])}" href="/rss.xml">
 <link rel="icon" href="/static/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/static/apple-touch-icon.png"><meta name="theme-color" content="#c8102e">
-<link rel="stylesheet" href="/static/style.css">
-<script>try{{if(localStorage.theme==="dark"||(!localStorage.theme&&matchMedia("(prefers-color-scheme: dark)").matches))document.documentElement.classList.add("dark")}}catch(e){{}}</script>
+<link rel="preload" href="/static/fonts/source-serif-4-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/static/style.css?v={ASSET_V}">
+<script>try{{if(localStorage.theme==="dark")document.documentElement.classList.add("dark")}}catch(e){{}}</script>
 <style>{CAT_CSS}</style>
 {ads_js}{ga_js}{extra_head}
 </head>
@@ -446,7 +455,7 @@ def page(title, body, desc="", path="/", active="", og_type="website", image="",
     <li><a href="/contact.html">Contact</a></li><li><a href="/contact.html#complaints">Complaints</a></li><li><a href="/privacy-policy.html">Privacy policy</a></li>
     <li><a href="/terms.html">Terms of use</a></li><li><a href="/disclaimer.html">Disclaimer</a></li></ul></div>
 </div><div class="wrap copy">© {YEAR} {esc(SITE["name"])}. All rights reserved.</div></footer>
-<script src="/static/main.js" defer></script>
+<script src="/static/main.js?v={ASSET_V}" defer></script>
 </body>
 </html>'''
 
@@ -501,14 +510,14 @@ def build_home(arts):
     {ad("infeed", "ad-leader")}
     {rows}
   </div>
-  {sidebar(arts)}
+  {sidebar(arts, exclude=used, just_in=False)}
 </div>'''
     ld = {"@context": "https://schema.org", "@type": "WebSite", "name": SITE["name"], "url": BASE + "/",
           "potentialAction": {"@type": "SearchAction", "target": BASE + "/search.html?q={q}", "query-input": "required name=q"}}
     org = {"@context": "https://schema.org", "@type": "NewsMediaOrganization", "name": SITE["name"], "url": BASE + "/",
            "logo": BASE + "/static/logo.png", "publishingPrinciples": BASE + "/editorial-policy.html"}
     head = f'<script type="application/ld+json">{json.dumps(ld)}</script><script type="application/ld+json">{json.dumps(org)}</script>'
-    return page(SITE["name"], body, path="/", active="home", extra_head=head, ticker=arts)
+    return page(SITE["name"], body, path="/", active="home", extra_head=head, ticker=[a for a in latest if a["category"] in NEWS_CATS][:3] or latest[:3])
 
 
 def books_hub():
@@ -587,7 +596,7 @@ def column_box(col, arts, limit=4):
 </section>'''
 
 
-COMEDY_HEAD = '<link rel="stylesheet" href="/static/comedy.css"><script src="/static/comedy.js" defer></script>'
+COMEDY_HEAD = '<link rel="stylesheet" href="/static/comedy.css?v=' + ASSET_V + '"><script src="/static/comedy.js?v=' + ASSET_V + '" defer></script>'
 
 
 def comedy_share(a):
@@ -648,22 +657,27 @@ def build_column(col, arts):
 def build_category(c, arts):
     """Returns {file path: html}. Page 1 keeps the column box (and the Books shelves); older stories
     go to /category/<slug>-page-2.html and on, so section pages stay small and fast."""
-    ca = [a for a in arts if a["category"] == c["slug"]]
+    # Column pieces (Bollywood Gupshup) have their own box and pages, so they don't also fill the news list.
+    ca = [a for a in arts if a["category"] == c["slug"] and (c["slug"] == "comedy" or not a["column"])]
     base = f"/category/{c['slug']}"
     pages = max(1, math.ceil(len(ca) / PER_PAGE))
     out = {}
     for n in range(1, pages + 1):
         chunk = ca[(n - 1) * PER_PAGE:n * PER_PAGE]
-        inner = "".join(card(a, "list", eager=(n == 1 and i == 0 and c["slug"] not in
-                                               {col["category"] for col in COLS.values()}))
+        # Page 1 opens with the newest story large, like a section front.
+        inner = "".join(card(a, "top" if n == 1 and i == 0 and c["slug"] != "comedy" else "list",
+                             eager=(n == 1 and i == 0 and c["slug"] != "comedy"))
                         for i, a in enumerate(chunk)) or '<p class="empty">No stories here yet.</p>'
         if n == 1:
             if c["slug"] == "comedy":
                 boxes = comedy_hub(arts)
             else:
                 boxes = "".join(column_box(col, arts) for col in COLS.values() if col["category"] == c["slug"])
-            if boxes:
-                inner = boxes + f'<div class="sh"><h2>{"Aur comedy" if c["slug"] == "comedy" else "Latest stories"}</h2></div>' + inner
+            if boxes and c["slug"] == "comedy":
+                inner = boxes + '<div class="sh"><h2>Aur comedy</h2></div>' + inner
+            elif boxes:  # news first, then the column box, then the rest of the news
+                first = card(chunk[0], "top", eager=True) if chunk else ""
+                inner = first + boxes + '<div class="sh"><h2>Latest stories</h2></div>' + inner[len(first):]
             if c["slug"] == "books":
                 # Stories go first so new posts are visible without scrolling past every shelf
                 inner = '<div class="sh"><h2>Latest book stories and Authors Speak</h2></div>' + inner + pager(base, n, pages) + books_hub()
@@ -881,7 +895,7 @@ def build_article(a, arts):
   {ad("after_article", "ad-leader")}
   <section class="related"><div class="sh"><h2>Read next</h2><a class="more" href="/category/{c["slug"]}.html">More {esc(c["name"])} →</a></div><div class="grid3">{rel}</div></section>
 </article>
-{sidebar(arts, a["slug"], comedy=a["category"] == "comedy")}
+{sidebar(arts, [a["slug"]], comedy=a["category"] == "comedy")}
 </div>'''
     ld = {"@context": "https://schema.org", "@type": "Article" if a["category"] == "comedy" else "NewsArticle", "headline": a["title"][:110],
           "description": a["summary"], "datePublished": iso(a["date"]),
