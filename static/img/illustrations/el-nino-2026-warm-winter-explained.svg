@@ -10,9 +10,10 @@
 <text x="610" y="570" font-size="34" fill="#fff" text-anchor="middle" font-weight="bold">Pacific +</text>
 <path d="M710,320 Q760,300 780,360 Q770,420 720,400 Z" fill="#65a30d"/>
 <text x="520" y="870" font-size="28" fill="#e0f2fe" text-anchor="middle">Niño 3.4 index: record high in October (IMD)</text>
-<g transform="translate(1130,430)">
-<path d="M-90,-170 L20,-200 L70,-150 L90,-60 L40,40 L0,170 L-40,60 L-120,0 L-140,-90 Z" fill="#fde68a" stroke="#fff" stroke-width="5"/>
-<text y="-60" font-size="40" fill="#7c2d12" text-anchor="middle" font-weight="bold">India</text>
+<g transform="translate(1110,430)">
+<rect x="-190" y="-150" width="380" height="250" rx="24" fill="#fde68a" stroke="#fff" stroke-width="5"/>
+<text y="-65" font-size="46" fill="#7c2d12" text-anchor="middle" font-weight="bold">Winter in India</text>
+<text y="50" font-size="84" fill="#dc2626" text-anchor="middle" font-weight="bold">↑ °C</text>
 </g>
 <text x="1130" y="660" font-size="32" fill="#fde68a" text-anchor="middle" font-weight="bold">Warmer than normal winter</text>
 <g transform="translate(1420,400)">

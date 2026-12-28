@@ -161,6 +161,7 @@ def load_articles():
             "tags": [t.strip() for t in meta.get("tags", "").split(",") if t.strip()],
             "featured": meta.get("featured", "no").lower() == "yes",
             "trending": meta.get("trending", "no").lower() == "yes",
+            "real_news": meta.get("real_news", "no").lower() == "yes",  # Comedy section, but true stories
             "sample": meta.get("sample", "no").lower() == "yes",
             "body": body.strip(),
             "minutes": max(1, math.ceil(words / 220)),
@@ -380,7 +381,7 @@ def page(title, body, desc="", path="/", active="", og_type="website", image="",
     ga = SITE.get("google_analytics_id", "").strip()
     ga_js = (f'<script async src="https://www.googletagmanager.com/gtag/js?id={esc(ga)}"></script>'
              f'<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments)}}'
-             f'gtag("js",new Date());gtag("config","{esc(ga)}");</script>') if ga else ""
+             f'{CONSENT_JS}gtag("js",new Date());gtag("config","{esc(ga)}");</script>') if ga else ""
     img = image or "/static/og-default.png"
     img = img if img.startswith("http") else BASE + img
     img_alt = f'<meta property="og:image:alt" content="{esc(image_alt)}">' if image_alt else ""
@@ -442,12 +443,20 @@ def page(title, body, desc="", path="/", active="", og_type="website", image="",
   <div class="fcol"><h3>Sections</h3><ul>{"".join(f'<li><a href="/category/{c["slug"]}.html">{esc(c["name"])}</a></li>' for c in SITE["categories"])}</ul></div>
   <div class="fcol"><h3>Company</h3><ul>
     <li><a href="/about.html">About us</a></li><li><a href="/editorial-policy.html">Editorial policy</a></li>
-    <li><a href="/contact.html">Contact</a></li><li><a href="/privacy-policy.html">Privacy policy</a></li>
+    <li><a href="/contact.html">Contact</a></li><li><a href="/contact.html#complaints">Complaints</a></li><li><a href="/privacy-policy.html">Privacy policy</a></li>
     <li><a href="/terms.html">Terms of use</a></li><li><a href="/disclaimer.html">Disclaimer</a></li></ul></div>
 </div><div class="wrap copy">© {YEAR} {esc(SITE["name"])}. All rights reserved.</div></footer>
 <script src="/static/main.js" defer></script>
 </body>
 </html>'''
+
+
+# Visitors in the EEA, UK and Switzerland must agree before analytics or ad cookies are set. Until a consent
+# message is live there (AdSense > Privacy & messaging), storage stays off for those countries only.
+CONSENT_REGIONS = ("AT BE BG HR CY CZ DK EE FI FR DE GR HU IE IT LV LT LU MT NL PL PT RO SK SI ES SE "
+                   "IS LI NO GB CH").split()
+CONSENT_JS = ('gtag("consent","default",{"ad_storage":"denied","ad_user_data":"denied","ad_personalization":"denied",'
+              '"analytics_storage":"denied","region":' + json.dumps(CONSENT_REGIONS) + '});')
 
 
 # ---------------------------------------------------------------- pages
@@ -818,6 +827,9 @@ def build_article(a, arts):
         related.insert(0, also)
     rel = "".join(card(x, "sm", False) for x in related[:6])
     body_html = "".join(parts)
+    if a["category"] == "comedy" and not a["real_news"] and 'class="satire-note"' not in body_html:
+        # Every made-up story says so on the page, so nobody takes it for news.
+        body_html = '<p class="satire-note">Comedy / satire. Yeh khabar nahi hai.</p>' + body_html
     tags = "".join(f'<li>{esc(t)}</li>' for t in a["tags"])
     upd = (f' · Updated <time datetime="{iso(a["updated"])}">{fdate(a["updated"])}</time>' if a["updated"] else "")
     sample = ('<div class="notice"><b>Sample article.</b> This story shows the layout. Check every fact, '
@@ -864,14 +876,14 @@ def build_article(a, arts):
   {fufa_box(a)}
   {f'<ul class="tags">{tags}</ul>' if tags else ""}
   <div class="authorbox"><span class="avatar lg">{esc(a["author"][0])}</span><div><b>{esc(a["author"])}</b>
-    <p>{"This is satire. The characters and events are made up." if a["category"] == "comedy" else 'Prepared with the help of AI tools from the sources linked in the story. <a href="/editorial-policy.html">How we work</a>.'}
+    <p>{"This is satire. The characters and events are made up." if a["category"] == "comedy" and not a["real_news"] else 'Prepared with the help of AI tools from the sources linked in the story. <a href="/editorial-policy.html">How we work</a>.'}
     Spotted an error? <a href="/contact.html">Tell us</a> and we will correct it.</p></div></div>
   {ad("after_article", "ad-leader")}
   <section class="related"><div class="sh"><h2>Read next</h2><a class="more" href="/category/{c["slug"]}.html">More {esc(c["name"])} →</a></div><div class="grid3">{rel}</div></section>
 </article>
 {sidebar(arts, a["slug"], comedy=a["category"] == "comedy")}
 </div>'''
-    ld = {"@context": "https://schema.org", "@type": "NewsArticle", "headline": a["title"][:110],
+    ld = {"@context": "https://schema.org", "@type": "Article" if a["category"] == "comedy" else "NewsArticle", "headline": a["title"][:110],
           "description": a["summary"], "datePublished": iso(a["date"]),
           "dateModified": iso(a["updated"] or a["date"]), "mainEntityOfPage": url,
           "inLanguage": SITE["language"], "isAccessibleForFree": True, "wordCount": a["words"],
@@ -907,9 +919,11 @@ def build_static_pages(arts):
         head, _, body = raw.partition("\n---\n")
         meta = dict((k.strip(), v.strip()) for k, v in
                     (l.split(":", 1) for l in head.strip().splitlines() if ":" in l))
+        if not SITE.get("contact_form_action", "").strip():
+            # No form service set up: show the email address only, not a form that goes nowhere.
+            body = re.sub(r"<form\b.*?</form>\s*", "", body, flags=re.S).replace(" or use the form below", "")
         for key, val in (("{{name}}", SITE["name"]), ("{{email}}", SITE["email"]), ("{{url}}", BASE),
                          ("{{author}}", SITE["author"]), ("{{year}}", str(YEAR)),
-                         ("{{updated}}", datetime.now().strftime("%d %B %Y")),
                          ("{{form_action}}", SITE.get("contact_form_action", "") or f"mailto:{SITE['email']}")):
             body = body.replace(key, esc(val))
         wide = meta.get("layout") == "wide"
@@ -948,7 +962,8 @@ def build_sitemap(arts):
 def build_news_sitemap(arts):
     """Google News sitemap: only articles from the last 2 days are allowed."""
     now = datetime.now()
-    recent = [a for a in arts if (now - a["date"]).days <= 2]
+    # Comedy is made up, so it must not be sent to Google as news.
+    recent = [a for a in arts if (now - a["date"]).days <= 2 and a["category"] != "comedy"]
     body = "".join(
         f'<url><loc>{esc(BASE + a["url"])}</loc><news:news><news:publication><news:name>{esc(SITE["name"])}</news:name>'
         f'<news:language>en</news:language></news:publication><news:publication_date>{iso(a["date"])}</news:publication_date>'
